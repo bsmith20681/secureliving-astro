@@ -23,7 +23,7 @@ A packet can hold up to five things. Ideally all five are there, but none is req
 
 | Piece | File | What it's for |
 | --- | --- | --- |
-| POP content brief | The `.pdf` file | The article's criteria: main keyword, keyword variations, important terms and their counts, word count, how many H2s and H3s, where to place keywords, related questions, and competitor titles. See "Page Optimizer Pro Content Briefs" below. |
+| POP content brief | The `.pdf` file, or `homemade-pop-brief.md` when there's no PDF | The article's criteria: main keyword, keyword variations, important terms and their counts, word count, how many H2s and H3s, where to place keywords, related questions, and competitor titles. `homemade-pop-brief.md` is a free stand-in built by the homemade-pop skill in the keyword-organizer project from this packet's competitor articles. It has the same sections and target ranges as a POP brief, but no related questions. See "Page Optimizer Pro Content Briefs" below. |
 | Competitor articles | Up to 3 `.md` files saved by the article-to-markdown skill, named `<site>-<page-slug>.md` | Pages from other sites that currently rank for the keyword. Inspiration for structure, length, topic coverage, and writing style. |
 | YouTube transcript | A `.txt` file, usually with "transcript" in the name | The transcript of a video I recorded on this topic. It has my voice and my opinions, which is what makes the article different from the competitors'. |
 | Additional notes | A `.md` or `.txt` file, usually with "notes" in the name | Extra facts, opinions, and points I want in the article. |
@@ -45,8 +45,8 @@ Anything I upload or say in the conversation overrides the packet.
 
 When asked to write a blog post:
 
-1. **Find the packet.** Get the main keyword from my request (ask if I didn't give one), turn it into a slug, and look for `packets/<keyword-slug>/`. If no folder matches exactly, list `packets/` and pick a close match such as the singular or plural form, and tell me which one you used. Before writing anything, tell me in a short list which of the five pieces the packet has and which are missing. Then keep going. Missing pieces don't block the article, and neither does a missing packet.
-2. **Read the packet.** Read every file in it. Skip the `hemmingway/` subfolder if there is one; it holds the hemmingway-writer skill's working files, not research. Read the POP brief PDF with the Read tool (pass `pages` if it's longer than 10 pages).
+1. **Find the packet.** Get the main keyword from my request (ask if I didn't give one), turn it into a slug, and look for `packets/<keyword-slug>/`. If no folder matches exactly, list `packets/` and pick a close match such as the singular or plural form, and tell me which one you used. Before writing anything, tell me in a short list which of the five pieces the packet has and which are missing. For the brief, say whether it's the POP PDF or `homemade-pop-brief.md`. Then keep going. Missing pieces don't block the article, and neither does a missing packet.
+2. **Read the packet.** Read every file in it. Skip the `hemmingway/` subfolder if there is one; it holds the hemmingway-writer skill's working files, not research. Skip the `hpop/` subfolder too; it holds the homemade-pop skill's data files, and its brief is already in `homemade-pop-brief.md`. Read the POP brief PDF with the Read tool (pass `pages` if it's longer than 10 pages).
 3. **Settle the keywords.** With a POP brief, take the main keyword, its variations, and the secondary keywords (the important terms and related keywords) from the brief. Without one, ask me for the main keyword and its variations and for the secondary keywords and their variations. The main keyword goes in the H1, and its variations can go throughout the article, including some of the H2s (but not all). The secondary keywords go in the other H2s and throughout the body.
 4. **Gather the facts and opinions.** Pull the facts, opinions, pricing, pros and cons, and personal experience from the transcript, the notes, and anything I upload. When the packet has no transcript and no notes, and I haven't uploaded anything, tell me the article will have less of my voice, then write from the existing content in step 5.
 5. **Examine existing content** - Read the .yaml files in src/content/companies and the articles in src/content/articles. Use them for facts about the companies, pricing, and equipment, and for my opinions on brands I've covered before. The .yaml files in companies are the most reliable source of company data. Keep what you say consistent with what other articles already say. When the packet has no POP brief and no competitor articles, match the length and structure of my existing articles of the same type.
@@ -102,6 +102,8 @@ When the packet has no `searchers-intent.md`, work out the likely intent from th
 ## Page Optimizer Pro Content Briefs
 
 When the packet has a PDF content brief from Page Optimizer Pro (POP), or I upload one, write the article according to its recommendations. It supplies the keywords for step 3.
+
+When there's no PDF but the packet has `homemade-pop-brief.md`, use that the same way, following the steps below. Its "Keywords" section supplies the keywords for step 3. Write to the target word count it says to use, not the POP-equivalent figure it lists for reference. It has no related questions, so take FAQ questions from the competitor articles and the searcher's intent instead. When both are present, the PDF wins. When you report on the article, say which brief you followed.
 
 Use the brief like this:
 

@@ -1,0 +1,3654 @@
+{
+  "keyword": "cove vs vivint",
+  "packet": "C:\\Coding Projects\\secure-living-astro\\packets\\cove-vs-vivint",
+  "created": "2026-11-16",
+  "competitors": [
+    {
+      "site": "ConsumerAffairs",
+      "file": "consumeraffairs-vivint-vs-cove.md",
+      "url": "https://www.consumeraffairs.com/homeowners/vivint-vs-cove.html",
+      "words": 1552,
+      "h2": 9,
+      "h3": 10,
+      "images": 17,
+      "tables": 3
+    },
+    {
+      "site": "SafeHome.org",
+      "file": "safehome-cove-vs-vivint.md",
+      "url": "https://www.safehome.org/compare/cove-vs-vivint/",
+      "words": 2804,
+      "h2": 7,
+      "h3": 9,
+      "images": 6,
+      "tables": 2
+    },
+    {
+      "site": "Security.org",
+      "file": "security-cove-vs-vivint.md",
+      "url": "https://www.security.org/home-security-systems/cove-vs-vivint/",
+      "words": 2738,
+      "h2": 11,
+      "h3": 0,
+      "images": 6,
+      "tables": 2
+    }
+  ],
+  "wordCount": {
+    "target": 2750,
+    "popEquivalent": 3650,
+    "competitorAverage": 2365,
+    "median": 2738,
+    "range": [
+      1552,
+      2804
+    ],
+    "excludedAsOutliers": [
+      "ConsumerAffairs (1552)"
+    ]
+  },
+  "structure": {
+    "h2": [
+      8,
+      10
+    ],
+    "h3": [
+      4,
+      10
+    ],
+    "images": [
+      6,
+      12
+    ]
+  },
+  "terms": [
+    {
+      "term": "cove vs vivint",
+      "type": "exact",
+      "sections": {
+        "title": {
+          "low": 1,
+          "high": 1,
+          "used": 2,
+          "raw": [
+            0,
+            1,
+            1
+          ]
+        },
+        "h1": {
+          "low": 1,
+          "high": 1,
+          "used": 2,
+          "raw": [
+            0,
+            1,
+            1
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 0,
+          "high": 1,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "term": "cove",
+      "type": "variation",
+      "sections": {
+        "title": {
+          "low": 1,
+          "high": 1,
+          "used": 3,
+          "raw": [
+            1,
+            1,
+            1
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 1,
+          "used": 2,
+          "raw": [
+            0,
+            1,
+            1
+          ]
+        },
+        "subheadings": {
+          "low": 2,
+          "high": 6,
+          "used": 3,
+          "raw": [
+            12,
+            4,
+            1
+          ]
+        },
+        "body": {
+          "low": 39,
+          "high": 50,
+          "used": 3,
+          "raw": [
+            17,
+            50,
+            54
+          ]
+        }
+      }
+    },
+    {
+      "term": "vivint",
+      "type": "variation",
+      "sections": {
+        "title": {
+          "low": 1,
+          "high": 1,
+          "used": 3,
+          "raw": [
+            1,
+            1,
+            1
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 1,
+          "used": 2,
+          "raw": [
+            0,
+            1,
+            1
+          ]
+        },
+        "subheadings": {
+          "low": 2,
+          "high": 6,
+          "used": 3,
+          "raw": [
+            12,
+            4,
+            1
+          ]
+        },
+        "body": {
+          "low": 37,
+          "high": 49,
+          "used": 3,
+          "raw": [
+            15,
+            49,
+            53
+          ]
+        }
+      }
+    },
+    {
+      "term": "vivint vs cove",
+      "type": "variation",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 1,
+          "used": 1,
+          "raw": [
+            1,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 1,
+          "used": 1,
+          "raw": [
+            6,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "term": "vivint or cove",
+      "type": "variation",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 1,
+          "used": 1,
+          "raw": [
+            1,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "term": "cove or vivint",
+      "type": "variation",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 1,
+          "used": 2,
+          "raw": [
+            0,
+            1,
+            1
+          ]
+        },
+        "body": {
+          "low": 0,
+          "high": 1,
+          "used": 1,
+          "raw": [
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "term": "cove security vs vivint",
+      "type": "variation",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "term": "cove versus vivint",
+      "type": "variation",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "term": "cove security",
+      "type": "variation",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 3,
+          "used": 2,
+          "raw": [
+            0,
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "term": "cove home security",
+      "type": "variation",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 1,
+          "used": 1,
+          "raw": [
+            1,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 0,
+          "high": 1,
+          "used": 1,
+          "raw": [
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "term": "vivint security",
+      "type": "variation",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 1,
+          "used": 1,
+          "raw": [
+            0,
+            1,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 0,
+          "high": 1,
+          "used": 2,
+          "raw": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "term": "home",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            1,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            0,
+            1,
+            0
+          ]
+        },
+        "body": {
+          "low": 24,
+          "high": 29,
+          "used": 3,
+          "raw": [
+            21,
+            26,
+            24
+          ]
+        }
+      }
+    },
+    {
+      "term": "security",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 1,
+          "high": 1,
+          "used": 3,
+          "raw": [
+            1,
+            1,
+            1
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 25,
+          "high": 32,
+          "used": 3,
+          "raw": [
+            18,
+            35,
+            20
+          ]
+        }
+      }
+    },
+    {
+      "term": "monitoring",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 2,
+          "high": 3,
+          "used": 3,
+          "raw": [
+            3,
+            4,
+            1
+          ]
+        },
+        "body": {
+          "low": 23,
+          "high": 29,
+          "used": 3,
+          "raw": [
+            22,
+            22,
+            25
+          ]
+        }
+      }
+    },
+    {
+      "term": "system",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            3,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 20,
+          "high": 25,
+          "used": 3,
+          "raw": [
+            10,
+            29,
+            24
+          ]
+        }
+      }
+    },
+    {
+      "term": "systems",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            0,
+            1,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 5,
+          "high": 8,
+          "used": 3,
+          "raw": [
+            7,
+            6,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "term": "home security",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            1,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 10,
+          "high": 15,
+          "used": 3,
+          "raw": [
+            10,
+            15,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "term": "security system",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 9,
+          "high": 14,
+          "used": 3,
+          "raw": [
+            3,
+            19,
+            13
+          ]
+        }
+      }
+    },
+    {
+      "term": "equipment",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 1,
+          "high": 2,
+          "used": 3,
+          "raw": [
+            3,
+            1,
+            1
+          ]
+        },
+        "body": {
+          "low": 21,
+          "high": 22,
+          "used": 3,
+          "raw": [
+            13,
+            22,
+            21
+          ]
+        }
+      }
+    },
+    {
+      "term": "smart",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            0,
+            1,
+            0
+          ]
+        },
+        "body": {
+          "low": 13,
+          "high": 22,
+          "used": 3,
+          "raw": [
+            20,
+            9,
+            19
+          ]
+        }
+      }
+    },
+    {
+      "term": "smart home",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            0,
+            1,
+            0
+          ]
+        },
+        "body": {
+          "low": 7,
+          "high": 13,
+          "used": 3,
+          "raw": [
+            10,
+            3,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "term": "month",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 8,
+          "high": 22,
+          "used": 3,
+          "raw": [
+            26,
+            11,
+            7
+          ]
+        }
+      }
+    },
+    {
+      "term": "camera",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            0,
+            1,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 11,
+          "high": 15,
+          "used": 3,
+          "raw": [
+            7,
+            19,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "term": "cameras",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 10,
+          "high": 13,
+          "used": 3,
+          "raw": [
+            6,
+            11,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "term": "professional",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            1,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 1,
+          "used": 2,
+          "raw": [
+            0,
+            1,
+            1
+          ]
+        },
+        "body": {
+          "low": 6,
+          "high": 15,
+          "used": 3,
+          "raw": [
+            17,
+            6,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "term": "devices",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 8,
+          "high": 15,
+          "used": 3,
+          "raw": [
+            1,
+            15,
+            23
+          ]
+        }
+      }
+    },
+    {
+      "term": "plan",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            1,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 5,
+          "high": 10,
+          "used": 3,
+          "raw": [
+            4,
+            17,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "term": "plans",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            2,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 4,
+          "high": 7,
+          "used": 3,
+          "raw": [
+            1,
+            7,
+            7
+          ]
+        }
+      }
+    },
+    {
+      "term": "installation",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            1,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 1,
+          "high": 2,
+          "used": 3,
+          "raw": [
+            3,
+            1,
+            1
+          ]
+        },
+        "body": {
+          "low": 4,
+          "high": 9,
+          "used": 3,
+          "raw": [
+            8,
+            2,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "term": "installed",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 2,
+          "high": 5,
+          "used": 2,
+          "raw": [
+            4,
+            5,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "term": "diy",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            1,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            0,
+            0,
+            1
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 5,
+          "used": 2,
+          "raw": [
+            6,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "term": "service",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            0,
+            0,
+            1
+          ]
+        },
+        "body": {
+          "low": 2,
+          "high": 7,
+          "used": 3,
+          "raw": [
+            8,
+            2,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "term": "panel",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 4,
+          "high": 8,
+          "used": 3,
+          "raw": [
+            5,
+            3,
+            7
+          ]
+        }
+      }
+    },
+    {
+      "term": "hub",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 5,
+          "high": 8,
+          "used": 3,
+          "raw": [
+            4,
+            5,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "term": "smart hub",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 4,
+          "used": 2,
+          "raw": [
+            4,
+            0,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "term": "sensor",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 4,
+          "high": 7,
+          "used": 3,
+          "raw": [
+            6,
+            5,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "term": "sensors",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 2,
+          "used": 3,
+          "raw": [
+            1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "term": "smoke",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 2,
+          "used": 3,
+          "raw": [
+            1,
+            1,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "term": "carbon monoxide",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 0,
+          "high": 1,
+          "used": 2,
+          "raw": [
+            0,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "term": "doorbell",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 4,
+          "high": 8,
+          "used": 3,
+          "raw": [
+            5,
+            1,
+            7
+          ]
+        }
+      }
+    },
+    {
+      "term": "video doorbell",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 2,
+          "used": 3,
+          "raw": [
+            1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "term": "outdoor camera",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 3,
+          "used": 2,
+          "raw": [
+            0,
+            3,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "term": "indoor camera",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 4,
+          "used": 2,
+          "raw": [
+            0,
+            5,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "term": "spotlight",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 0,
+          "high": 2,
+          "used": 2,
+          "raw": [
+            0,
+            3,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "term": "cloud storage",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 4,
+          "used": 3,
+          "raw": [
+            1,
+            7,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "term": "24/7",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 3,
+          "high": 4,
+          "used": 3,
+          "raw": [
+            2,
+            5,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "term": "professional monitoring",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            0,
+            1,
+            0
+          ]
+        },
+        "body": {
+          "low": 2,
+          "high": 7,
+          "used": 3,
+          "raw": [
+            7,
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "term": "cellular",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            0,
+            1,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 3,
+          "used": 3,
+          "raw": [
+            1,
+            6,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "term": "backup",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            0,
+            1,
+            0
+          ]
+        },
+        "body": {
+          "low": 2,
+          "high": 5,
+          "used": 2,
+          "raw": [
+            0,
+            5,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "term": "alerts",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 3,
+          "used": 2,
+          "raw": [
+            0,
+            6,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "term": "notifications",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 3,
+          "used": 2,
+          "raw": [
+            0,
+            3,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "term": "app",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 5,
+          "high": 8,
+          "used": 3,
+          "raw": [
+            4,
+            5,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "term": "automation",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 2,
+          "high": 4,
+          "used": 3,
+          "raw": [
+            3,
+            3,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "term": "thermostat",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 3,
+          "used": 3,
+          "raw": [
+            1,
+            1,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "term": "lights",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 2,
+          "used": 3,
+          "raw": [
+            1,
+            1,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "term": "garage",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 2,
+          "used": 3,
+          "raw": [
+            1,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "term": "alexa",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 3,
+          "used": 3,
+          "raw": [
+            2,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "term": "google assistant",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 0,
+          "high": 2,
+          "used": 3,
+          "raw": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "term": "z-wave",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 0,
+          "high": 1,
+          "used": 2,
+          "raw": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "term": "price",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 3,
+          "high": 5,
+          "used": 3,
+          "raw": [
+            2,
+            4,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "term": "cost",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 3,
+          "high": 7,
+          "used": 3,
+          "raw": [
+            6,
+            4,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "term": "per month",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 3,
+          "high": 6,
+          "used": 3,
+          "raw": [
+            5,
+            5,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "term": "monthly",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 2,
+          "high": 4,
+          "used": 3,
+          "raw": [
+            1,
+            4,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "term": "upfront",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 3,
+          "used": 3,
+          "raw": [
+            1,
+            2,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "term": "financing",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 4,
+          "used": 2,
+          "raw": [
+            4,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "term": "contract",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 3,
+          "high": 7,
+          "used": 3,
+          "raw": [
+            7,
+            3,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "term": "cancel",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 3,
+          "used": 3,
+          "raw": [
+            1,
+            5,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "term": "warranty",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 2,
+          "used": 3,
+          "raw": [
+            1,
+            3,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "term": "premium",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            1,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 3,
+          "high": 6,
+          "used": 3,
+          "raw": [
+            3,
+            7,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "term": "basic",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 2,
+          "high": 4,
+          "used": 3,
+          "raw": [
+            1,
+            4,
+            5
+          ]
+        }
+      }
+    },
+    {
+      "term": "cove plus",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 2,
+          "used": 3,
+          "raw": [
+            1,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "term": "features",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 5,
+          "high": 9,
+          "used": 3,
+          "raw": [
+            2,
+            10,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "term": "professional installation",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            1,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            0,
+            0,
+            1
+          ]
+        },
+        "body": {
+          "low": 2,
+          "high": 5,
+          "used": 3,
+          "raw": [
+            3,
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "term": "install",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 3,
+          "high": 6,
+          "used": 3,
+          "raw": [
+            3,
+            6,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "term": "setup",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 2,
+          "high": 4,
+          "used": 3,
+          "raw": [
+            3,
+            3,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "term": "technician",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 0,
+          "high": 2,
+          "used": 3,
+          "raw": [
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "term": "customer service",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 1,
+          "raw": [
+            0,
+            0,
+            1
+          ]
+        },
+        "body": {
+          "low": 0,
+          "high": 2,
+          "used": 2,
+          "raw": [
+            1,
+            0,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "term": "support",
+      "type": "lsi",
+      "sections": {
+        "title": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "h1": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "subheadings": {
+          "low": 0,
+          "high": 0,
+          "used": 0,
+          "raw": [
+            0,
+            0,
+            0
+          ]
+        },
+        "body": {
+          "low": 1,
+          "high": 3,
+          "used": 2,
+          "raw": [
+            0,
+            3,
+            3
+          ]
+        }
+      }
+    }
+  ]
+}
