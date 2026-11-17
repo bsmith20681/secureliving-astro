@@ -87,8 +87,17 @@ function plainCompletion(apiKey, body) {
         res.on('error', reject);
       },
     );
-    req.on('error', reject);
-    req.setTimeout(0); // no client-side timeout; the server caps requests at 13 minutes
+    req.on('error', (err) => {
+      if (err.code === 'ETIMEDOUT_HW') err.retryable = true;
+      reject(err);
+    });
+    // Normal runs finish in under a minute (~600 tokens/s). A request silent for
+    // 6 minutes is a dead connection, not a slow model, so abort it and retry.
+    req.setTimeout(6 * 60 * 1000, () => {
+      const err = new Error('No reply after 6 minutes (connection likely dropped)');
+      err.code = 'ETIMEDOUT_HW';
+      req.destroy(err);
+    });
     req.end(payload);
   });
 }
