@@ -126,10 +126,13 @@ Show the user a one-line summary of what you're sending (keyword, sources, appro
 node tools/hemmingway/write.mjs \
   --system packets/<slug>/hemmingway/system.md \
   --user packets/<slug>/hemmingway/user.md \
-  --out packets/<slug>/hemmingway/draft.md
+  --out packets/<slug>/hemmingway/draft.md \
+  --no-stream
 ```
 
-Run it in the background and wait for it to finish. Thinking at `xhigh` can take several minutes. The script streams the reply, retries twice on a busy server or a 502, saves the draft, and prints the token count and cost.
+Always pass `--no-stream`. The server cuts any stream that sends nothing for 5 minutes, and Hemmingway goes silent while it thinks, so streamed `xhigh` runs on large prompts came back empty at exactly 5 minutes ("The model returned no content (finish reason: null)"). A plain request is bound only by the 13-minute request cap; the simplisafe-vs-vivint draft that failed five times streaming came back in 23 seconds this way.
+
+Run it in the background and wait for it to finish. The script retries twice on a busy server or a 502, saves the draft, and prints the elapsed time, token count, and cost.
 
 - **Exit code 2** means the reply hit the 32,768-token output cap and is cut off. Rerun with `--effort medium`, which spends fewer tokens thinking.
 - **402 `out_of_credit`** means the account needs more credit. Tell the user.
