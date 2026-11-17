@@ -1,0 +1,366 @@
+{
+ "wordCount": 2000,
+ "sections": 11,
+ "title": {
+  "vivint vs adt": [
+   1,
+   1
+  ],
+  "adt": [
+   1,
+   1
+  ],
+  "vivint": [
+   1,
+   1
+  ],
+  "adt vs vivint": [
+   0,
+   1
+  ],
+  "vivint vs adt home security": [
+   1,
+   1
+  ],
+  "home security": [
+   1,
+   1
+  ]
+ },
+ "headings": {
+  "vivint vs adt": [
+   0,
+   1
+  ],
+  "adt": [
+   1,
+   5
+  ],
+  "vivint": [
+   2,
+   5
+  ],
+  "adt vs vivint": [
+   0,
+   1
+  ],
+  "vivint adt": [
+   0,
+   1
+  ],
+  "vivint and adt": [
+   0,
+   1
+  ],
+  "monitoring": [
+   0,
+   1
+  ]
+ },
+ "body": {
+  "vivint vs adt": [
+   0,
+   1
+  ],
+  "adt": [
+   29,
+   43
+  ],
+  "vivint": [
+   29,
+   48
+  ],
+  "vivint or adt": [
+   0,
+   1
+  ],
+  "adt or vivint": [
+   0,
+   2
+  ],
+  "adt vivint": [
+   0,
+   1
+  ],
+  "vivint adt": [
+   0,
+   1
+  ],
+  "adt and vivint": [
+   1,
+   4
+  ],
+  "vivint and adt": [
+   0,
+   2
+  ],
+  "adt security": [
+   0,
+   1
+  ],
+  "vivint security": [
+   0,
+   1
+  ],
+  "home security": [
+   4,
+   9
+  ],
+  "home security system": [
+   1,
+   2
+  ],
+  "security system": [
+   3,
+   5
+  ],
+  "security systems": [
+   2,
+   4
+  ],
+  "monitoring": [
+   19,
+   25
+  ],
+  "professional monitoring": [
+   6,
+   9
+  ],
+  "monitoring plan": [
+   1,
+   3
+  ],
+  "monitoring centers": [
+   1,
+   2
+  ],
+  "installation": [
+   11,
+   12
+  ],
+  "professional installation": [
+   3,
+   6
+  ],
+  "professionally installed": [
+   1,
+   3
+  ],
+  "pro install": [
+   0,
+   3
+  ],
+  "diy": [
+   2,
+   6
+  ],
+  "install": [
+   2,
+   4
+  ],
+  "installed": [
+   3,
+   5
+  ],
+  "setup": [
+   1,
+   3
+  ],
+  "equipment": [
+   6,
+   9
+  ],
+  "cameras": [
+   3,
+   8
+  ],
+  "camera": [
+   1,
+   6
+  ],
+  "video": [
+   2,
+   5
+  ],
+  "doorbell": [
+   0,
+   2
+  ],
+  "outdoor camera": [
+   0,
+   1
+  ],
+  "indoor camera": [
+   0,
+   1
+  ],
+  "smart home": [
+   2,
+   6
+  ],
+  "smart hub": [
+   0,
+   1
+  ],
+  "hub": [
+   2,
+   3
+  ],
+  "google": [
+   9,
+   10
+  ],
+  "nest": [
+   4,
+   7
+  ],
+  "google nest": [
+   4,
+   5
+  ],
+  "adt+": [
+   1,
+   3
+  ],
+  "app": [
+   4,
+   6
+  ],
+  "automation": [
+   0,
+   3
+  ],
+  "integration": [
+   1,
+   3
+  ],
+  "locks": [
+   1,
+   2
+  ],
+  "smart lock": [
+   0,
+   1
+  ],
+  "thermostat": [
+   0,
+   2
+  ],
+  "alexa": [
+   0,
+   2
+  ],
+  "z-wave": [
+   0,
+   1
+  ],
+  "contract": [
+   4,
+   9
+  ],
+  "contracts": [
+   1,
+   4
+  ],
+  "month": [
+   4,
+   10
+  ],
+  "monthly": [
+   1,
+   4
+  ],
+  "cost": [
+   3,
+   7
+  ],
+  "costs": [
+   3,
+   4
+  ],
+  "pricing": [
+   2,
+   3
+  ],
+  "price": [
+   0,
+   2
+  ],
+  "fees": [
+   1,
+   3
+  ],
+  "financing": [
+   1,
+   2
+  ],
+  "plan": [
+   1,
+   4
+  ],
+  "packages": [
+   0,
+   3
+  ],
+  "warranty": [
+   0,
+   3
+  ],
+  "money-back guarantee": [
+   0,
+   2
+  ],
+  "customer service": [
+   0,
+   2
+  ],
+  "support": [
+   1,
+   3
+  ],
+  "features": [
+   6,
+   8
+  ],
+  "sensors": [
+   2,
+   4
+  ],
+  "cellular": [
+   0,
+   1
+  ],
+  "backup": [
+   0,
+   2
+  ],
+  "deter": [
+   0,
+   1
+  ],
+  "floodlight": [
+   0,
+   1
+  ],
+  "cloud storage": [
+   0,
+   1
+  ],
+  "recording": [
+   0,
+   1
+  ],
+  "touchscreen": [
+   0,
+   1
+  ],
+  "panel": [
+   0,
+   2
+  ],
+  "technician": [
+   0,
+   2
+  ]
+ }
+}
