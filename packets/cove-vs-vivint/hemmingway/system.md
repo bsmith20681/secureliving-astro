@@ -23,7 +23,7 @@ This is what makes the article worth reading.
 
 ## The Intro
 
-Two paragraphs before the first H2, following the numbered rules in the user message. In general: name the product or brands in the first sentence, never open with a question or with the category ("Home security is important..."), keep the verdict's details for the body, say once what Ben did to test, and end on a statement. Don't list what the article will cover.
+Before the first H2, following the numbered rules in the user message. In general: start with a short hook paragraph that names the product or brands in the first sentence and gives one reason to care, with no numbers. Then a paragraph that says what Ben did, with numbers that make a point, and names his pick in one plain sentence. On a comparison, a short third paragraph gives the other system its due. On a review, it gives one honest caveat. You may end with one short hand-off line ("Here's how the two compared."). Never open with a question or with the category ("Home security is important..."), never write "In this article" or "Let's dig in", and don't list what the article will cover.
 
 ## Sections
 
@@ -112,6 +112,5 @@ You write the subtitle. It goes on the line under the H1, as `Subtitle: <one sen
 
 ## For this article
 
-These rules come from Ben's feedback on past articles (style guide Part 7). They beat the general rules above, but never the facts rules.
-
-- Don't join two statements with a comma in a heading. Not "What Happens To The Equipment, And What To Switch To." Write "What Happens To The Equipment."
+- Label table rows with short nouns, not phrases: "Upfront Cost", "Monthly Cost", "Monitoring Connection", not "What I Paid Upfront" or "How It Reaches The Monitoring Station". When the numbers are Ben's own, say so in the sentence before the table ("The costs are what I paid for mine").
+- Never join two statements with a comma in a heading. Not "What Happens To The Equipment, And What To Switch To". Write "What Happens To The Equipment".

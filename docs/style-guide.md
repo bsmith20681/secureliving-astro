@@ -127,7 +127,7 @@ Products and plans keep the company's own capitalization: Virtual Guard, Cove Pl
 
 | Write | Not |
 | --- | --- |
-| Wi-Fi | WiFi, wifi (but match the keyword's spelling when it's part of the exact keyword in a title or heading) |
+| Wi-Fi | WiFi, wifi (but match the keyword's spelling when it's part of the exact keyword in a title, heading, or meta description) |
 | DIY | do-it-yourself (fine once, for variety) |
 | smart home (noun), smart home devices | smart-home |
 | 24/7 professional monitoring | 24-7, around-the-clock |
@@ -313,7 +313,7 @@ Examples (the testing details are illustrative):
 
 The meta description is the snippet Google shows under the title. Its one job is to earn the click, so it answers the searcher's question before they reach the page. (Adapted from The Blogsmith Style Guide's SEO checklist: "a meta description based on the keyword, under 155 characters.")
 
-1. **Build it on the main keyword.** Every content word of the keyword appears, in the keyword's order: the brands, the product, and the topic ("cove vs vivint" means Cove, then Vivint). Write the keyword the way a person would say it. Small words can be added or dropped, and type words like "vs" and "review" can be swapped or left out ("Cove ... while Vivint", not "Cove vs Vivint review:").
+1. **Include the exact main keyword.** The full keyword phrase appears once, word for word and in order, with no words added inside it: "Cove vs Vivint" for "cove vs vivint", "best DIY home security systems" for "best diy home security systems", "how to cancel ADT" for "how to cancel adt". Capitalize brand names and abbreviations the way Part 4 writes them, and keep the keyword's own spelling ("wifi" stays "WiFi" when it's part of the keyword). Put it in the first sentence when it fits, and work it into the sentence as a subject or object, never as a label ("Cove vs Vivint comes down to price", not "Cove vs Vivint review:").
 2. **Under 155 characters, spaces included.** Google cuts anything longer. Aim for 140 to 155 so the space isn't wasted.
 3. **Bottom line up front.** The first sentence gives the answer: the verdict, the top pick, or the direct answer to a guide's question. No setup before it.
 4. **One or two complete sentences,** ending in a period. No "Keyword:" labels, no fragments like "From $250.", and no lists without "and."
@@ -326,17 +326,19 @@ The meta description is the snippet Google shows under the title. Its one job is
 
 Shapes that work for each type:
 
-- Review: `[Product] [strength], but [weakness]. [Price or testing detail].`
-- Comparison: `[A] [strength], while [B] [strength]. [Testing detail or price gap].` A and B are in the keyword's order, and the verdict is clear from the two strengths.
-- Best-of: `[Pick 1] is the best [category] for [use], with [pick 2] for [use] and [pick 3] for [use]. [How many tested].`
-- Guide: `[The answer]. [The one condition or cost that changes it].`
+- Review: `My [keyword] found [strength], but [weakness]. [Price or testing detail].`
+- Comparison: `[Keyword] comes down to [the deciding factor]: [A] [strength], while [B] [strength]. [Testing detail or price gap].` A and B are in the keyword's order, and the verdict is clear from the two strengths.
+- Best-of: `[Pick 1] tops my list of the [keyword], with [pick 2] for [use] and [pick 3] for [use]. [How many tested].`
+- Guide: `[Keyword] comes down to [the answer]. [The one condition or cost that changes it].`
+
+The shapes are starting points. Any sentence that carries the exact keyword and follows the rules above works.
 
 Examples (the testing details are illustrative):
 
-- Review, "simplisafe review": SimpliSafe sets up in about 30 minutes with no contract, but its cameras trail Ring and Arlo. I tested the $250 starter kit in my home for 30 days.
-- Comparison, "cove vs vivint": Cove covers core security for much less, while Vivint wins on cameras and smart home control. I pay $33 a month for Cove and $49 a month for Vivint.
-- Best-of, "best diy home security systems": SimpliSafe is the best DIY home security system for most homes, with Cove for tight budgets and Ring for cameras. I tested nine systems at home.
-- Guide, "how to cancel adt": You cancel ADT by phone, and the fee is 75% of what's left on your contract. Cancel in the first six months and you can get a full refund instead.
+- Review, "simplisafe review": My SimpliSafe review found it sets up in about 30 minutes with no contract, but its cameras trail Ring and Arlo. I tested the $250 kit for 30 days.
+- Comparison, "cove vs vivint": Cove vs Vivint comes down to price: Cove covers core security for less, while Vivint wins on cameras and smart home. I pay $16 more a month for Vivint.
+- Best-of, "best diy home security systems": SimpliSafe tops my list of the best DIY home security systems, with Cove for tight budgets and Ring for cameras. I tested nine systems in my own home.
+- Guide, "how to cancel adt": How to cancel ADT comes down to one phone call, and the fee is 75% of what's left on your contract. Cancel in the first six months for a full refund.
 
 ### 5.3 Subtitle
 

@@ -1,239 +1,229 @@
 
 
-Cove and Vivint are both excellent home security systems. They take very different approaches to security though. Cove is a low-cost, do-it-yourself system. Vivint is a premium system with a professional installation and smart home control. I’ve got both systems installed in my home and I detail the key differences between the two in this article.
+Cove is a budget do-it-yourself home security system. Vivint is a high-end smart home system that you have to get professionally installed. They take very different approaches to home security, so it’s worth comparing the two.
 
-Cove And Vivint At A Glance
------------------------------------------------------------------
+I bought and installed both systems at my house. I paid $250 for the Cove system and just over $1,000 for the Vivint system. I pay $16 more per month for the Vivint system. I think the Vivint system is the better system (for most people) because of the high-quality cameras and the smart home features.
 
-Here is a table with the key differences between the two systems:
+The Cove system is a great system for a lower cost if you just want the core security features.
 
-|  | **Cove** | **Vivint** |
-|---|---|---|
-| What Ben paid upfront | $250 | $1000 |
-| What Ben pays each month | $33 | $49 |
-| Contract | None | None |
-| Installation | Do It Yourself | Professional |
-| Panel | Touchscreen | Touchscreen |
-| How it reaches the monitoring station | Wi-Fi then cellular backup | Cellular |
-| Two-way voice | Yes | Yes |
-| Use existing sensors | No | Yes |
-| Cameras | Doorbell, indoor and outdoor | Doorbell, indoor and outdoor |
-| 24/7 Recording | Not available | $7 per month extra |
-| Cameras after you cancel | Work with Eufy app | You lose the app |
-| Smart home | Not available | Yes |
-| App | Good | Excellent |
+Here’s how the two compared.
 
-These are the features that the two systems have in common:
+## Cove And Vivint At A Glance
 
-* 24/7 professional monitoring to police, fire and medical
-* Month to month service (no contract)
-* Battery backup
-* Siren
-* Door, window, motion and glass break sensors
-* Touchscreen panel with two-way voice
+The table below shows the key differences between the two systems (the costs are based on what I paid for my systems):
 
-These are the categories where they differ:
+|  | Cove | Vivint |
+| --- | --- | ----- |
+| Upfront Cost | $250 | $1,000 |
+| Monthly Cost | $33 | $49 |
+| Install | Do It Yourself | Professional Installation |
+| Contract | Month To Month | Month To Month* |
+| Monitoring Connection | Wi-Fi, Cellular Backup | Cellular |
+| Two Way Voice | Yes | Yes |
+| Control Panel | Touchscreen Keypad | Touchscreen Keypad |
+| Existing Sensors | Can’t use existing sensors | Can use existing sensors in your home |
+| Cameras | HD, Night Vision, Two Way Talk, Motion Alerts | HD, Night Vision, Two Way Talk, Deter Mode, Motion Alerts |
+| Continuous Recording | Not available | $7/month |
+| Smart Home | No | Yes |
 
-* **Contracts:** Both are month to month
-* **Installation:** DIY or professional
-* **Monitoring:** Wi-Fi and cellular backup or cellular only
-* **Existing sensors:** Can Vivint use them or do you have to buy new ones?
-* **Cameras:** Are they wireless or do they have to be plugged in?
-* **Recording:** Do you just get video clips or can you get 24/7 recording?
-* **After you cancel:** Do your cameras continue to work?
-* **Smart home:** Can you control your smart home devices?
+\*Vivint is month to month only if you pay for the equipment upfront
 
-Cove And Vivint Equipment
----------------------------------
+The two systems have a lot in common:
 
-Both systems came with a touchscreen panel, door and window sensors, motion sensor, glass break sensor and a set of cameras. Here are the specifics of what I have:
+- 24/7 professional monitoring to police, fire and medical
+- Two-way voice (monitoring agent can speak to you through the keypad)
+- Touchscreen control panel
+- Security cameras with HD video, night vision, two-way talk and motion alerts to your phone
+- No contract (if you pay for the equipment upfront)
 
-### The Cove System
+The main differences between the two systems are:
 
-* Base Station
-* Touchscreen Keypad
-* Door and window sensors
-* Motion sensor
-* Glass break sensor
-* Doorbell camera
-* Indoor camera
-* Outdoor camera
+- **Existing sensors:** Vivint can use the sensors from an existing security system in your home, but the Cove system only works with their own sensors
+- **Installation:** The Cove system is do-it-yourself and the Vivint system is professionally installed
+- **Cameras:** The Vivint cameras are higher quality, have a “deter mode” and you have the option to pay for 24/7 recording. The Cove Cameras are wireless and the outdoor camera comes with a solar panel.
+- **Smart Home:** The Vivint system is a full smart home system (door locks, lights, thermostat, etc.). The Cove system is a core security system only.
 
-The base station is the hub of the system that connects to your router. The touchscreen keypad allows you to arm and disarm the system, change settings, update PIN codes, and watch the cameras.
+When I recorded my video comparing the two systems, Cove was running a sale for 70% off and a free indoor camera. Vivint had a promotion for free installation and a 100 dollar Visa gift card.
 
-### Vivint Equipment
+## Cove And Vivint Equipment
 
-* Touchscreen Panel
-* Door and window sensors
-* Motion Sensor
-* Glass Break Sensor
-* Doorbell camera
-* Outdoor camera (with floodlight attachment)
-* Nest Thermostat
-* Automatic Door Lock
+### What Came In My System
 
-Vivint calls their panel the “Smart Hub”. Like the Cove system, you can arm and disarm the system, change the settings, and view the cameras from the panel.
+I had the following equipment in my Cove system:
 
-### Existing Sensors
+- Base Station
+- Touchscreen Keypad
+- Door and Window Sensors
+- Motion Sensor
+- Glass Break Sensor
+- Doorbell Camera (Eufy)
+- Indoor Camera (Eufy)
+- Outdoor Camera (Eufy)
 
-Vivint can use some existing security equipment in your home. If you have an existing hardwired system, they can take over and use those sensors. In some cases, they can even use wireless sensors from other companies. This can save you a ton of money on the upfront cost. When I moved into my house, I had an older hardwired security system and I was able to use a lot of those sensors with my Vivint system. The only sensors that I had to replace were the ones that no longer worked.
+My Vivint system came with the following equipment:
 
-The Cove system only works with their own sensors.
+- Touchscreen Panel (called the “Vivint Smart Hub”)
+- Door and Window Sensors
+- Motion sensor
+- Glass break sensor
+- Doorbell camera
+- Outdoor camera (with a “floodlight attachment”)
+- Nest Thermostat
+- Smart Door Lock
 
-**Winner:** Vivint (more features and can use existing sensors)
+Both the Cove and the Vivint control panel are easy to use. You can arm/disarm the system, change settings, update pin codes and even watch your cameras on the screen.
 
-Professional Monitoring
----------------------------------
+### Using Existing Sensors
 
-Both Cove and Vivint have 24/7 monitoring to police, fire and medical. The way in which they communicate with the monitoring station is different though.
+Vivint can “take over” the sensors from an existing hardwired security system. In some cases, they can also use wireless sensors from other companies. If you moved into a house with an old security system, this can save you a lot of money.
 
-The Cove system calls out to the monitoring station over your internet connection. It only uses the cellular backup if the internet connection goes down.
+The Cove system only works with their own security sensors.
 
-Vivint goes straight to the cellular network.
+Winner: Vivint (because you get more devices and it works with existing sensors)
 
-This can be important if there is a break-in and your internet is spotty or if you have a power outage (which also kills your internet). In those situations, the Cove system might have a slower response time because it tries to connect through Wi-Fi first.
+## Installing The Cove System vs Professional Installation Of Vivint
 
-Both the Cove and Vivint panels have two-way voice built in. This is a feature that you don’t get with most other DIY systems. I love this feature because it allows the monitoring agent to talk to you through the panel if there is a break-in. Chances are if you are in the house during a break-in, you aren’t going to be able to answer your phone. The agent can hear what is going on and dispatch police if necessary.
+One of the biggest differences between the two systems is that the Cove system is a do-it-yourself system, while the Vivint system requires a professional installation.
 
-**Winner:** Draw
+When you order the Cove system, you plug in the base station and the control panel and then follow the prompts on the screen to sync up your sensors and cameras. To install the sensors, you literally peel off the sticky back and put them on your doors and windows.
 
-Installation And Setup
----------------------------------
+It took me about 30 minutes to install the security system in my home (hub, panel and sensors). The total installation took about three hours because I had issues getting my cameras to connect. I eventually figured out that I had to have my phone connected to 2.4 Ghz Wi-Fi (not 5 GHz) and the batteries had to be charged to 100% (takes about 8 hours). After that I didn’t have any issues with the cameras disconnecting.
 
-Cove is a do-it-yourself system and Vivint is professionally installed.
+The professional installation of the Vivint system is obviously the easiest because they do everything for you. A technician comes out and does the entire install (including wiring the security cameras). Then they show you how to use the system. The whole process took about 3-4 hours at my house.
 
-When I set up my Cove system, I just had to plug in the base station and the touchscreen panel. Then I followed a series of prompts in the app to sync up the sensors and cameras. The sensors are peel and stick, so it’s really hard to mess up. I did have trouble getting the outside camera to connect, but after I got it working, it never disconnected.
+If you want to use an existing hardwired security system in your house, that’s definitely not a DIY project!
 
-The Vivint system was the easiest because a technician came to my house and did the entire installation (took 3 to 4 hours). They do all the wiring for you and even drill the holes in your wall to run the cables.
+Tip: If you are installing the Cove system yourself, make sure you charge the cameras fully (8 hours) and have your phone on 2.4 GHz wi-fi before trying to set them up.
 
-**Winner:** Draw (depends on whether you want to do it yourself)
+Winner: Vivint, because it’s the easiest installation (they do it all for you) but the DIY install for the Cove system is pretty easy too.
 
-Cove And Vivint Cameras
----------------------------------
+## Professional Monitoring
 
-The cameras from both systems have high definition video, night vision, two-way talk, send you motion alerts, and you can view them live from your phone. Both systems record video clips when motion is detected.
+The Cove and Vivint systems are both monitored 24/7 for police, fire and emergency. They both have a backup battery in case of a power failure.
 
-If you want 24/7 continuous recording, Vivint offers that as an add-on for $7 a month. Cove does not offer that.
+Cove calls out to the monitoring station over your home internet connection and then falls back to a cellular backup if your internet goes down.
 
-The Cove cameras are wireless (the outdoor camera has a solar panel to keep it charged). The Vivint cameras are always plugged in.
+The Vivint system calls out to the monitoring station directly over a cellular connection.
 
-The video quality is significantly better on the Vivint cameras. They also support power over Ethernet (PoE), which means you can plug them into your router for a more stable connection and better quality recordings.
+Why does this matter? In a situation where a break-in is in progress and the power and internet are cut, the Cove system may take a bit longer to respond (because it first tries to connect via wifi).
 
-### Cameras After You Cancel
+The two systems also both have “two-way voice” which means that the agent can communicate with you through the security keypad (in case you can’t get to your phone). This is a feature that you don’t get with most other DIY systems (like SimpliSafe or Ring).
 
-The Cove cameras are made by Eufy. If you ever cancel your service with Cove, you can still use your cameras by downloading the Eufy app.
+Winner: Vivint (slight edge because it goes straight to a cellular connection)
 
-If you cancel your service with Vivint, you lose access to the app and can no longer view your cameras from your phone (you can still view them from the panel).
+## Comparing The Security Cameras
 
-### Vivint Deter Mode
+Both the Cove and Vivint cameras have the following features:
 
-The Vivint cameras have a feature called Deter mode. Whenever the cameras detect motion, they play a loud whistle sound and an LED light around the lens turns on. If they are looking at the outdoor camera with the floodlight, the floodlight turns on as well. I’m a huge fan of this feature because instead of just recording what is going on, it actively deters crime.
+- HD video
+- Night vision
+- Two way talk
+- Motion alerts to your phone
+- View live video on your phone
+- Record video clips
 
-**Winner:** Vivint (better video quality and more features)
+The Vivint system has the option of 24/7 continuous recording for an extra $7 per month. You can’t get continuous recording on the Cove system.
 
-Smart Home Features
----------------------------------
+### Video Quality
 
-The Cove system doesn’t do any smart home features. You only get core security.
+The video quality is much better on the Vivint cameras (higher resolution, and clearer).
 
-The Vivint system can connect to any Z-Wave devices (door locks, light switches, thermostats, etc.). You can control all of those devices from the Vivint app. You can also set up automations. For example, every night at 9 pm (Monday through Friday), my front door automatically locks, the alarm system arms, and the lights turn off.
+The Vivint cameras can use “Power over Ethernet” (which means you can plug them into your router) which provides a more stable connection and better quality video.
 
-**Winner:** Vivint (Cove doesn’t do any smart home features)
+### Deter Mode
 
-The Cove And Vivint Apps
----------------------------------
+The Vivint cameras have a unique “deter mode” that I am a huge fan of. When the cameras detect someone, they start to whistle, light up an LED ring around the lens and (if you have the floodlight attachment) light up your whole yard!
 
-The Cove app is pretty standard. It has all of the core functions that you would expect (arm and disarm, view and download recordings, get alerts, etc.).
+### Wireless And Solar
 
-The Vivint app is a night and day difference (not just in design, but in how you interact with it). My favorite part of the app is that you can do everything in one app. You don’t have to use one app for the alarm system, one for the cameras, and one for the thermostat.
+The outdoor camera from the Cove system is completely wireless and has a solar panel on top. I live in central Florida and haven’t had any issues with the solar panel keeping the camera charged but it could be an issue in other climates.
 
-**Winner:** Vivint (significantly better app)
+The good news is that the Cove cameras are just Eufy cameras. If you cancel your service with Cove, you can still use the cameras in the Eufy app.
 
-What Cove And Vivint Cost
----------------------------------
+The Vivint cameras all have to be plugged in (no need to charge batteries, but you can’t put a camera on a shed if there’s no outlet). If you cancel your service with Vivint you lose access to the app, but you can still view the cameras locally on the panel.
 
-Here is a breakdown of what the two systems cost:
+Winner: Vivint, for the video quality and the deter mode (but the Cove cameras cover the basics on a budget)
 
-### Upfront Cost
+## Smart Home And Automation
 
-I paid $250 for my entire Cove system (I got 70% off and a free indoor camera). A Vivint system can start as low as $200. I paid a little over $1000 for my system because I bought everything they offer (cameras, door locks, thermostat, etc.).
+This is a clear win for the Vivint system because the Cove system doesn’t have any smart home capabilities. You can only use voice commands (Alexa/Google Assistant) to arm and disarm the system.
 
-### Monthly Monitoring Plans
+You can connect any device to the Vivint system that is “Z-wave compatible” (Z-Wave is a wireless standard that smart devices use to communicate with each other). You can connect things like smart door locks, light switches, thermostats and even garage doors. You can control everything from the Vivint app and set up “automations.” For example, I could set up an automation to lock the door, arm the alarm and turn off the lights every weeknight at 9 p.m.
 
-Here is a comparison of their monitoring plans:
+Winner: Vivint
 
-| **Cove** | **$23/mo** | **$33/mo** |
-|----------|--------------|--------------|
-|          | Security    | Security + Camera Access |
-| **Vivint** | **$24.99/mo** | **$39/mo**  | **$5/mo per camera** |
-|          | Security    | Security + Smart Home |
+## Cove vs Vivint App
 
-When you pay $33 per month for the camera access plan with Cove, $5 of that goes on your account as a credit that you can use toward future equipment purchases. So, the true out-of-pocket cost is $28.
+The Cove app is pretty standard (you can arm/disarm your system, watch video and download clips, get alerts).
 
-I pay $49 per month for my Vivint system (security + smart home + two cameras).
+The Vivint app is a “night and day” difference. It’s so much better designed and it’s very snappy. You can control the alarm system, cameras, thermostat and locks all from one app (you don’t have to piece together a system from multiple apps).
 
-### Contracts And Financing
+Winner: Vivint
 
-Both companies are month to month and you can cancel at any time without a penalty.
+## Cost of Cove vs Vivint
 
-A lot of people finance their Vivint equipment (0% interest for 42 or 60 months). If you do that, you are required to keep the monitoring service as long as you have a balance on your equipment.
+### Upfront Equipment Costs
 
-Cove has a 60-day trial period (full refund). Vivint has a 14-day trial period (full refund). All of your Vivint equipment is under warranty as long as you have an active service agreement.
+I only paid $250 for my entire Cove system because I got 70% off and a free indoor camera. Security packages from Vivint start at $599. I paid a little over 1,000 because I bought everything they have to offer (cameras, panel, door lock and thermostat).
 
-**Winner: Cove** (significantly less expensive)
+### Monthly Cost
 
-Should You Get Cove Or Vivint?
-==============================
+| Monitoring Plans | Cost |
+| --- | --- |
+| Cove Security Only | $23/month |
+| Cove Plus (Security + Cameras) | $33/month |
+| Vivint Basic Monitoring | $29.99/month |
+| Vivint Smart Home | $39/month + $5 per month per camera |
+| Vivint Continuous Recording | $7/month |
 
-Vivint is the better system. Cove has all of the core home security features that you need for a fraction of the cost.
+The Vivint system costs me $49 a month (I have the smart home plan and two cameras). That’s $16 more a month than the $33 a month I pay for my Cove system. When you get the $33 a month plan from Cove, you get a $5 per month credit that you can use on equipment so you’re really only paying $28 a month (that’s $21 a month less than the Vivint system).
 
-**Get Cove if**
+### Contracts
 
-* You want to install the system yourself
-* You are on a tight budget
-* You don’t care about smart home features
-* You want to continue using your cameras if you cancel
+Both systems are month-to-month and you can cancel any time without a penalty. Most people choose to finance their Vivint equipment at 0% for 42 or 60 months. While you have a financing balance, you have to continue to pay for the monitoring. If you want to cancel, pay off the remaining balance on your equipment first.
 
-**Get Vivint if**
+Tip: To get a month-to-month contract with Vivint, you need to pay for your equipment upfront.
 
-* You want a technician to install the system for you
-* You have an existing security system in your home
-* You want to automate your home
-* You want the best security cameras
+Winner: Cove by a wide margin (both upfront and monthly costs are much lower)
 
-I recommend that you go with Vivint if you can afford it. You get a lot more features and better equipment.
+## Which System Should You Get?
 
-Frequently Asked Questions
-==========================
+Overall, I think the Vivint system is the better of the two systems. The Cove system provides you with all of the core security features at a much lower cost.
 
-**Is Vivint better than Cove?**
+Get Cove if:
 
-Yes, Vivint is the better system. You get better security cameras, smart home control, and can use existing sensors in your home. The drawback is that it costs significantly more than the Cove system.
+- You are on a budget
+- You are comfortable installing the system yourself
+- You only need core security features
+- You want security cameras that you can use if you cancel your service
 
-**Do Cove or Vivint require a contract?**
+Get Vivint if:
 
-No, both are month-to-month services. You can cancel at any time without a cancellation fee.
+- You want a smart home system (and to control everything from one app)
+- You want someone else to install the system for you
+- You have an existing hardwired security system in your home
+- You want the best security cameras (with “deter mode”)
 
-**How much do Cove and Vivint cost per month?**
+If you want a smart home system and don’t mind paying a bit more for the best security cameras, I’d go with Vivint.
 
-Cove costs $23 per month for security only and $33 per month for security and cameras. Vivint starts at $24.99 for security and goes up from there.
+## Frequently Asked Questions
 
-**Can I install Vivint myself?**
+Which is better, Cove or Vivint?
 
-No, you have to have a Vivint technician install the system.
+They are both excellent security systems. The Vivint system has more features (and costs more) and the Cove system is a basic security system at a lower price. I recommend the Vivint system if you want a smart home and the best security cameras. I recommend the Cove system if you are more focused on a low-cost security system.
 
-**Does Cove work with smart home devices?**
+Is there a monthly fee for Cove?
 
-No, Cove doesn’t support any smart home devices.
+Yes, there’s a $23 per month plan for security only and a $33 per month plan for security and cameras.
 
-**Can Vivint use the sensors that are already in my house?**
+Can you cancel Cove or Vivint at any time?
 
-Yes, if you have an existing hardwired security system, Vivint can use many of those sensors.
+Yes, both systems are month-to-month and you can cancel at any time (without a penalty).
 
-**What happens to the cameras if you cancel your service?**
+If I cancel, what happens to the security cameras?
 
-If you cancel Cove, the cameras continue to work with the Eufy app. If you cancel Vivint, you lose access to their app and can only view the cameras from the panel.
+If you cancel your Cove service, you can still use the security cameras because they are just Eufy cameras. If you discontinue your service with Vivint you can no longer use the app to access the cameras, but you can still view them on the security panel.
 
-**Do they work if the Wi-Fi goes down?**
+Can Vivint use the security sensors I already have in my home?
 
-Yes, both systems have a cellular backup. The cameras also keep recording if you lose Wi-Fi.
+Yes, Vivint can “take over” an existing hardwired security system in your home. In some cases, they can even use wireless sensors from other security companies.

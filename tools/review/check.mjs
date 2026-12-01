@@ -114,18 +114,16 @@ if (fm.metaDescription) {
   if (fm.subtitle && d.includes(fm.subtitle)) add("FAIL", "meta description", "repeats the subtitle word for word");
   if (fm.title && d.includes(fm.title)) add("FAIL", "meta description", "repeats the title word for word");
   if (/\b(in this (article|post|guide|review)|learn more|click here)\b/i.test(d)) add("FAIL", "meta description", "talks about the page");
-  // Style guide 5.2 rule 1: every content word of the main keyword, in the keyword's order.
-  // The keyword comes from --keyword, or from the slug when it's omitted.
-  const norm = (t) => t.toLowerCase().replace(/-/g, "");
-  const stop = new Set(["vs", "versus", "review", "reviews", "how", "to", "the", "a", "an", "does", "do", "is", "are", "of", "for", "and", "or", "with", "my", "your"]);
-  const keyword = (opt("keyword") ?? slug.replace(/-v\d+$/, "").replace(/-/g, " ")).toLowerCase();
-  const kwWords = keyword.split(/\s+/).filter((w) => w && !stop.has(w));
-  const metaWords = norm(d).split(/[^a-z0-9$%]+/);
-  const positions = kwWords.map((w) => metaWords.findIndex((m) => m === norm(w) || m === norm(w) + "s" || m + "s" === norm(w)));
-  const missing = kwWords.filter((w, i) => positions[i] < 0);
-  if (missing.length) add("WARN", "meta description keyword", `missing "${missing.join('", "')}" from the keyword "${keyword}"`);
-  else if (positions.some((p, i) => i > 0 && p < positions[i - 1])) add("WARN", "meta description keyword", `keyword words out of order ("${keyword}")`);
-  else add("PASS", "meta description keyword", `uses "${kwWords.join(" ... ")}" in order`);
+  // Style guide 5.2 rule 1: the exact main keyword, word for word and in order.
+  // The keyword comes from --keyword (FAIL when missing), or from the slug when it's omitted
+  // (WARN when missing, since a slug isn't always the keyword).
+  const given = opt("keyword");
+  const keyword = (given ?? slug.replace(/-v\d+$/, "").replace(/-/g, " ")).toLowerCase().trim();
+  const words_ = (t) => t.toLowerCase().replace(/[-‐-―]/g, " ").split(/[^a-z0-9$%/]+/).filter(Boolean);
+  const kw = words_(keyword), meta = words_(d);
+  const found = kw.length > 0 && meta.some((_, i) => kw.every((w, j) => meta[i + j] === w));
+  if (found) add("PASS", "meta description keyword", `uses the exact keyword "${keyword}"`);
+  else add(given ? "FAIL" : "WARN", "meta description keyword", `missing the exact keyword "${keyword}"${given ? "" : " (from the slug; pass --keyword if the keyword differs)"}`);
 } else add("FAIL", "meta description", "missing");
 
 // Subtitle
