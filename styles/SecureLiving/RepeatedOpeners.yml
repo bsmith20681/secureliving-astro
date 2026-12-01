@@ -1,0 +1,9 @@
+# Style guide Part 6.
+# writing-rules §7. Three sentences in a row that start with the same word.
+extends: existence
+message: "Three sentences in a row start with the same word. Merge two of them or start one with the action."
+level: suggestion
+scope: paragraph
+nonword: true
+tokens:
+  - '(?:^|[.?!]\s+)(\w+)\b[^.?!]*[.?!]\s+\1\b[^.?!]*[.?!]\s+\1\b'

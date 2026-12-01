@@ -1,0 +1,17 @@
+# Style guide Part 4, Capitalization. Italics for emphasis, not all caps.
+extends: existence
+message: "Use italics for emphasis, not '%s'."
+level: warning
+ignorecase: false
+tokens:
+  - ONLY
+  - NEVER
+  - ALWAYS
+  - NOT
+  - DON'T
+  - DOESN'T
+  - MUST
+  - VERY
+  - REALLY
+  - EVERY
+  - HUGE

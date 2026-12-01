@@ -1,0 +1,7 @@
+# Style guide Part 4, Punctuation.
+extends: existence
+message: "No exclamation points."
+level: error
+nonword: true
+tokens:
+  - '\w!(?=\s|$|")'

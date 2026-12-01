@@ -1,0 +1,9 @@
+# Style guide Part 4, Numbers. Times of day are AP style: "8 p.m.", "11 p.m. to 6 a.m.".
+# (Adapted from the SecurityOrg style in model-data-prep.)
+extends: existence
+message: "Write times as 'a.m.' or 'p.m.' ('8 p.m.'), not '%s'."
+level: warning
+scope: [paragraph, list]
+nonword: true
+tokens:
+  - '(?<=\d)\s?(?:AM|PM|am|pm|A\.M\.|P\.M\.)\b'

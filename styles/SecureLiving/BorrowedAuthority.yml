@@ -1,0 +1,18 @@
+# Style guide Parts 1 and 6.
+# writing-rules §17. An unnamed authority standing in for what was actually said.
+# Ben's proof is what he did, so lean on that instead.
+extends: existence
+message: "'%s' leans on an unnamed authority. Name the source and what it said, or use what Ben saw himself."
+level: warning
+ignorecase: true
+tokens:
+  - 'experts (?:say|agree|argue|believe|recommend|suggest)'
+  - 'according to (?:experts|industry|many)'
+  - 'studies (?:show|suggest|have shown)'
+  - 'research (?:shows|suggests|has shown)'
+  - 'industry (?:reports|experts|insiders)'
+  - '(?:many|some) (?:users|customers|people|reviewers|homeowners|critics) (?:say|report|agree|have reported|complain|claim)'
+  - 'it is (?:widely )?(?:believed|known|said) that'
+  - 'widely (?:regarded|considered)'
+  - 'expert[- ]tested'
+  - 'our experts'

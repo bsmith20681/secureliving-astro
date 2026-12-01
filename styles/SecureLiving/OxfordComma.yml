@@ -1,0 +1,12 @@
+# Style guide Part 4, Punctuation.
+# Ben uses the serial comma: 97 three-item lists have it and 6 don't, all six in the
+# newest articles ("police, fire and medical"). This catches a missing comma at the
+# end of a three-item list. Choice questions ("Which is cheaper, Cove or Ring?") and
+# fixed pairs ("with or without") are skipped.
+extends: existence
+message: "Use a serial comma before '%s' in a list of three or more ('police, fire, and medical')."
+level: suggestion
+scope: sentence
+nonword: true
+tokens:
+  - '(?<=(?:^|[^,]\s)(?:a |an |the |my )?\w+, (?!with\b|more\b|sooner\b|one\b|two\b|now\b|you\b|I\b|it\b|they\b|we\b|but\b|so\b|and\b|which\b|then\b)(?:a |an |the |my )?\w+ )(?:and|or)(?= (?:a |an |the |my )?\w+(?:[.!:]|\s*$))'

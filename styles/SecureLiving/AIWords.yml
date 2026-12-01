@@ -1,0 +1,55 @@
+# Style guide Part 6, "Words to avoid".
+extends: existence
+message: "Avoid '%s'. Say the specific thing instead."
+level: warning
+ignorecase: true
+tokens:
+  - additionally
+  - crucial
+  - delve
+  - delves
+  - delving
+  - '(?<!Whole Home )enhanc(?:e|es|ed|ing|ement|ements)'
+  - robust
+  - seamless
+  - seamlessly
+  - pivotal
+  - landscape
+  - showcase
+  - showcases
+  - testament
+  - underscore
+  - underscores
+  - vibrant
+  - game[- ]changer
+  - game[- ]changing
+  - elevate
+  - elevates
+  - comprehensive
+  - cutting[- ]edge
+  - meticulous
+  - meticulously
+  - intricate
+  - valuable
+  - key (?:feature|features|factor|factors|difference|differences|takeaway|takeaways|benefit|benefits|consideration|considerations)
+  - 'unlock(?:s|ed|ing)?(?!(?:\s+[\w''-]+){0,3}?\s+(?:doors?|locks?|deadbolts?)\b)(?!\s+(?:it|them|remotely|from)\b)'
+  - align(?:s|ed)? with
+  - bolster(?:s|ed|ing)?
+  - deep dive
+  - garner(?:s|ed|ing)?
+  - interplay
+  - intricac(?:y|ies)
+  - tapestry
+  - highlight(?:s|ed|ing)?
+  - leverag(?:e|es|ed|ing)
+  - streamlin(?:e|es|ed|ing)
+  - realm
+  - ever-(?:evolving|changing)
+  - empower(?:s|ed|ing)?
+  - embark(?:s|ed|ing)?
+  - holistic
+  - nuanced?
+  - 'navigat(?:e|es|ing) the (?:world|options|choices|process|complexities|maze|landscape)'
+  - unleash(?:es|ing)?
+  - look no further
+  - 'in today''s (?:world|digital age|fast-paced)'

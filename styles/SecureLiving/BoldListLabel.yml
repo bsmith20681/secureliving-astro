@@ -1,0 +1,12 @@
+# Style guide Part 4, Bold and italics.
+# writing-rules §19. Don't bold a label at the start of a list item. The blog-writer
+# skill allows it in one place: a short similarities or differences list in a
+# comparison, where each item starts with the category it covers. Comparisons use
+# that list every time, so this is a suggestion, not a warning.
+extends: existence
+message: "Bold label at the start of a list item. Fine in a comparison's similarities or differences list. Anywhere else, drop the bold or turn the list into prose."
+level: suggestion
+scope: raw
+nonword: true
+tokens:
+  - '(?m)^[ \t]*(?:[-*+]|\d+\.)[ \t]+\*\*[^*\n]{1,40}(?::\*\*|\*\*:)'

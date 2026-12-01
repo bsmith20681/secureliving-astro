@@ -1,0 +1,16 @@
+# Typos. Vocabulary: styles/config/vocabularies/SecureLiving/accept.txt
+# Spellcheck (replaces Vale.Spelling). Words in the SecureLiving vocabulary
+# (styles/config/vocabularies/SecureLiving/accept.txt) are accepted as spelled there.
+#
+# The filters only apply to spelling. They skip lowercase brand slugs that Vale reads
+# in .mdx frontmatter (company: "vivint", image paths) and variants that Brands or
+# Terms already report, so one mistake gets one alert. Don't move these into
+# accept.txt: Vale treats vocabulary entries as exceptions to every rule, which would
+# switch off the brand checks.
+extends: spelling
+message: "Did you really mean '%s'?"
+level: error
+filters:
+  - '(?i)(?:adt|vivint|simplisafe|eufy|cove|ring|wi-?fi|diy|z-?wave|ethernet|zigbee|alexa)(?:''s)?'
+  - '(?i)(?:glassbreak|doorlocks?)'
+  - 'topLevel'

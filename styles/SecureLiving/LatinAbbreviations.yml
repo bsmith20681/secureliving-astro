@@ -1,0 +1,9 @@
+# Style guide Part 4, "Abbreviations". Write "including", "for example", or "that is".
+extends: existence
+message: "Avoid '%s'. Use 'including', 'for example', 'like', or 'that is'."
+level: warning
+nonword: true
+tokens:
+  - '\b[Ee]tc\.'
+  - '\b[Ee]\.g\.'
+  - '\b[Ii]\.e\.'

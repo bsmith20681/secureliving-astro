@@ -1,0 +1,9 @@
+# Style guide Part 4, Punctuation.
+# Ben writes "Cove vs Vivint" with no period.
+extends: substitution
+message: "Write 'vs' without a period."
+level: warning
+ignorecase: true
+nonword: true
+swap:
+  '\bvs\.(?=\s)': vs

@@ -1,0 +1,21 @@
+# Style guide Part 6 (writing-rules §9, §29).
+extends: existence
+message: "Stacked hedge or filler: '%s'."
+level: warning
+ignorecase: true
+tokens:
+  - could potentially
+  - might potentially
+  - may potentially
+  - might arguably
+  - it's worth noting that
+  - it is worth noting that
+  - it's important to note that
+  - it is important to note that
+  - arguably
+  - 'it(?:''s| is) possible that'
+  - to be fair
+  - it could be argued
+  - to some extent
+  - it should be noted that
+  - for all intents and purposes

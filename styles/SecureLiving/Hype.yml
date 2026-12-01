@@ -1,0 +1,30 @@
+# Style guide Parts 3 and 6.
+# writing-rules §16 and "SecureLiving articles": persuade with the price, the
+# feature, the contract term, or who it suits, not with empty adjectives.
+extends: existence
+message: "'%s' is hype. Replace it with the concrete reason to buy: a price, a feature, the contract terms, or who it fits."
+level: warning
+ignorecase: true
+tokens:
+  - stunning
+  - groundbreaking
+  - renowned
+  - breathtaking
+  - top[- ]notch
+  - top[- ]tier
+  - best[- ]in[- ]class
+  - world[- ]class
+  - state[- ]of[- ]the[- ]art
+  - unparalleled
+  - unmatched
+  - second to none
+  - must[- ]have
+  - nestled
+  - in the heart of
+  - diverse array
+  - exemplif(?:y|ies|ied)
+  - commitment to
+  - unbeatable
+  - incredibl[ey]
+  - amazing(?:ly)?
+  - mind[- ]blowing

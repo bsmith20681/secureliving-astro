@@ -1,0 +1,29 @@
+# Style guide Part 1.
+# Ben's articles use contractions about 25 times per 1,000 words ("don't" 159 times
+# against "do not" 12). Spelled-out forms sound stiff in his voice.
+extends: substitution
+message: "Ben uses contractions. Consider '%s' instead of '%s'."
+level: suggestion
+ignorecase: true
+swap:
+  do not: don't
+  does not: doesn't
+  did not: didn't
+  is not: isn't
+  are not: aren't
+  was not: wasn't
+  were not: weren't
+  cannot: can't
+  can not: can't
+  will not: won't
+  would not: wouldn't
+  should not: shouldn't
+  could not: couldn't
+  have not: haven't
+  has not: hasn't
+  I am: I'm
+  you are: you're
+  they are: they're
+  I will: I'll
+  you will: you'll
+  I have (?=been|had|used|tested|owned|installed|seen|never|always|found|paid): I've

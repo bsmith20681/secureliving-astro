@@ -1,0 +1,17 @@
+# Style guide 5.7.
+# blog-writer "Conclusions" rule 3: end on a recommendation for a specific reader,
+# never on a send-off.
+extends: existence
+message: "'%s' is a send-off. End on a recommendation for a specific kind of reader, or on the next step."
+level: warning
+ignorecase: true
+tokens:
+  - 'only you can decide'
+  - 'whichever (?:one |system )?you choose'
+  - 'stay safe'
+  - 'happy (?:shopping|hunting)'
+  - 'there''s nothing more important than'
+  - 'the decision is (?:yours|up to you)'
+  - '(?:it''s|it is) (?:entirely )?up to you'
+  - 'both are (?:great|excellent|solid) (?:options|choices)'
+  - 'there''s no (?:clear|right) (?:winner|answer)'

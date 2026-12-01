@@ -1,0 +1,7 @@
+# Style guide Parts 3 and 6. Allowed only when Ben said it, and never as a closing line.
+extends: existence
+message: "'peace of mind' is allowed only when it's Ben's own phrase, and never as a closer."
+level: warning
+ignorecase: true
+tokens:
+  - peace of mind

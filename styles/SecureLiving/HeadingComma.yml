@@ -1,0 +1,11 @@
+# Style guide 5.5 rule 16 and Part 7 (Ben's Preferences).
+# From Ben's feedback on how-to-cancel-adt: "Avoid these double statements with a
+# comma in the headers" ("What Happens To The Equipment, And What To Switch To").
+extends: existence
+message: "Two statements joined by a comma in a heading. Pick the one the section is about, or split the section."
+level: warning
+scope: [heading.h2, heading.h3, heading.h4]
+ignorecase: true
+nonword: true
+tokens:
+  - ', (?:and|or|but|plus) (?:what|how|why|which|when|where|who|is|are|do|does|can|should|the|my|your)\b'

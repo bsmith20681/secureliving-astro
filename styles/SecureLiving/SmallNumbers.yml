@@ -1,0 +1,10 @@
+# Style guide Part 4, Numbers (one through nine are spelled out). Durations under 10 are usually spelled out: "three-year contract", "six-month
+# money-back guarantee", "seven days with Plus". Numerals stay for 10 and up, and
+# for minutes, seconds, and specs ("30 minutes", "36 months", "28 seconds").
+extends: existence
+message: "Spell out small numbers in durations ('three-year', 'six months'), not '%s'."
+level: suggestion
+scope: [paragraph, list]
+nonword: true
+tokens:
+  - '(?<![\d.,$/])\b[1-9][- ](?:year|month|week|day)s?\b'

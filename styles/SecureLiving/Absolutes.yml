@@ -1,0 +1,15 @@
+# Style guide Part 2, rule 9. No absolutes the sources can't back.
+extends: existence
+message: "'%s' is an absolute. Keep it only if the sources back it."
+level: suggestion
+ignorecase: true
+tokens:
+  - perfect
+  - perfectly
+  - flawless
+  - flawlessly
+  - foolproof
+  - impenetrable
+  - 100% secure
+  - (?:completely|totally) secure
+  - never fails

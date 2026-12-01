@@ -1,0 +1,9 @@
+# Style guide Part 6.
+# writing-rules §10. Keep the hyphen before the noun ("a well-designed app") and drop
+# it after ("the app is well designed").
+extends: existence
+message: "Drop the hyphen after the noun: '%s'. Keep it only before a noun ('a well-designed app')."
+level: suggestion
+ignorecase: true
+tokens:
+  - '(?:is|are|was|were|be|been|feels?|seems?|looks?|sounds?) (?:really |very |pretty )?(?:high-quality|well-known|well-designed|well-made|well-built|long-term|short-term|real-time|low-cost|high-end|easy-to-use|budget-friendly|full-featured)'

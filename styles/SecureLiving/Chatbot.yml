@@ -1,0 +1,17 @@
+# Style guide Part 6 (writing-rules §22).
+extends: existence
+message: "Chatbot residue: '%s'."
+level: error
+ignorecase: true
+tokens:
+  - I hope this helps
+  - hope this helped
+  - great question
+  - happy to help
+  - feel free to
+  - let me know
+  - would you like me to
+  - want me to
+  - as an AI
+  - you're absolutely right
+  - here is (?:a|an|the) (?:overview|summary|breakdown|rewrite|draft)

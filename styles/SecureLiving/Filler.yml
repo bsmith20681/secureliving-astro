@@ -1,0 +1,34 @@
+# Style guide Part 4 "Plain words" and Part 6 (writing-rules §29).
+extends: substitution
+message: "Use '%s' instead of '%s'."
+level: warning
+ignorecase: true
+swap:
+  in order to: to
+  due to the fact that: because
+  has the ability to: can
+  have the ability to: can
+  at this point in time: now
+  in the event that: if
+  a wide range of: many
+  utilize: use
+  utilizes: uses
+  utilized: used
+  utilizing: using
+  each and every: every
+  more and more: more
+  simple and straightforward: simple
+  end result: result
+  added bonus: bonus
+  past history: history
+  make a decision: decide
+  owing to the fact that: because
+  at the present time: now
+  prior to: before
+  with regard to: about
+  in regards to: about
+  with respect to: about
+  first and foremost: first
+  whether or not: whether
+  is equipped with: has
+  comes equipped with: comes with

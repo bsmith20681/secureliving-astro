@@ -1,0 +1,11 @@
+# Style guide Part 4, "Plain words". Use a number when the sources give one.
+extends: existence
+message: "'%s' is vague. Use a number or 'most' if the sources give one."
+level: suggestion
+ignorecase: true
+tokens:
+  - a lot of
+  - lots of
+  - tons of
+  - many people
+  - some people

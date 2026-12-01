@@ -1,0 +1,31 @@
+# Style guide Part 4, Brand and product names. Brand and product spellings as Ben writes them.
+# Wi-Fi: keep the keyword's spelling when it's the exact keyword in a title or heading. Case-sensitive on purpose.
+# The lookarounds skip slugs in frontmatter and paths (company: "vivint",
+# ../assets/simplisafe/...), which Vale reads in .mdx files. Vale drops the quotes,
+# so a value that is one bare word on its own line is skipped too, and so are
+# domain names (simplisafe.com).
+extends: substitution
+message: "Spell it '%s', not '%s'."
+level: warning
+ignorecase: false
+swap:
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)(?:[Ss]implisafe|SIMPLISAFE|Simpli [Ss]afe|simpliSafe)(?![/"\w-]|\.[a-z])': SimpliSafe
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)(?:Adt|adt)(?![/"\w-]|\.[a-z])': ADT
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)(?:vivint|VIVINT)(?![/"\w-]|\.[a-z])': Vivint
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)(?:eufy|EUFY)(?![/"\w-]|\.[a-z])': Eufy
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)(?:WiFi|Wifi|wifi|WIFI|wi-fi|Wi-fi|WI-FI)(?![/"\w-]|\.[a-z])': Wi-Fi
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)(?:Z-wave|z-wave|Zwave|ZWave|zwave|Z wave|Z Wave)(?![/"\w-]|\.[a-z])': Z-Wave
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)(?:zigbee|ZigBee)(?![/"\w-]|\.[a-z])': Zigbee
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)(?:Diy|diy)(?![/"\w-]|\.[a-z])': DIY
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)(?:Youtube|youtube|YOUTUBE)(?![/"\w-]|\.[a-z])': YouTube
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)(?:iphone|Iphone|IPhone)(?![/"\w-]|\.[a-z])': iPhone
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)alexa(?![/"\w-]|\.[a-z])': Alexa
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)(?:Smartthings|smartthings)(?![/"\w-]|\.[a-z])': SmartThings
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)(?:Homekit|homekit|Home Kit)(?![/"\w-]|\.[a-z])': HomeKit
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)(?:AirBnB|AirBNB|airbnb)(?![/"\w-]|\.[a-z])': Airbnb
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)bluetooth(?![/"\w-]|\.[a-z])': Bluetooth
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)ethernet(?![/"\w-]|\.[a-z])': Ethernet
+  'Google nest': Google Nest
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)(?:alarm\.com|Alarm\.Com)(?![/"\w-]|\.[a-z])': Alarm.com
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)FrontPoint(?![/"\w-]|\.[a-z])': Frontpoint
+  '(?<![/"\w.-])(?!(?<=^)\S+\s*$)abode(?![/"\w-]|\.[a-z])': Abode

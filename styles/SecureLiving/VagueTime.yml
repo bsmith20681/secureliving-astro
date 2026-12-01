@@ -1,0 +1,15 @@
+# Style guide Part 2, rule 10. Name the year so the article reads right later.
+# Promotions dated to the recording ("When I recorded my video...") are fine.
+extends: existence
+message: "'%s' goes stale. Name the year ('in 2026', 'since 2024')."
+level: warning
+ignorecase: true
+tokens:
+  - this year
+  - last year
+  - next year
+  - recently
+  - in recent years
+  - nowadays
+  - these days
+  - in the (?:past|last) \d+ (?:months|years)

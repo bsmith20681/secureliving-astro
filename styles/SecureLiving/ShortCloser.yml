@@ -1,0 +1,10 @@
+# Style guide Part 6.
+# writing-rules §2 and the house rule "no one-line paragraphs that restate the
+# paragraph before them". Flags a paragraph that is one short That/This/It line.
+extends: existence
+message: "One-line closer paragraph. If it restates the paragraph above, cut it. If it adds a fact, merge it into that paragraph."
+level: warning
+scope: paragraph
+nonword: true
+tokens:
+  - '^(?:And |So )?(?:That|This|It)(?:''s| is| was| makes| says)\b[^.!?]{0,30}[.!?]$'

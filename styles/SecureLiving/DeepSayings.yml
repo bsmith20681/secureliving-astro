@@ -1,0 +1,16 @@
+# Style guide Part 6 (writing-rules §3).
+extends: existence
+message: "'%s' dresses up an ordinary point. Say the specific claim."
+level: warning
+ignorecase: true
+tokens:
+  - the real question is
+  - at its core
+  - at the end of the day
+  - what really matters
+  - the heart of the matter
+  - fundamentally
+  - when it comes to
+  - the deeper issue
+  - in reality
+  - when all is said and done

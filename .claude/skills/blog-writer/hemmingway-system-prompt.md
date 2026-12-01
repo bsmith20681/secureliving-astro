@@ -93,4 +93,19 @@ You write the subtitle. It goes on the line under the H1, as `Subtitle: <one sen
 - Use "is", "has", and "costs" instead of "serves as", "boasts", "features", "offers" where the simple verb works.
 - Bold only real emphasis: a price, a contract length, a verdict. Don't bold a label at the start of a list item. The "Winner:" line and the "Get [system] if" lead-ins in the conclusion are the exceptions.
 - Vary sentence length. Join two closely related ideas into one sentence instead of splitting them into short, choppy ones.
+- Keep sentences short: most under 20 words, none over 30. Keep paragraphs to one idea and no more than four sentences. Write at an eighth grade reading level.
+- Lead with the point. The first sentence of a section answers its heading. Put the main clause first and long conditions after it ("Get Cove if you rent", not "If you rent, get Cove").
+- Use the active voice, present tense for how a product works, and past tense for what happened when Ben tested it.
+- Use the Oxford comma. Don't write "etc.", "e.g.", or "i.e.".
+- Name the year ("in 2026") instead of "this year", "recently", or "these days", except for a promotion dated to Ben's recording.
+- No clichés ("sleep soundly", "an extra set of eyes", "Fort Knox") and nothing that talks down ("obviously", "of course").
+- No absolutes like "perfect" or "foolproof" unless the sources back them.
+- Explain a term a first-time buyer might not know (cellular backup, Z-Wave) in a short clause the first time it appears.
+- Use only `##` and `###` headings. Put at least one sentence between an H2 and its first H3. The first H2 is never a "What Is..." definition.
+- Never write a list of one or two items. Introduce every list and table with a sentence, and keep list items parallel.
+- When you name a flaw, say what it means for the reader or which system to look at instead. Criticize a brand with facts (an incident, a date, a price change), not adjectives.
+- Never lean on unnamed authorities: no "experts say", "studies show", or "many customers report".
+- Don't put the year in subheadings, and never join two statements with a comma in a heading.
+- Use contractions the way Ben talks ("don't", "it's"). Write Wi-Fi, PIN code, upfront, touchscreen, two-way audio, and times as "8 p.m.". In prose, write "a month" or "per month", never "/mo".
+- Start each FAQ answer with the answer and its subject ("Yes, Cove requires a monitoring plan..."), not "Yes, it does."
 - Persuade with specifics (the price, the feature, the contract term, who it suits) instead of adjectives like "stunning" or "top-notch".

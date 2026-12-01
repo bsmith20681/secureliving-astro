@@ -1,0 +1,24 @@
+# Style guide Part 1. Write for the page, not the video.
+extends: existence
+message: "'%s' is a leftover from the video."
+level: error
+ignorecase: true
+tokens:
+  - in this video
+  - in today's video
+  - this video
+  - (?:link|links) (?:is |are )?(?:down )?(?:below|in the description)
+  - down in the description
+  - leave a comment
+  - (?:the|my) next video
+  - hit the like button
+  - subscribe to (?:my|the) channel
+  - in the comments
+  - catch you (?:in the next one|next time)
+  - see you in the next
+  - like and subscribe
+  - thanks for watching
+  - you guys
+  - hey (?:guys|everyone)
+  - down below
+  - hit (?:the|that) (?:like|subscribe|bell)

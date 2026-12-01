@@ -1,0 +1,9 @@
+# Style guide Part 4, Prices. Ranges in prose use "to": "$39.99 to $54.99 per month", "$500 to $1,000". The
+# dash form belongs in tables.
+extends: existence
+message: "Write the range with 'to' ('$20 to $60'), not '%s'."
+level: suggestion
+scope: [paragraph, list]
+nonword: true
+tokens:
+  - '\$[\d,]+(?:\.\d\d)?\s?[-–—]\s?\$?[\d,]+(?:\.\d\d)?'

@@ -1,0 +1,22 @@
+# Style guide Part 6 (writing-rules §2) and 5.7. Lines that ask the reader to pause instead of adding a fact.
+extends: existence
+message: "Closer that adds nothing: '%s'."
+level: error
+ignorecase: true
+tokens:
+  - that's the real win
+  - that is the real win
+  - that distinction matters
+  - let that sink in
+  - read that again
+  - you can't go wrong with either
+  - you can't go wrong either way
+  - the choice is yours
+  - the choice is clear
+  - full stop
+  - end of story
+  - simple as that
+  - enough said
+  - make no mistake
+  - says it all
+  - (?:that|this) (?:distinction |difference )?(?:really )?matters\.

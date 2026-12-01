@@ -1,0 +1,29 @@
+# Style guide Part 6 (writing-rules §4). A run-up announces the point instead of making it.
+extends: existence
+message: "Run-up: cut '%s' and make the point."
+level: error
+ignorecase: true
+tokens:
+  - let's dive
+  - let's explore
+  - let's break (?:it|this|that) down
+  - let's take a (?:closer )?look
+  - let's get (?:into it|started)
+  - here's the thing
+  - here's the deal
+  - here's what you need to know
+  - without further ado
+  - the bottom line\?
+  - honestly\?
+  - real talk
+  - let's be honest
+  - quick note
+  - heads up
+  - let's (?:jump|get) (?:in|into|right)
+  - let's (?:talk|face it)
+  - here's the (?:kicker|truth|bottom line)
+  - the short answer\?
+  - now let's (?:look|talk|move|get)
+  - with that out of the way
+  - I'll be honest
+  - truth be told

@@ -1,0 +1,11 @@
+# Style guide Part 1. Ben writes as "I", never "we" or "our".
+extends: existence
+message: "Write as 'I', not '%s'. (Fine inside a quote from someone else.)"
+level: error
+ignorecase: false
+nonword: true
+tokens:
+  - '\b[Ww]e\b'
+  - '\b[Ww]e''(?:ve|re|ll|d)\b'
+  - '\b[Oo]ur(?:s|selves)?\b'
+  - '\bus\b'

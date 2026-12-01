@@ -1,0 +1,13 @@
+# Style guide Part 6 (writing-rules §18). Use is, has, or costs where they work.
+extends: substitution
+message: "Consider '%s' instead of '%s'."
+level: suggestion
+ignorecase: true
+swap:
+  serves as: is
+  stands as: is
+  functions as: is
+  boasts: has
+  operates as: is
+  boast: have
+  features (?:a|an): has a

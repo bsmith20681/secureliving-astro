@@ -1,0 +1,12 @@
+# Style guide Part 4, Prices. In prose, "a month" or "per month". "$29.99/mo" is for tables only,
+# so table cells and frontmatter aren't checked. (Adapted from the SecurityOrg style.)
+extends: substitution
+message: "In prose, write '%s' (or 'a month'), not '%s'. '/mo' is for tables."
+level: warning
+scope: [paragraph, list]
+ignorecase: true
+nonword: true
+swap:
+  '(?<=\$[\d,]{1,7}(?:\.\d\d)?) ?/ ?(?:mo\b\.?|month\b)': ' per month'
+  '(?<=\$[\d,]{1,7}(?:\.\d\d)?) monthly\b': ' per month'
+  '(?<=\$[\d,]{1,7}(?:\.\d\d)?) ?/ ?(?:yr\b\.?|year\b)': ' per year'

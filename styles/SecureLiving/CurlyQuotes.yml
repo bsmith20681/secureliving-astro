@@ -1,0 +1,7 @@
+# Style guide Part 4, Punctuation. Straight quotes and apostrophes.
+extends: existence
+message: "Use straight quotes and apostrophes, not '%s'."
+level: warning
+nonword: true
+tokens:
+  - '[“”‘’]'

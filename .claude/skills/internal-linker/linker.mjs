@@ -43,7 +43,6 @@ const skipped = [];
 const articles = [];
 for (const file of readdirSync(ARTICLES_DIR).filter(f => /\.mdx?$/.test(f)).sort()) {
   const slug = file.replace(/\.mdx?$/, "");
-  if (/-v\d+$/.test(slug)) { skipped.push({ slug, reason: "draft version (-vN)" }); continue; }
   const raw = readFileSync(join(ARTICLES_DIR, file), "utf8").replace(/\r\n/g, "\n");
   const fmMatch = raw.match(/^---\n([\s\S]*?)\n---\n?/);
   if (!fmMatch) { skipped.push({ slug, reason: "no frontmatter" }); continue; }

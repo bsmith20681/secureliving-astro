@@ -1,0 +1,14 @@
+# Style guide Part 6 (writing-rules §1). Keep only when the first half corrects something readers believe.
+extends: existence
+message: "'%s' sets up a contrast. Keep it only if readers actually believe the first half. Otherwise state the point."
+level: warning
+ignorecase: true
+tokens:
+  - not just
+  - not only
+  - not merely
+  - it'?s not [^.,]{1,40}, it'?s
+  - isn't about [^.]{1,40}, it'?s
+  - rather than
+  - more than just
+  - ', no (?:guessing|fuss|hassle|surprises|strings attached)'

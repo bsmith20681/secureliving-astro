@@ -1,0 +1,10 @@
+# Style guide Parts 1 and 4.
+# Hemmingway prompt: "Don't start sentence after sentence with 'If you'." Report
+# what happened first, then advise.
+extends: existence
+message: "Back-to-back sentences start with 'If you'. Report what happened first, then advise once."
+level: warning
+scope: paragraph
+nonword: true
+tokens:
+  - '(?:^|[.?!]\s+)If you\b[^.?!]*[.?!]\s+If you\b'

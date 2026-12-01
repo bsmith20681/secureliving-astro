@@ -1,0 +1,9 @@
+# Style guide 5.5. The year goes in the title, not in subheadings, so headings don't go stale.
+# A best-of's ranked-list H2 sometimes carries it, so this is a suggestion.
+extends: existence
+message: "Keep the year in the title. Drop '%s' from this subheading."
+level: suggestion
+scope: [heading.h2, heading.h3, heading.h4, heading.h5, heading.h6]
+nonword: true
+tokens:
+  - '\b20[2-3]\d\b'

@@ -21,9 +21,6 @@
 // Every change is recorded, and Ctrl+Z in edit mode restores the file to how
 // it was before the latest one, up to 50 steps back.
 //
-// A "Comment" toggle saves feedback on a block (like, dislike, or fix this
-// article) to feedback/comments.jsonl without changing the article.
-//
 // Loaded from astro.config.mjs only during `astro dev`.
 import { createHash } from 'node:crypto';
 import fs from 'node:fs/promises';
@@ -39,7 +36,6 @@ const MOVE_API = '/_live-edit/move';
 const FIELD_API = '/_live-edit/field';
 const DELETE_API = '/_live-edit/delete';
 const UNDO_API = '/_live-edit/undo';
-const COMMENT_API = '/_live-edit/comment';
 
 const hashOf = (text) => createHash('sha1').update(text).digest('hex').slice(0, 12);
 
@@ -298,96 +294,6 @@ async function handleField(req, res) {
   send(res, 405, { error: 'Method not allowed' });
 }
 
-// --- Comments ----------------------------------------------------------------
-// Comment mode saves feedback on a block to feedback/comments.jsonl, one JSON
-// object per line. The article file is never touched. The learn-feedback skill
-// reads the open comments and turns them into skill rules or article fixes.
-const FEEDBACK_FILE = path.join(ROOT, 'feedback', 'comments.jsonl');
-const KINDS = new Set(['like', 'dislike', 'fix']);
-
-async function readComments() {
-  try {
-    const text = await fs.readFile(FEEDBACK_FILE, 'utf8');
-    return text.split('\n').filter((l) => l.trim()).map((l) => JSON.parse(l));
-  } catch (err) {
-    if (err.code === 'ENOENT') return [];
-    throw err;
-  }
-}
-
-async function handleComment(req, res) {
-  const url = new URL(req.url, 'http://localhost');
-
-  // The page's open comments, each located in the file as it is now, so the
-  // client can mark the blocks they belong to even after edits.
-  if (req.method === 'GET') {
-    const fileParam = url.searchParams.get('file');
-    if (!/\.mdx?$/.test(fileParam ?? '')) return send(res, 400, { error: 'Invalid request' });
-    const file = path.resolve(ROOT, fileParam);
-    if (!file.startsWith(CONTENT_DIR + path.sep)) return send(res, 400, { error: 'Invalid request' });
-    const source = await fs.readFile(file, 'utf8');
-    const comments = (await readComments())
-      .filter((c) => c.file === fileParam && c.status === 'open')
-      .map((c) => {
-        const start = c.field ? -1 : source.indexOf(c.quote);
-        return { id: c.id, kind: c.kind, comment: c.comment, field: c.field, start, end: start < 0 ? -1 : start + c.quote.length };
-      });
-    return send(res, 200, { comments });
-  }
-
-  if (req.method === 'POST') {
-    const { src, file: fileParam, field, kind, comment, page } = await readJson(req);
-    if (!KINDS.has(kind) || typeof comment !== 'string' || !comment.trim()) {
-      return send(res, 400, { error: 'Pick a kind and write a comment.' });
-    }
-    let rel;
-    let quote;
-    if (field) {
-      const file = parseFieldTarget(fileParam, field);
-      if (!file) return send(res, 400, { error: 'Invalid request' });
-      const found = findField(await fs.readFile(file, 'utf8'), field);
-      if (!found) return send(res, 400, { error: `Can't find the ${field}.` });
-      rel = fileParam;
-      quote = found.value;
-    } else {
-      const target = parseSrc(src);
-      if (!target) return send(res, 400, { error: 'Invalid request' });
-      const source = await fs.readFile(target.file, 'utf8');
-      if (hashOf(source) !== target.version) return send(res, 409, { error: STALE });
-      rel = path.relative(ROOT, target.file).split(path.sep).join('/');
-      quote = source.slice(target.start, target.end);
-    }
-    const entry = {
-      id: `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`,
-      createdAt: new Date().toISOString(),
-      file: rel,
-      page: typeof page === 'string' ? page : undefined,
-      field: field || undefined,
-      kind,
-      comment: comment.trim(),
-      quote,
-      status: 'open',
-    };
-    await fs.mkdir(path.dirname(FEEDBACK_FILE), { recursive: true });
-    await fs.appendFile(FEEDBACK_FILE, JSON.stringify(entry) + '\n', 'utf8');
-    return send(res, 200, { ok: true, id: entry.id });
-  }
-
-  // Remove an open comment (for typos or second thoughts).
-  if (req.method === 'DELETE') {
-    const { id } = await readJson(req);
-    const comments = await readComments();
-    const target = comments.find((c) => c.id === id);
-    if (!target) return send(res, 404, { error: 'Comment not found.' });
-    if (target.status !== 'open') return send(res, 400, { error: 'That comment was already processed.' });
-    const rest = comments.filter((c) => c.id !== id);
-    await fs.writeFile(FEEDBACK_FILE, rest.map((c) => JSON.stringify(c) + '\n').join(''), 'utf8');
-    return send(res, 200, { ok: true });
-  }
-
-  send(res, 405, { error: 'Method not allowed' });
-}
-
 const route = (handler) => (req, res) => {
   handler(req, res).catch((err) => send(res, 500, { error: String(err?.message ?? err) }));
 };
@@ -407,7 +313,6 @@ export default function liveEditor() {
         server.middlewares.use(DELETE_API, route(handleDelete));
         server.middlewares.use(FIELD_API, route(handleField));
         server.middlewares.use(UNDO_API, route(handleUndo));
-        server.middlewares.use(COMMENT_API, route(handleComment));
       },
     },
   };

@@ -1,0 +1,7 @@
+# Style guide Part 4, "Sentences and paragraphs". Often a glue opener.
+extends: existence
+message: "'%s' at the start of a sentence is often filler. Start with the subject."
+level: suggestion
+ignorecase: false
+tokens:
+  - There (?:is|are|was|were|will be)

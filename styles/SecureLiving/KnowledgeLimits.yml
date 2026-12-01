@@ -1,0 +1,13 @@
+# Style guide Parts 2 and 6.
+# writing-rules §23. A note about missing information, often followed by a guess.
+extends: existence
+message: "'%s' talks about missing information. Say what the source shows, or cut the sentence."
+level: warning
+ignorecase: true
+tokens:
+  - 'as of my (?:last|latest)'
+  - 'based on (?:the )?available information'
+  - 'not publicly (?:available|disclosed)'
+  - 'not widely (?:documented|known|disclosed)'
+  - 'it is believed that'
+  - 'while (?:specific )?details are limited'

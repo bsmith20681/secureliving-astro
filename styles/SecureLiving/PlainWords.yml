@@ -1,0 +1,20 @@
+# Style guide Part 4, Plain words.
+# Ben's voice is plain: "buy", "about", "use". These words read like a brochure.
+extends: substitution
+message: "Use the plainer '%s' instead of '%s'."
+level: suggestion
+ignorecase: true
+swap:
+  purchase: buy
+  purchased: bought
+  purchasing: buying
+  approximately: about
+  numerous: many
+  individuals: people
+  residence: home
+  obtain: get
+  assist: help
+  commence: start
+  sufficient: enough
+  facilitate: help
+  optimal: best

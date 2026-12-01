@@ -1,0 +1,7 @@
+# Style guide Part 4, Punctuation.
+extends: existence
+message: "No semicolons. Use a period, or join the clauses with a word."
+level: error
+nonword: true
+tokens:
+  - '(?<![Tt][Ll]);(?![Dd][Rr])'

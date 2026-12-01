@@ -1,0 +1,12 @@
+# Style guide Part 1, "Who's reading". Don't talk down to the reader.
+extends: existence
+message: "'%s' talks down to the reader. Cut it."
+level: warning
+ignorecase: true
+tokens:
+  - obviously
+  - of course
+  - needless to say
+  - it goes without saying
+  - everyone knows
+  - as you probably know

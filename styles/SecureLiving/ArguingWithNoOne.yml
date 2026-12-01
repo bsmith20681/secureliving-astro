@@ -1,0 +1,13 @@
+# Style guide Part 6 (writing-rules §5).
+extends: existence
+message: "'%s' answers an objection nobody raised."
+level: warning
+ignorecase: true
+tokens:
+  - don't get me wrong
+  - to be clear
+  - I'm not saying
+  - this isn't to say
+  - this is not to say
+  - you might think
+  - some might say

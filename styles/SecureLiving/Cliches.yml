@@ -1,0 +1,18 @@
+# Style guide Part 4, "Plain words" (adapted from The Blogsmith Style Guide).
+extends: existence
+message: "Cliché: '%s'. Say the plain thing."
+level: warning
+ignorecase: true
+tokens:
+  - word to the wise
+  - can of worms
+  - day in,? day out
+  - like clockwork
+  - plain as day
+  - time is of the essence
+  - scared to death
+  - wet behind the ears
+  - sleep (?:soundly|easy|easier|better at night)
+  - fort knox
+  - (?:an )?extra (?:set|pair) of eyes
+  - keep your loved ones safe

@@ -1,0 +1,24 @@
+# Style guide Part 6.
+# writing-rules §13. Ordinary facts dressed as milestones.
+extends: existence
+message: "'%s' inflates the point. Keep the fact and drop the significance."
+level: warning
+ignorecase: true
+tokens:
+  - 'stands? as an?'
+  - 'plays? an? (?:key|crucial|vital|pivotal|important|major) role'
+  - 'setting the stage'
+  - 'paves? the way'
+  - 'paving the way'
+  - 'evolving landscape'
+  - 'indelible'
+  - 'lasting legacy'
+  - 'the future looks bright'
+  - 'exciting times'
+  - 'a step in the right direction'
+  - 'raises? the bar'
+  - 'sets? (?:a|the) new standard'
+  - 'redefin(?:e|es|ing)'
+  - 'revolutioniz(?:e|es|ed|ing)'
+  - 'to the next level'
+  - 'next[- ]level'

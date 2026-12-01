@@ -1,0 +1,16 @@
+# Style guide Part 6 (writing-rules §25). Allowed once in a guide's intro, paragraph 2 (style guide 5.4).
+extends: existence
+message: "'%s' talks about the article instead of its subject."
+level: warning
+ignorecase: true
+tokens:
+  - in this (?:article|review|guide|post|comparison|piece)
+  - (?:this|the) (?:article|review|guide|post|comparison) (?:will|covers|explains|breaks down)
+  - keep reading
+  - read on to
+  - the table below (?:compares|shows|breaks down)
+  - I'll (?:cover|go over|walk you through|break down)
+  - let me walk you through
+  - I go (?:into|over) (?:all )?(?:the )?details below
+  - the above table
+  - you've come to the right place

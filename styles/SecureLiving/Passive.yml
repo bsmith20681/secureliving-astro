@@ -1,0 +1,7 @@
+# Style guide Part 4, "Sentences and paragraphs". Active voice unless the actor doesn't matter.
+extends: existence
+message: "'%s' looks passive. Name who did it, unless that doesn't matter."
+level: suggestion
+ignorecase: true
+tokens:
+  - (?:is|are|was|were|be|been|being) (?:\w+ed|built|made|done|given|taken|shown|sold|known|seen|sent|paid|held|told) by

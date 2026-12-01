@@ -1,0 +1,10 @@
+# Style guide Part 4, Punctuation. No em or en dashes, spaced hyphens, or double hyphens in prose.
+extends: existence
+message: "Replace the dash with a period, comma, or colon, or split the sentence."
+level: error
+nonword: true
+tokens:
+  - '—'
+  - '–'
+  - '(?<=\w) -- (?=\w)'
+  - '(?<=[a-z,]) - (?=[a-z])'

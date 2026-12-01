@@ -1,0 +1,9 @@
+# Style guide Part 6.
+# writing-rules §15. An -ing phrase bolted onto a fact to make it sound deeper.
+extends: existence
+message: "'%s' is an -ing rider. Keep the fact, and keep the rider only if the source supports it."
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - ', (?:highlighting|underscoring|emphasizing|ensuring|reflecting|symbolizing|showcasing|fostering|cultivating|encompassing|contributing to)\b'

@@ -1,0 +1,37 @@
+# Style guide Part 4, Terms. House spellings, picked from what the newest articles use most.
+extends: substitution
+message: "House spelling: use '%s' instead of '%s'."
+level: warning
+ignorecase: true
+swap:
+  touch screen: touchscreen
+  touch-screen: touchscreen
+  up-front: upfront
+  up front: upfront
+  two way(?= (?:voice|talk|audio)): two-way
+  pin code: PIN code
+  glassbreak: glass break
+  glass-break: glass break
+  add ons: add-ons
+  set-up: setup
+  month to month(?= (?:contract|plan|plans|service|billing|monitoring|agreement|option)): month-to-month
+  e-mail: email
+  24-7: 24/7
+  24/7/365: 24/7
+  4k: 4K
+  2k: 2K
+  nightvision: night vision
+  smart-home: smart home
+  home-security: home security
+  key pad: keypad
+  key-pad: keypad
+  door bell: doorbell
+  doorlocks?: door lock
+  base-station: base station
+  basestation: base station
+  back-up(?= battery| connection| power): backup
+  battery back-up: battery backup
+  cell backup: cellular backup
+  self monitoring: self-monitoring
+  smart phone: smartphone
+  web site: website
