@@ -270,7 +270,7 @@ Every article is one of four types, and the type decides the shape of each part 
 | Comparison | "adt vs vivint" | Which of two systems to buy |
 | Guide | "how to cancel adt", "does simplisafe work without wifi" | A direct answer or a set of steps |
 
-Alternatives articles count as best-of. Anything that isn't a ranking, a single-product review, or an "X vs Y" is a guide. The section-by-section blueprint for each type is in `.claude/skills/blog-writer/references/article-types.md`.
+Alternatives articles count as best-of. Anything that isn't a ranking, a single-product review, or an "X vs Y" is a guide. The outline for each type, with what goes in each section and how long it runs, is in `.claude/skills/blog-writer/references/outlines.md`.
 
 ### 5.1 Titles
 

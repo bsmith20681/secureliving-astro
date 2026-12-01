@@ -28,9 +28,8 @@ This skill adds no internal links. After the article is done, run the internal-l
 Files in this skill:
 
 - `hemmingway-system-prompt.md`: the system prompt sent to Hemmingway. It's a condensed version of the style guide, because Hemmingway can't read files. **When the style guide changes, update this file to match.**
-- `references/article-types.md`: the section-by-section blueprint for each article type. Read the one section for the type you're writing.
+- `references/outlines.md`: the outline for each article type, with what goes in each section, the order, and each section's base length. Read the part for the type you're writing.
 - `references/writing-rules.md`: the full catalog of AI writing patterns (§1 to §29) with examples, and the humanize process. Style guide Part 6 is its short form.
-- `references/examples/`: one ranking article of each type from Security.org or SafeHome.org. Study the one that matches your type for structure, length, and rhythm only.
 
 ## Packets
 
@@ -47,14 +46,14 @@ A packet may also hold these. Use them when they're there:
 
 - **Additional notes** (a `.md` or `.txt` file with "notes" in the name). Everything in them belongs in the article. Where the notes and the transcript disagree, trust the notes.
 - **`searchers-intent.md`.** Who is searching and why. See "Planning For The Searcher's Intent".
-- **Competitor articles** (`<site>-<page-slug>.md`, saved in the packet). Use them for structure, length, and topic coverage only (style guide Part 2, rule 6).
+- **Competitor articles** (`<site>-<page-slug>.md`, saved in the packet). Use them only to check topic coverage and to find FAQ questions (style guide Part 2, rule 6). The structure comes from `references/outlines.md`, and they never go into Hemmingway's prompt.
 
 Skip the `hemmingway/` and `hpop/` subfolders when reading research. They hold working files.
 
 How each situation changes the work:
 
 - **No transcript and no notes.** Tell me the article will have less of my voice. Take facts and opinions from the company `.yaml` files and my existing articles on the same brands. Never invent an experience to fill the gap.
-- **No POP brief.** Ask me for the main keyword and its variations. Use the word count and heading counts in `references/article-types.md` for the type.
+- **No POP brief.** Ask me for the main keyword and its variations. Use the base section lengths in `references/outlines.md` for the type.
 - **No packet at all.** Both of the above apply. Don't stop.
 
 Anything I upload or say in the conversation overrides the packet.
@@ -74,7 +73,7 @@ When asked to write an article:
    - Read my existing articles of the same type in `src/content/articles`, and any that cover the same brands, so the new article stays consistent with them.
 3. **List the existing articles.** Build a list of every article in `src/content/articles`: slug, title, type, and main keyword. Hemmingway gets the titles so it can mention them, and the titles of the same type so its own title is different.
 4. **Settle the keywords and targets.** With a brief, take the main keyword, its variations, the target word count, the heading counts, and the term ranges from it. Write the ranges to `terms.json` (see "The Hemmingway Draft").
-5. **Build the outline.** Start from the type's blueprint in `references/article-types.md`. Fit it to the brief's section count and to what the transcript actually covers. Write every heading to style guide 5.5. Hemmingway mostly keeps the outline's headings, so they have to be right here.
+5. **Build the outline.** Follow "How to use it" in `references/outlines.md`: pick the type's sections from what the transcript actually covers, order them, and scale each section's base length so the total matches the brief's word count. Each outline line is the heading, what goes in it (naming the test details and prices from the sources), and its target words. Write every heading to style guide 5.5. Hemmingway mostly keeps the outline's headings, so they have to be right here.
 6. **Get Hemmingway's draft.** Follow "The Hemmingway Draft".
 7. **Finish the article.** Follow "The Opus Pass". It runs on Opus. If the session isn't on Opus, hand steps 7 and 8 to a subagent with `model: opus`. Give it this skill's path, the packet path, the outline, the list from step 3, and the draft's path.
 8. **Add the affiliate links.** Follow "Affiliate Links". Internal links come later, from the internal-linker skill. Leave Hemmingway's plain-text mentions of my other articles as they are.
@@ -189,7 +188,9 @@ These are not suggestions. Check each one before you finish.
 
 ## Outline
 
-<The outline from step 5: every H2 and H3 with one line on what goes there.>
+Write each section to its target length. The targets add up to the length in Hard Requirements.
+
+<The outline from step 5: every H2 and H3, what goes in it, and its target words.>
 
 ## Titles Ben Has Already Used
 
@@ -215,9 +216,6 @@ You may mention these by name where it helps the reader ("as I found in my Cove 
 ### <Brand>
 <the yaml facts that matter: pricing, contract, equipment, cameras, automation, pros, cons, promo>
 
-## Example Article (structure and length only)
-
-<the file from references/examples/ for this type, or the packet's competitor articles, in full>
 ```
 
 Rules for building it:
@@ -304,7 +302,7 @@ Write the article to `src/content/articles/<file-name>.mdx`, working in this ord
 
 ### Components
 
-Look in `src/components` before you start, in case a component has been added since this was written. The type's blueprint in `references/article-types.md` says where each one goes. The components available now:
+Look in `src/components` before you start, in case a component has been added since this was written. The type's outline in `references/outlines.md` says where each one goes. The components available now:
 
 | Component | Use |
 | --- | --- |
