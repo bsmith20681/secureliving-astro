@@ -1,10 +1,10 @@
 ---
-title: "Cove vs SimpliSafe 2026 - A Hands-on Comparison"
-subtitle: "I bought both systems, installed them in my house, and tested them side by side. Here's my honest take on which one deserves your money."
-metaDescription: "Cove vs SimpliSafe compared side by side after hands-on testing. I cover equipment, cameras, monitoring plans, pricing, and which system I actually recommend."
+title: "Cove vs SimpliSafe 2026 - Same Monthly Price, Which Is Better?"
+subtitle: "Cove is the better buy because of its lower upfront cost, but SimpliSafe has a live agent watching the cameras."
+metaDescription: "Cove costs about half as much upfront for the same $33 a month, while SimpliSafe adds live agents on its cameras for $49 and up. I installed both at home."
 category: "Home Security Systems"
-pubDate: 2026-04-12
-updatedDate: 2026-11-17
+pubDate: 2026-11-24
+updatedDate: 2026-11-24
 author: "ben-smith"
 image: "../../assets/featured-images/cove-vs-simplisafe.jpg"
 company: "cove"
@@ -12,375 +12,335 @@ pageType: topLevel
 ---
 
 import { Image } from "astro:assets";
-import coveVsSimpliSafe from "../../assets/featured-images/cove-vs-simplisafe.jpg";
-import coveSystem from "../../assets/cove/complete-cove-eufy-security-system.jpg";
-import covePanel from "../../assets/cove/panel-disarmed-ready-to-arm.jpg";
-import covePanelZones from "../../assets/cove/panel-dashboard-zones-security-view.jpg";
-import coveDoorSensor from "../../assets/cove/installing-door-sensor-above-frame.jpg";
-import coveAdhesive from "../../assets/cove/hands-peeling-3m-adhesive-sensor.jpg";
-import coveMotionSensor from "../../assets/cove/ladder-motion-sensor-wall-install.jpg";
-import coveCameraQr from "../../assets/cove/eufy-camera-qr-code-phone-setup.jpg";
-import coveDoorbell from "../../assets/cove/eufy-doorbell-front-porch-daytime.jpg";
+import coveVsSimplisafe from "../../assets/featured-images/cove-vs-simplisafe.jpg";
+import coveKeypad from "../../assets/cove/panel-disarmed-ready-to-arm.jpg";
+import coveCameraConnect from "../../assets/cove/eufy-app-cameras-list-phone-view.jpg";
 import coveSoloCam from "../../assets/cove/eufy-solocam-held-in-hand-closeup.jpg";
-import coveOutdoorNight from "../../assets/cove/pool-area-nighttime-security-camera.jpg";
-import coveEufyApp from "../../assets/cove/eufy-app-cameras-list-phone-view.jpg";
 import coveApp from "../../assets/cove/phone-connect-flx-app-hand-held.jpg";
-import simplisafeSystem from "../../assets/simplisafe/complete-simplisafe-product-lineup.jpg";
 import simplisafeKeypad from "../../assets/simplisafe/keypad-home-mode-display.jpg";
-import simplisafeBaseStation from "../../assets/simplisafe/base-station-and-keypad-display.jpg";
-import simplisafeEntrySensor from "../../assets/simplisafe/installing-entry-sensor-on-door.jpg";
-import simplisafeSensors from "../../assets/simplisafe/sensors-and-components-unboxed.jpg";
 import simplisafeOutdoorCam from "../../assets/simplisafe/outdoor-camera-daytime-pool-view.jpg";
-import simplisafeOutdoorNight from "../../assets/simplisafe/outdoor-camera-night-vision-driveway.jpg";
-import simplisafeDoorbell from "../../assets/simplisafe/doorbell-camera-mounted-on-wall.jpg";
+import simplisafeLock from "../../assets/simplisafe/smart-lock-and-keypad.jpg";
 import simplisafeApp from "../../assets/simplisafe/app-home-dashboard-screen.jpg";
-import simplisafeAppCameras from "../../assets/simplisafe/app-camera-feeds-overview.jpg";
+import Admonition from "../../components/Admonition.astro";
+import CompanyCard from "../../components/companies/CompanyCard.astro";
+import ProsCons from "../../components/companies/ProsCons.astro";
+import PromoLine from "../../components/companies/PromoLine.astro";
+import FAQ from "../../components/FAQ.astro";
 import coveCompanyData from "../../content/companies/cove.yaml";
 import simplisafeCompanyData from "../../content/companies/simplisafe.yaml";
-import PromoLine from "../../components/companies/PromoLine.astro";
 
 <figure>
-  <Image src={coveVsSimpliSafe} alt="Cove vs SimpliSafe equipment side by side" />
-  <figcaption>The Cove and SimpliSafe systems I bought and installed in my house.</figcaption>
+  <Image src={coveVsSimplisafe} alt="SimpliSafe and Cove home security equipment side by side on a table" />
+  <figcaption>My SimpliSafe equipment on the left and my Cove equipment on the right.</figcaption>
 </figure>
 
-I bought both of these systems, installed them in my own house, and reviewed each one separately. If you've narrowed your home security search down to Cove and SimpliSafe, here's the short answer: **I'd go with Cove** for most people. It cost me about half as much upfront, the monthly price with cameras is basically the same, and the cameras keep working if you ever cancel.
+Cove and SimpliSafe are both great do-it-yourself security systems that you can cancel at any time with no penalty. So if you've done any research on home security systems, you've probably narrowed your choices down to these two. I think both are good buys, but on paper they look almost the same, which makes it hard to pick one.
 
-SimpliSafe is the better pick if you want a live agent watching your outdoor cameras. That feature is called Active Guard, nothing else in DIY home security does it quite the same way, and it costs extra.
+I bought both systems and installed them in my home to find out. I was surprised that both systems cost the same amount every month. So it comes down to whether you think a live agent watching your cameras is worth the extra money.
 
-Below I compare the equipment, monitoring, installation, and what I paid for each home security system.
+<CompanyCard company="cove" />
+
+<CompanyCard company="simplisafe" />
 
 ## Cove vs SimpliSafe At A Glance
 
-| Feature                         | Cove                      | SimpliSafe                   |
-| ------------------------------- | ------------------------- | ---------------------------- |
-| Monthly monitoring              | $23.99 to $33 per month   | $0 to $79.99 per month       |
-| What I paid for equipment       | $250 (70% off)            | $519 (50% off)               |
-| Keypad                          | Touchscreen               | Push-button                  |
-| Two-way voice through the panel | Yes                       | No                           |
-| Cameras work after you cancel   | Yes (Eufy app)            | No                           |
-| Live agents watch your cameras  | No                        | Yes (Active Guard)           |
-| Local camera recording (SD)     | Yes                       | No, cloud only               |
-| Self-monitoring option          | No                        | Yes, free plan               |
-| Contract                        | None, month to month      | None, month to month         |
-| Smart home                      | None                      | Smart door lock only         |
-| Installation                    | DIY (about 3 hours for me) | DIY (about 2 hours for me)  |
+|  | Cove | SimpliSafe |
+| --- | --- | --- |
+| What I Paid Upfront | $250 | $519 |
+| Monthly Price | $33 | $33 |
+| Contract | None | None |
+| Installation | DIY | DIY |
+| Keypad | Touchscreen | Push button |
+| Two Way Voice | Yes | No |
+| Cameras | Inside, Doorbell, Outside | Inside, Doorbell, Outside |
+| Live Agent On The Cameras | No | Yes, for $49 to $79 a month |
+| Cameras After You Cancel | Work in Eufy app | Stop working |
+| Smart Home | No | Door Lock Only |
+| App | Good | Good |
 
-## What I Bought And What I Paid For Each Security System
+What both systems have in common:
 
-I set both systems up with the same equipment so I could compare them apples to apples. Each one came with:
+- **Contracts:** No contract, month-to-month service
+- **Installation:** Do it yourself installation
+- **Monitoring:** 24/7 professional monitoring to police, fire and medical
+- **Cameras:** Both have an inside, doorbell and outside camera
+- **App:** Both have a good app
 
-- A base station
-- A keypad
-- Entry sensors for doors and windows
-- A motion sensor
-- A glass break sensor
-- An indoor camera, an outdoor camera, and a video doorbell
+Where they differ:
 
-The one extra on the SimpliSafe side was its smart door lock.
+- **Self Monitoring:** SimpliSafe has a free self monitoring plan, Cove does not
+- **Keypad:** Cove has a fancy touchscreen, SimpliSafe has a basic push button keypad
+- **Two Way Voice:** The monitoring agent can talk to you through the Cove panel
+- **Live Agent:** SimpliSafe has an agent that watches your outside cameras
+- **After You Cancel:** The Cove cameras keep working after you cancel, the SimpliSafe cameras don't
 
-<figure>
-  <Image src={coveSystem} alt="Complete Cove security system with Eufy cameras laid out" />
-  <figcaption>My complete Cove system.</figcaption>
-</figure>
-
-The price difference surprised me. SimpliSafe was going to cost me over $900 at full price. I caught a 50% off sale plus a free indoor camera and paid **$519**. Cove was running 70% off with a free indoor camera, and I paid **$250** for the whole system.
-
-Even without the door lock in the SimpliSafe total, Cove comes out cheaper item for item. Both companies run home security sales almost constantly, so don't pay full price for either one.
-
-<PromoLine company="cove" />
-
-<figure>
-  <Image src={simplisafeSystem} alt="Complete SimpliSafe product lineup unboxed" />
-  <figcaption>My SimpliSafe system cost about twice as much, even on sale.</figcaption>
-</figure>
-
-## How Cove And SimpliSafe Professional Monitoring Compare
-
-Both systems include 24/7 professional monitoring for police, fire, and medical. Both run on your Wi-Fi with a cellular backup, so you don't need a landline. If your power or internet goes out, the monitoring stays on.
-
-Neither one has a contract. You pay month to month and can cancel anytime with no penalty, which is a big reason people pick these two home security companies over ADT or Vivint.
-
-The difference I care about most is **two-way voice in the Cove keypad**. When the alarm goes off, Cove's agents call your phone, and they can also talk to you through the panel. If someone is breaking in while you're home, you might not be able to grab your phone. You can still yell out to the agent, which helps them understand what's going on and dispatch faster. SimpliSafe's keypad doesn't have that.
-
-<figure>
-  <Image src={covePanel} alt="Cove touchscreen panel showing disarmed and ready to arm" />
-  <figcaption>Agents can talk to you through the Cove panel during an alarm.</figcaption>
-</figure>
-
-Cove also uses RapidSOS to route each alarm to the right emergency service, so a smoke detector alarm goes to the fire department and a break-in goes to the police.
-
-SimpliSafe's monitoring gets better as you move up its plans. On Core and above, agents get a video clip with the alarm, and on Pro and Pro Plus they can watch your outdoor cameras live. On the free plan, there's no professional monitoring at all.
-
-## Which DIY Security System Is Easier To Install?
-
-Both are DIY home security systems. They ship everything to you and you put up the sensors and cameras yourself. If you've never installed a security system before, it's easier than it sounds.
-
-SimpliSafe took me about **two hours**. Cove took me about **three hours**. The Cove sensors were super simple to stick up. My extra hour went to getting the cameras connected the first time, which was frustrating. I eventually got them working, and I haven't had a problem since.
-
-<figure>
-  <Image src={coveCameraQr} alt="Scanning a QR code on a Eufy camera with a phone during Cove setup" />
-  <figcaption>Connecting the Cove cameras was the only frustrating part.</figcaption>
-</figure>
-
-SimpliSafe has been doing DIY security longer than almost anyone, and their setup process is really refined. If a smooth install matters a lot to you, SimpliSafe wins this one. Both are very doable for a first-timer.
-
-<figure>
-  <Image src={simplisafeEntrySensor} alt="Installing a SimpliSafe entry sensor on a door" />
-  <figcaption>SimpliSafe's entry sensors stick on in seconds.</figcaption>
-</figure>
-
-If you'd rather not do it yourself, both offer third-party professional installation, starting at $124.99 for SimpliSafe and $129 for Cove. I'd save the money.
+Both home security brands were running a sale when I bought mine. You can <a href={coveCompanyData.website}>check Cove's current deal here</a> or <a href={simplisafeCompanyData.website}>see SimpliSafe's current pricing here</a>.
 
 ## Cove vs SimpliSafe Equipment
 
-I lean toward Cove on equipment quality, mostly because of the keypad. Both systems will get the job done, though.
+When I bought the Cove system I got:
 
-### Why I Prefer The Cove Touchscreen Keypad
+- Base station
+- Touchscreen Keypad
+- Door and window sensors
+- Motion sensor
+- Glass break sensor
+- 3 cameras (inside, doorbell, outside)
 
-The Cove keypad is a touchscreen, and it's a lot easier to use than a push-button keypad. You can check your zones, update settings, and even view your cameras from the panel. It sits on a stand, so you can set it on a nightstand or table, or you can wall mount it.
+When I bought the SimpliSafe system I got:
 
-<figure>
-  <Image src={covePanelZones} alt="Cove panel dashboard showing security zones" />
-  <figcaption>Checking zones on the Cove touchscreen.</figcaption>
-</figure>
+- Base station
+- Push button Keypad
+- Door and window sensors
+- Motion sensor
+- Glass break sensor
+- 3 cameras (inside, doorbell, outside)
+- Door lock
 
-SimpliSafe's keypad is the traditional push-button style, and it has to be wall mounted. It works fine. It just feels dated next to Cove's.
-
-<figure>
-  <Image src={simplisafeKeypad} alt="SimpliSafe push-button keypad in home mode" />
-  <figcaption>The SimpliSafe keypad needs to go on a wall.</figcaption>
-</figure>
-
-### Sensors And Alarm Devices
-
-The sensors are close to a tie. Both companies sell:
-
-- Entry sensors for doors and windows
-- Motion sensors
-- Glass break sensors
-- Smoke detectors and carbon monoxide detectors
-- Water sensors
-- Panic buttons
-
-SimpliSafe also sells a key fob, and its catalog is a little bigger. At full retail, SimpliSafe's sensors tend to cost less and Cove's cameras cost much less. With the sales both run, the system total is what matters, and Cove won that for me by a lot. Everything sticks on with adhesive, so both are renter friendly.
+Both systems have a basic control panel. However, the Cove one is a touchscreen while the SimpliSafe one is a traditional push button style. I prefer the touchscreen as it's easier to use. I also like that the Cove panel comes on a stand so you can put it on a nightstand or table, or mount it on the wall. The SimpliSafe one has to be mounted on the wall.
 
 <figure>
-  <Image src={coveMotionSensor} alt="Mounting a Cove motion sensor on a wall from a ladder" />
-  <figcaption>Putting up the Cove motion sensor. No drilling needed.</figcaption>
+  <Image src={coveKeypad} alt="Cove touchscreen keypad on its stand showing the disarmed screen" />
+  <figcaption>My Cove touchscreen keypad sitting on its stand.</figcaption>
 </figure>
+
+On the Cove keypad I can pull up my cameras, check my zones, and change settings by tapping around. The SimpliSafe keypad arms and disarms the alarm, takes a PIN code, and has a panic button. Everything else happens in the app.
 
 <figure>
-  <Image src={simplisafeSensors} alt="SimpliSafe sensors and components unboxed" />
-  <figcaption>The SimpliSafe sensors are small and easy to place.</figcaption>
+  <Image src={simplisafeKeypad} alt="SimpliSafe push button keypad in home mode" />
+  <figcaption>The SimpliSafe keypad I got is the traditional push button style.</figcaption>
 </figure>
 
-## Comparing Cove And SimpliSafe Cameras
+In addition to the basic sensors that come with the system, both companies sell:
 
-I was pleasantly surprised by both lineups for the price. On both systems you get:
+- Smoke Detectors
+- Carbon Monoxide Detectors
 
-- HD video with night vision
-- A built-in motion sensor that sends an alert to your phone
-- Live view and recorded clips you can download
+And the monitoring station will dispatch if either of these go off. So I recommend adding at least a smoke detector to your system.
 
-Neither system offers 24/7 continuous recording, only motion clips.
+Cove also has a flood detector and SimpliSafe has a water sensor, temperature sensor, panic button and an extra siren.
+
+SimpliSafe sells a key fob as well, which Cove doesn't have. Neither one can use an old hardwired alarm that's already in your home, so you'll be buying a new entry sensor for every door either way.
+
+**Winner:** Cove. I prefer the quality of the Cove equipment, mainly because of the touchscreen, but either system will get the job done.
+
+## Cove And SimpliSafe Monitoring
+
+Both systems offer 24/7 professional monitoring to the police, fire and medical. The monitoring is done through your home Wi-Fi with a cellular backup in case your Wi-Fi or power goes out. So you don't need a landline to use either system.
+
+One of the features that Cove has and SimpliSafe does not is two way voice built into the control panel. When the alarm goes off, the monitoring agent will try to contact you on your phone. But if you don't answer, they can also talk to you through the control panel. This is a nice feature because during a break-in you might not have your phone in hand, but you can talk to the agent through the panel.
+
+The only monitoring feature that SimpliSafe has that Cove doesn't is a free self monitoring plan. It doesn't have cellular backup or video recording, but you can arm and disarm the system from the app and view the cameras live.
+
+Cove needs a paid plan, and I cover what works without one in my guide to using [Cove as a self-monitored system](/home-security-systems/cove-self-monitoring-security-system/). Nobody is watching your alarm on SimpliSafe's free plan, so for real home security I'd pay for professional monitoring with either one.
+
+**Winner:** Cove, because of the two way voice.
+
+## DIY Installation And Setup
+
+Both systems are designed to be installed by yourself. They ship the system to your home, you unbox it, install the app on your phone and then sync up all the devices and install them.
+
+With Cove, I plugged the base station into my router and the keypad walked me through syncing each sensor. The sensors on both are peel and stick, and the alarm side of Cove took me about **30 minutes**.
+
+SimpliSafe was a bit easier to install than Cove. It took me about 2 hours to install SimpliSafe, but 3 hours for Cove. The sensors were easy to install on both systems, it was the cameras that took most of the time with Cove. I had a bit of trouble getting the cameras to connect to the app (it just said "failed to connect"). It turned out that I needed to have my phone on 2.4 GHz Wi-Fi when scanning the QR code on the camera and the cameras had to be charged to 100% before installing, which takes about 8 hours. After that, they worked perfectly.
+
+<figure>
+  <Image src={coveCameraConnect} alt="Cove app on a phone showing cameras that have not connected yet, next to a Eufy camera" />
+  <figcaption>Getting the Cove cameras to show up in the app was the slowest part of my install.</figcaption>
+</figure>
 
 <Admonition>
-  <strong>Heads up:</strong> If you want 24/7 continuous recording, look at
-  Vivint or ADT, which both offer it as a paid add-on.
+  Charge the Cove cameras to 100% the night before, and put your phone on your
+  2.4 GHz network before you scan the first QR code. Those two things are what
+  slowed me down.
 </Admonition>
 
-### What SimpliSafe Active Guard Adds
+I go through the whole setup in my [Cove review](/home-security-systems/cove-review/). If DIY isn't for you, SimpliSafe sells professional installation starting at **$124.99**, and with Cove you can hire HelloTech for around $129.
 
-Active Guard is SimpliSafe's biggest advantage, and it works with the outdoor camera. When someone walks up to your home, peeks in the windows, or looks around your cars, an agent at SimpliSafe's monitoring station gets alerted. The agent can talk to the person through the camera and dispatch the police if they're trying to break in.
+**Winner:** SimpliSafe, because they have a more refined setup process.
 
-Most security systems are reactive. Something has to trip the alarm before anyone gets dispatched. Active Guard is proactive, and that's a pretty big bonus in my opinion.
+## Cove vs SimpliSafe Cameras
+
+Both systems have an inside, doorbell and outside camera. The cameras are all high definition, have night vision, and send an alert to your phone when motion is detected. You can then view the camera live from your phone. The cameras also record video clips when motion is detected that you can view after the fact. Neither system offers 24/7 continuous recording.
+
+The Cove video doorbell can either be hardwired or run on a battery, and so can the SimpliSafe outside camera. However, the Cove outside camera is powered by a built-in solar panel. So it's completely wireless. I live in central Florida, so it never runs out of charge, but in an area with little sun in the winter, it might.
+
+<figure>
+  <Image src={coveSoloCam} alt="Cove outdoor camera from Eufy held in hand showing its solar panel" />
+  <figcaption>My Cove outdoor camera is wireless, so I never have to plug it in.</figcaption>
+</figure>
+
+The one issue I had with the SimpliSafe cameras is that the live video from the app would stutter when I walked by the camera quickly. I didn't have that problem with the recorded video, just the live view. I didn't have that problem with the Cove cameras.
 
 <figure>
   <Image src={simplisafeOutdoorCam} alt="SimpliSafe outdoor camera view of a pool during the day" />
-  <figcaption>SimpliSafe's outdoor camera is the one that works with Active Guard.</figcaption>
+  <figcaption>The view from the SimpliSafe outdoor camera in my backyard.</figcaption>
 </figure>
 
-There are two catches. You pay a premium: $49.99 a month for overnight coverage or $79.99 for 24/7. And the outdoor camera has to be plugged in to use Active Guard, so you'll need to run a cable inside the house somewhere. Plan for that before you mount it.
+The Cove outside camera is about $80 and the SimpliSafe outside camera is $200. That's a steep difference, and aside from the live agent I didn't see much of a trade-off in quality.
 
-I also noticed SimpliSafe's live view stuttered quite a bit when I walked quickly around my pool. The recorded clip was smooth, but live it was hard to make out what was happening. Cove never did that for me.
+Each Cove camera has an SD card in it, so it keeps recording when your home internet is down. SimpliSafe keeps its clips in cloud storage for **30 days** and can't record without an internet connection, which I explain in my guide on [whether SimpliSafe works without WiFi](/home-security-systems/does-simplisafe-work-without-wifi/).
+
+### SimpliSafe Active Guard
+
+SimpliSafe has a feature called Active Guard where a live agent at the monitoring station watches your outside cameras for you. If they see a suspicious person, they will talk to them through the camera and even dispatch the police if they try to break in. This is a great feature because most security systems are "reactive" (they only call the police after the alarm is triggered). Active Guard is more "proactive". It costs $49/month with the agent active from 8pm to 6am, or $79/month for 24/7. Note that the outdoor camera has to be plugged in to use Active Guard.
+
+<Admonition>
+  If you want the live agent, plan the wiring before you mount the outdoor
+  camera. You could leave the cable plugged in outside, but that's not ideal.
+  I'd find a way to run it to an outlet inside your home.
+</Admonition>
+
+### Cameras After You Cancel
+
+The Cove cameras are made by Eufy and they are not proprietary. So if you ever cancel your Cove service, you can download the Eufy app and keep using the cameras. The SimpliSafe cameras are proprietary and will stop working if you cancel your service.
+
+That's a big bonus if you ever need to pause the bill for a while. With SimpliSafe you'd have to keep paying to get video on your phone.
+
+**Winner:** Cove, because the cameras are not proprietary and the video did not stutter.
+
+## Smart Home Features
+
+Neither of these systems do home automation. So if you have a Z-Wave compatible thermostat, light switch or door lock, you won't be able to connect it to the app. The only exception is that SimpliSafe sells a door lock that will connect to the system.
+
+I tested the lock and it works fine. It attaches to the deadbolt you already have and comes with a small keypad, so you can get in with a code.
 
 <figure>
-  <Image src={simplisafeOutdoorNight} alt="SimpliSafe outdoor camera night vision view of a driveway" />
-  <figcaption>SimpliSafe night vision on my driveway.</figcaption>
+  <Image src={simplisafeLock} alt="SimpliSafe door lock next to its black PIN keypad" />
+  <figcaption>The SimpliSafe door lock and the keypad that came with it.</figcaption>
 </figure>
 
-### Why Cove's Eufy Cameras Are Worth More Than Their Price
+Both alarm systems take voice commands through Alexa and Google Assistant, though on Cove that requires the $33 plan.
 
-Cove's cameras are made by Eufy, so they aren't tied to Cove. SimpliSafe's are proprietary. If you cancel SimpliSafe, you still have to pay SimpliSafe to stream video to your phone. If you cancel Cove, you download the Eufy app and keep using everything. That matters if you're not sure you want monitoring forever or might need to pause your bill.
+If you want a real smart home, neither of these home security systems will do it. Vivint will, and I compared it to each one in my [Cove vs Vivint](/home-security-systems/cove-vs-vivint/) and [SimpliSafe vs Vivint](/home-security-systems/simplisafe-vs-vivint/) articles.
 
-<figure>
-  <Image src={coveEufyApp} alt="Eufy app showing the list of Cove cameras on a phone" />
-  <figcaption>Your Cove cameras keep working in the Eufy app if you cancel.</figcaption>
-</figure>
+**Winner:** SimpliSafe, because of the door lock, but it's a marginal win.
 
-The Cove outdoor camera has a solar panel on the back, so it's completely wireless and you never have to recharge it. The doorbell runs on battery or can be hardwired, and the indoor unit plugs in. Cove's cameras also save to an SD card, so they keep recording if your Wi-Fi drops. SimpliSafe only stores footage in the cloud.
+## The Cove And SimpliSafe Apps
 
-<figure>
-  <Image src={coveSoloCam} alt="Cove outdoor Eufy camera with solar panel held in hand" />
-  <figcaption>The solar panel keeps the Cove outdoor camera charged.</figcaption>
-</figure>
-
-<figure>
-  <Image src={coveOutdoorNight} alt="Cove outdoor camera night vision view of a pool area" />
-  <figcaption>Cove night vision by my pool.</figcaption>
-</figure>
-
-### Camera Prices
-
-The price gap is steep, and the quality trade-off is small. Unless you want Active Guard, Cove is the better deal here.
-
-| Camera         | Cove                       | SimpliSafe        |
-| -------------- | -------------------------- | ----------------- |
-| Indoor camera  | $59.99                     | $99 to $149.99    |
-| Outdoor camera | $129.99 (with solar panel) | $199.99           |
-| Video doorbell | $99.99                     | $169              |
-
-<figure>
-  <Image src={coveDoorbell} alt="Cove Eufy video doorbell on a front porch" />
-  <figcaption>The Cove video doorbell costs about $70 less than SimpliSafe's.</figcaption>
-</figure>
-
-<figure>
-  <Image src={simplisafeDoorbell} alt="SimpliSafe video doorbell mounted on a wall" />
-  <figcaption>SimpliSafe's video doorbell.</figcaption>
-</figure>
-
-## Smart Home Features On The SimpliSafe System And Cove
-
-Neither of these is a smart home system. A Z-Wave light switch, a Nest thermostat, or another brand's smart lock won't connect the way it would with Vivint or ADT. Both companies stick to security.
-
-The exception is SimpliSafe's own smart door lock. It fits over your existing deadbolt, has a small keypad, and syncs with the alarm. I tested it and it works great. So technically SimpliSafe has more home automation, but it's one door lock.
-
-Both work with Alexa and Google Assistant for arming and disarming. With Cove, voice control comes with the $33 plan.
-
-## The Cove App vs The SimpliSafe App
-
-Both are responsive, and on both I could view and download video, change PIN codes, add users, and get around easily.
+Both apps are good. They are both easy to use and I could view and download video, change settings, add users, etc. I found the SimpliSafe app to be a little more polished than the Cove app, but both work great.
 
 <figure>
   <Image src={simplisafeApp} alt="SimpliSafe app home dashboard on a phone" />
-  <figcaption>The SimpliSafe dashboard.</figcaption>
+  <figcaption>The dashboard in my SimpliSafe app.</figcaption>
 </figure>
 
-SimpliSafe's is a little more polished, and some things are more intuitive. Cove's works fine and does everything I need. There are just some small design touches I prefer on SimpliSafe. For what you're paying, I wouldn't pick a system based on this.
+My one gripe with the Cove app is scrolling through recordings. I can't swipe from today back into yesterday. I have to pick each day from a dropdown calendar.
 
 <figure>
   <Image src={coveApp} alt="Cove app open on a phone held in hand" />
-  <figcaption>Cove works fine, with a slightly less refined design.</figcaption>
+  <figcaption>The Cove app on my phone.</figcaption>
 </figure>
 
-## Cove vs SimpliSafe Cost And Monitoring Plans
+**Winner:** Draw. SimpliSafe's is a little more polished, but both are fine for what you're paying.
 
-SimpliSafe used to be the cheap, bare-bones option. There was a time when monitoring cost $15 a month, or $20 with phone access. That's changed, and with cameras the two now have nearly identical monthly pricing.
+## Cove And SimpliSafe Pricing
 
-### Cove Monitoring Plans
+When I bought the equipment, I paid **$250** for the Cove system after 70% off and a free indoor camera, and **$519** for the SimpliSafe system after 50% off and a free indoor camera.
 
-| Feature                        | Cove Basic ($23.99/mo) | Cove Plus ($33/mo) |
-| ------------------------------ | ---------------------- | ------------------ |
-| 24/7 professional monitoring   | Yes                    | Yes                |
-| Cellular backup                | Yes                    | Yes                |
-| App control                    | Yes                    | Yes                |
-| Camera access                  | No                     | Yes                |
-| Alexa and Google voice control | No                     | Yes                |
-| Equipment warranty             | 1 year                 | Lifetime           |
-| $5 monthly equipment credit    | No                     | Yes                |
+My SimpliSafe order was going to cost over $900 before the discount. Part of that gap is the door lock, but even item for item, Cove is the cheaper home security system. Its equipment cost me about _half_ as much.
 
-If you just want alarm monitoring, Cove starts at **$23.99 per month**. With cameras it's **$33 per month**, and Cove puts $5 of that back on your account as credit. So you're really out of pocket about **$28**, and the credit builds until you spend it on more equipment. Adding cameras doesn't raise your bill.
+<Admonition>
+  Don't pay full price for either alarm system. Both brands run sales often, and both
+  threw in a free indoor camera when I ordered.
+</Admonition>
 
-There's no self-monitoring with Cove. The alarm needs a monitoring plan to work.
+Here is a comparison of the monthly monitoring plans:
 
-### SimpliSafe Monitoring Plans
+|  | Cove | SimpliSafe |
+| --- | --- | --- |
+| Basic Security Monitoring | $23.99/mo | $32.99/mo |
+| Security + Cameras | $33/mo | $32.99/mo |
+| Security + Cameras + Live Agent Watching Cameras | N/A | $49 to $79/mo |
 
-| Plan                    | Price per month | What you get                                                    |
-| ----------------------- | --------------- | --------------------------------------------------------------- |
-| No plan                 | $0              | Arm and disarm from the app, live camera views                  |
-| Self-monitoring         | $9.99           | Camera recordings and alerts                                    |
-| Standard                | $22.99          | 24/7 professional monitoring and cellular backup                |
-| Core                    | $32.99          | Standard plus cloud storage, video verification, lifetime warranty |
-| Pro                     | $49.99          | Core plus Active Guard on outdoor cameras from 8 PM to 6 AM     |
-| Pro Plus                | $79.99          | Core plus 24/7 Active Guard on outdoor cameras                  |
+Both systems are month-to-month services and you can cancel any time for no penalty.
 
-The Core plan at **$32.99** is the one to compare with Cove Plus. It's basically the same price, but Cove gives you that $5 credit back. SimpliSafe's free plan is a real advantage if you want to self-monitor and skip the monthly bill.
+If you have the $33/month plan with Cove, you get a $5 credit every month that you can use to buy more equipment. So you're really only paying $28/month.
 
-<figure>
-  <Image src={simplisafeAppCameras} alt="SimpliSafe app showing several camera feeds" />
-  <figcaption>Saving clips takes a paid SimpliSafe plan.</figcaption>
-</figure>
+SimpliSafe used to be the cheapest security system on the market ($15 to $20 per month), but they've raised their prices in recent years.
+
+You do pay a premium for the live agent. The overnight plan is **$16 more** a month than the standard one, and the 24/7 plan is **$46 more**.
+
+Both companies have a 60 day trial period. If you're not happy with the system, you can get a full refund (SimpliSafe only if you buy the equipment directly from them). Both companies also offer a lifetime warranty on the equipment as long as you have the $33/month plan.
+
+I wrote out the steps for leaving each one in my guides on [how to cancel SimpliSafe](/home-security-systems/how-to-cancel-simplisafe/) and [how to cancel Cove](/home-security-systems/cancel-cove-security/). Customer service didn't tip it either way. I rate both a 4 out of 5.
+
+**Winner:** Cove. The equipment cost me about half as much, and the $5 credit brings the bill down a little too.
 
 ## Should You Get Cove Or SimpliSafe?
 
-I'm leaning toward Cove for most home security buyers, and it comes down to cost and flexibility.
+Cove is the system I would buy. However, SimpliSafe does have one feature that is not available on any other system (including Cove) and that is a live agent watching the cameras.
 
-### Get Cove If You Want Core Security With Cameras For Less
+Both cost the same each month, so I'd take the home security system that cost me about half as much upfront, has the touchscreen, and has cameras I can keep if I ever stop paying. It's also why Cove tops my list of the [best SimpliSafe alternatives](/home-security-systems/simplisafe-alternatives/).
+
+**Get Cove if:**
+
+- You want to pay less for the equipment
+- You might want to cancel the monitoring service in the future and just use the cameras
+- You want a nice touchscreen control panel
+- You want two way voice through the control panel
 
 <ProsCons company="cove" />
 
-Here's why Cove is my pick for most homes:
-
-- I paid about half as much for the equipment
-- The cameras aren't proprietary, so they keep working with the Eufy app if you cancel
-- The touchscreen keypad has two-way voice built in
-- The monthly price with cameras matches SimpliSafe, and the $5 credit makes it a little cheaper
-
-If you want affordable home security with cameras and no contract, <a href={coveCompanyData.website}>check out Cove's current deal</a>.
-
 <PromoLine company="cove" />
 
-### Get SimpliSafe If Active Guard Is A Must-Have
+**Get SimpliSafe if:**
+
+- You want a live agent watching your cameras
+- You want to try the system out for free (self monitored)
+- You want a smart door lock
 
 <ProsCons company="simplisafe" />
 
-SimpliSafe makes sense if:
+<PromoLine company="simplisafe" />
 
-- You want live agents watching your outdoor cameras and stepping in before a break-in
-- You want to self-monitor for free
-- You want the smoothest DIY setup and the more polished app
-- You want a smart door lock that works with your alarm
+SimpliSafe is the right home security system when the live agent is a must-have. I go deeper on how it works in my [SimpliSafe review](/home-security-systems/simplisafe-review/).
 
-Expect to pay **$49.99 to $79.99 a month** for Active Guard. If that's the feature you want, <a href={simplisafeCompanyData.website}>go with SimpliSafe</a>, because Cove doesn't offer it.
+If you just want a standard security system with cameras, I would go with Cove.
+
+## Frequently Asked Questions
 
 <FAQ
   items={[
     {
-      question: "Is Cove better than SimpliSafe?",
-      answer:
-        "For most people, I think so. I paid about $250 for my Cove equipment compared to $519 for SimpliSafe, the monthly price with cameras is the same $33 range, and Cove's cameras keep working through the Eufy app if you cancel. SimpliSafe is better if you want Active Guard live monitoring on your outdoor cameras or a free self-monitoring option.",
-    },
-    {
       question: "Is Cove a good security system?",
       answer:
-        "Yes. Cove has 24/7 professional monitoring with cellular backup, a touchscreen keypad with two-way voice, and Eufy cameras that record to an SD card. The main things it's missing are home automation and 24/7 continuous recording.",
-    },
-    {
-      question: "Which is cheaper, Cove or SimpliSafe?",
-      answer:
-        "Cove was cheaper for me upfront: $250 at 70% off versus $519 at 50% off for SimpliSafe with similar equipment. Monthly, Cove starts at $23.99 and costs $33 with cameras, and $5 of that comes back as equipment credit. SimpliSafe's comparable Core plan is $32.99, and Active Guard plans run $49.99 to $79.99. SimpliSafe does have a free plan if you want to self-monitor.",
-    },
-    {
-      question: "Can you self-monitor with Cove?",
-      answer:
-        "No. Cove's alarm needs a monitoring plan, starting at $23.99 a month. If you cancel, your Eufy cameras still work through the Eufy app. SimpliSafe has a free plan with app control and live camera views.",
-    },
-    {
-      question: "Which SimpliSafe plan is best?",
-      answer:
-        "For most people, Core at $32.99 a month. It includes 24/7 professional monitoring, cloud storage for your cameras, video verification, and a lifetime warranty. Step up to Pro ($49.99) or Pro Plus ($79.99) only if you want Active Guard agents watching your outdoor cameras.",
+        "Yes, it's one of the best home security systems you can buy. It's affordable, easy to install, has a good app and the cameras are not proprietary, so they work in the Eufy app if you cancel your service. The one thing it doesn't do is smart home automation.",
     },
     {
       question: "What are the common complaints about SimpliSafe?",
       answer:
-        "From my testing: the cameras are proprietary, the push-button keypad has to be wall mounted, live video from the outdoor camera stuttered when I moved quickly, and the monthly price has gone up a lot. It's no longer the budget option it used to be, especially if you want Active Guard.",
+        "The two biggest complaints I have are that the control panel is not a touchscreen and the cameras are proprietary (they stop working if you cancel your service). It also isn't the budget option it used to be, and the live video stuttered on me when I walked past the camera quickly.",
+    },
+    {
+      question: "Which SimpliSafe plan is best?",
+      answer:
+        "The $32.99 per month plan is the best value. It includes professional monitoring, the app and access to the cameras. I'd only move up to the $49 or $79 plans if you want the live agent on your cameras.",
+    },
+    {
+      question: "Which is cheaper: Cove or SimpliSafe?",
+      answer:
+        "Cove is cheaper. The equipment is about half the price of SimpliSafe and the monthly price is technically $5 less, because of a credit that goes towards buying more equipment.",
+    },
+    {
+      question: "Do Cove and SimpliSafe require a contract?",
+      answer:
+        "No, both are month-to-month services and you can cancel at any time for no penalty.",
+    },
+    {
+      question: "Do the cameras still work if I cancel?",
+      answer:
+        "The Cove cameras will still work after you cancel. You just use the Eufy app. The SimpliSafe cameras will not work if you cancel.",
+    },
+    {
+      question: "Is SimpliSafe's Active Guard worth the extra money?",
+      answer:
+        "That depends on how much you value having a live agent watching your cameras. It's a great feature, but it costs $49 to $79 per month. If it isn't a must-have, I'd save the money and get Cove.",
     },
     {
       question: "What are some affordable home security systems similar to SimpliSafe?",
       answer:
-        "Cove is the closest match. It's a DIY system with no contract, monitoring starts at $23.99 a month, and I paid about half of what SimpliSafe cost for the same equipment. Ring Alarm is another affordable DIY option, with monitoring starting at $20 a month.",
+        "Cove and Ring are the two home security systems I'd look at. Both are DIY security with no contract, like SimpliSafe. Cove is my first pick because you get the same features for less money, and Ring makes sense if you already own its doorbell or cameras.",
     },
   ]}
 />

@@ -2,50 +2,141 @@
 
 Write a comparison article for the keyword "adt vs ring".
 
+Your sources are Ben's video transcript comparing the two systems, the company data for each brand, and facts from Ben's own reviews of each system. There are no separate notes.
+
 ## Hard Requirements
 
 These are not suggestions. Check each one before you finish.
 
-1. Length: between 2,400 and 2,900 words. Reach it with detail from the transcript and company data, not filler.
-2. Start with the title as an H1 line (`# ...`).
-3. End with `## Frequently Asked Questions`, each question as an H3 followed by a two- to four-sentence answer.
-4. Use about 14 sections (H2s and H3s combined, 6 to 9 of them H2s). Each H3 section needs at least 120 words.
-5. 2 tables, at least 2 lists, no dashes.
+1. Length: between 2,400 and 2,900 words. Reach it with detail from the transcript, the company data, and the review facts, not filler. Most sections should run 150 to 250 words.
+2. Start with the title as an H1 line (`# ...`). Title rules:
+   1. It starts with the exact phrase "ADT vs Ring". Nothing goes before it.
+   2. It is 60 characters or fewer, spaces included. Count before you finish.
+   3. "ADT" appears once and "Ring" appears once in the whole title, so don't repeat either brand name after the keyword.
+   4. After the keyword you may add one short hook, separated by a spaced hyphen, a colon, or a comma: the question, the proof that Ben tested both, or the trade-off the reader is weighing. The hook is optional. A plain title is fine if nothing true fits in 60 characters.
+   5. The hook has to be true. Ben bought both systems and had both in his home. Don't invent a length of time or a number.
+   6. Make it clearly different in structure and hook from the titles listed under "Titles Ben Has Already Used".
+   7. "I", never "we". No year in parentheses and no year before a colon.
+3. Put the subtitle on the next line, as `Subtitle: <one sentence>`. Subtitle rules:
+   1. One sentence, 13 to 22 words.
+   2. It gives the verdict: ADT is the better system in most situations, and Ring is the pick for someone who already owns Ring cameras and wants to add basic security for less.
+   3. One reason for each brand. Never a list of features. Broad judgments ("the better system", "costs less each month") read faster than specs and prices.
+   4. Join the two sides with "but" or "while". No semicolons, no dashes, no numbers.
+   5. A flat statement. Never a question, a tease, or a line about the article.
+   6. It can open with what Ben did ("I installed both in my home and found...") as long as it ends on the verdict.
+4. Open with two intro paragraphs before the first H2. Intro rules:
+   1. Paragraph 1 is 50 to 80 words. Its first sentence names both ADT and Ring. Never open with a question or with the category ("Home security is...").
+   2. Paragraph 1 says why these two are worth comparing: both are good options that take very different approaches. Use something the reader already knows about each brand. Ben's opinion is fine here ("I think both are good buys").
+   3. No numbers, no prices, and no feature lists in paragraph 1.
+   4. Paragraph 1 ends on the doubt the article resolves, written as a plain statement, not a question. Don't ask something the subtitle already answered.
+   5. Paragraph 2 is 30 to 60 words. One sentence says Ben bought both systems and had them in his home. Say that once, and only here.
+   6. Paragraph 2 has at most one number, and the number makes a point (for example how far apart the monthly bills are). Don't list what things cost.
+   7. Paragraph 2 ends by naming what the reader is really choosing between, as decisions they'd make (installing it themselves or having it done, paying more each month for the extra features, whether they already own Ring cameras). It ends on a statement, never a question.
+   8. Don't restate the subtitle, don't list what the article will cover, no semicolons, no exclamation points. The two paragraphs together stay under 150 words.
+5. Use the headings in the outline as written, in that order. Any heading you add is 3 to 6 words for an H2 and 1 to 4 words for an H3.
+6. End every comparison section (every H2 from "Equipment In Each System" through "What ADT And Ring Cost") with a line that starts "Winner:" and names the winner or says it's a draw, with one sentence on why. H3 subsections don't need their own.
+7. Put the conclusion section last before the FAQ, under the outline's heading. Conclusion rules:
+   1. 120 to 180 words.
+   2. The first sentence states the winner. No recap of the article and no "After comparing the two" run-up.
+   3. The next sentence gives the other system its single biggest strength.
+   4. Then two short lists, "Get ADT if:" and "Get Ring if:", three or four lines each. Each line is a situation the reader can recognize ("You already own a Ring doorbell"), not a feature name.
+   5. Nothing new. Every fact here was already shown in a section above.
+   6. The last sentence is a recommendation for one specific kind of reader. Never end on "you can't go wrong either way" or anything like it.
+8. End with `## Frequently Asked Questions`, each question as an H3 followed by a two- to four-sentence answer. At most 7 questions.
+9. 2 or 3 tables, at least 3 lists, no dashes.
+10. Include two to four tips, each as its own paragraph starting with "Tip:".
 
 ## Brief
 
-- Put "ADT vs Ring" at the start of the title and in one heading. Use "ADT" once and "Ring" once in the title, so don't repeat either brand name in the hook.
-- Use these terms in the body where they read naturally: professional monitoring, professional installation, security cameras, smart home, Ring Alarm. Readable writing comes first; leave a term out rather than force it.
-- Include 2 comparison tables (one at-a-glance table near the top, one for pricing), at least 2 lists, and an FAQ.
-- Answer these questions in the FAQ: Is Ring cheaper than ADT? Does ADT or Ring require a contract? Do ADT and Ring need a landline or Wi-Fi to work? Is ADT or Ring easier to install? Which is better for smart home and home automation, ADT or Ring? Do the cameras keep recording if the Wi-Fi goes out? Can ADT use the sensors already in my house? Is Ring's Virtual Guard worth $99 a month? Should I get ADT or Ring if I already own a Ring doorbell? If the sources don't support an answer, leave the question out.
-- Related keywords to work in where they fit: adt or ring, ring alarm vs adt, adt and ring, ring security, home security, security system, video doorbell, outdoor camera, Google Nest, Z-Wave, 24/7, cellular, DIY.
-- Where the transcript and the company data give different prices, use the transcript's monthly prices (ADT at $36, $42, and $48 per month; Ring at $25 per month). The transcript gives two different sale prices for the Ring kit, so use the company data's figure: the Whole Home Enhanced kit is normally $500 and Ben paid $376 on sale.
-- The sources say nothing about warranties, money-back guarantees, customer service, or solar panels, so leave those topics out even though the competitor articles cover them.
-- Don't mention SimpliSafe, Cove, or Vivint except where the transcript does.
-- The verdict is Ben's: Ring if you already own Ring cameras and want to add basic security cheaply, ADT in most other situations.
+- Put "ADT vs Ring" at the start of the title and in the first heading only.
+- Use these terms in the body where they read naturally: professional monitoring, professional installation, security cameras, smart home, Ring Alarm. Readable writing comes first. Leave a term out rather than force it.
+- Answer these questions in the FAQ: Is Ring cheaper than ADT? Does ADT or Ring require a contract? Do ADT and Ring need a landline? Is Ring hard to install yourself? Can ADT use the sensors already in my house? Do the cameras keep recording if the Wi-Fi goes out? Should I get ADT or Ring if I already own a Ring doorbell? If the sources don't support an answer, leave the question out.
+- Related keywords to work in where they fit: adt or ring, adt and ring, ring security, home security, security system, video doorbell, outdoor camera, Google Nest, Z-Wave, 24/7, cellular, DIY.
+- Prices. The transcript rounds some prices and gives two different sale prices for the Ring kit. Use these, which match Ben's other articles:
+  - Ring Whole Home Enhanced kit: normally $500, and Ben paid $376 on sale.
+  - ADT equipment: Ben got his ADT system on sale with the Nest doorbell included at no extra charge. Matching his Ring kit one for one would cost about $500 to $600 with ADT.
+  - ADT monitoring plans: $36.99 per month for monitoring and the app, $42.99 with smart home control, $48.99 with cameras.
+  - Ring monitoring: starts at $20 per month, or $25 per month with smoke and carbon monoxide monitoring, which is the version Ben compares. That makes ADT's camera plan about $24 a month more than Ring.
+  - 24/7 continuous recording: $3 per month for each camera with Ring, a flat $10 per month with ADT no matter how many cameras.
+  - Ring Virtual Guard: $99 per month.
+- Ring took Ben about two hours to install.
+- The sources say nothing about warranties, money-back guarantees, or customer service, so leave those topics out even though the example article covers them.
+- Don't cover SimpliSafe, Cove, or Vivint beyond the passing mention the transcript makes.
+- The verdicts are Ben's, from the transcript: cameras are a tie on quality, the apps are a tie, ADT wins home automation, Ring is cheaper, and overall he'd pick ADT in most situations and Ring if you already own Ring cameras and want to add a little more protection.
 
-## Suggested Outline
+## Who Is Searching
 
-You may reorder or merge sections if the article reads better.
+The person searching "adt vs ring" wants a monitored home security system and has narrowed it to these two. They know both names: ADT as the old, professionally installed alarm company, and Ring as the doorbell brand that also sells a cheap DIY alarm. Many of them already own a Ring doorbell or camera and are wondering whether adding Ring Alarm is enough, or whether ADT is worth paying more for.
 
-- Intro (no heading): the short answer first. Who should buy ADT, who should buy Ring, and that Ben bought and lived with both.
-- ## ADT vs Ring At A Glance: comparison table (installation, contract, monthly price, equipment cost, connection, two-way voice, cameras, continuous recording, records without Wi-Fi, home automation, Virtual Guard).
-- ## What Equipment Comes With Each System: what was in Ben's Ring kit and his ADT system, as a list for each, plus what he paid.
-- ## How The Monitoring Works: both 24/7 to police, fire, medical; no landline.
-  - ### Cellular Connection And Response Time: Ring uses Wi-Fi first with cellular backup, ADT goes straight to cellular.
-  - ### Two-Way Voice Through The ADT Keypad: the break-in scenario.
-  - ### Using The Sensors Already In Your House: ADT takes over other companies' wireless sensors, Ring only Ring; hardwired systems on both.
-- ## Professional Installation Vs DIY Setup: Ring took about two hours; ADT's installer on the ladder at the second story.
-- ## How The Security Cameras Compare: Ring cameras vs Google Nest cameras, a tie on quality.
-  - ### Continuous Recording Costs: $3 per camera vs $10 flat, with the math for when each is cheaper.
-  - ### What Happens When The Wi-Fi Goes Out: Nest records up to an hour.
-  - ### Ring's Privacy Concerns
-  - ### Ring's Virtual Guard: what it does, $99 per month.
-- ## Smart Home And Automation: Z-Wave on both, Ben's failed door lock pairing, Nest thermostat, built-in rules in the ADT app vs third-party apps for Ring.
-- ## How The Apps Compare: a tie.
-- ## Pricing And Contracts: pricing table (equipment, each monthly tier, contract), ADT's one-year minimum and 36-month financing, Ring month to month.
-- ## Should You Pick ADT Or Ring: the verdict, with a short list of who each one suits.
+What they're trying to settle:
+
+- Price. Ring is much cheaper each month and has no contract. Is ADT worth the higher monthly bill and the one-year agreement? What does each really cost upfront and per month?
+- Is Ring "real" security? Does a DIY kit from a camera company protect a home as well as ADT's professionally monitored system? What do they give up?
+- Installation. Can they handle installing Ring themselves, or is it worth having ADT's technician do it?
+- Cameras. Ring cameras against the Google Nest cameras ADT uses, what continuous recording costs, what happens when the Wi-Fi goes out, and Ring's privacy reputation.
+- Smart home. Which one works with the locks, thermostat, and lights they already have.
+- Their own situation. They already own Ring gear, or they moved into a house with an old alarm system already installed.
+
+Write to this reader in second person. They already know what ADT and Ring are, so skip company history.
+
+## Outline
+
+- Intro (no heading): two paragraphs, per the intro rules.
+- ## ADT vs Ring At A Glance
+  One line, then the comparison table with a row for each category below, in the same order: installation, keypad, connection to the monitoring station, two-way voice, cameras, 24/7 recording cost, recording without Wi-Fi, home automation, Virtual Guard, contract, monthly price, equipment cost. After the table, two short lists: what the two have in common (24/7 monitoring for police, fire, and medical, no landline, wireless sensors, HD cameras with night vision and two-way talk, an app) and where they differ. Start each list item with the category it covers. No "Winner:" line here.
+- ## Equipment In Each System
+  What came in Ben's Ring kit and what came in his ADT system, as a list for each. ADT's touchscreen keypad and glass break sensor against Ring's push-button keypad. What he paid and the sales that were running.
+  - ### Reusing Existing Sensors
+    ADT can usually take over wireless sensors from other companies, which cuts the upfront cost in a house that already has a system. Ring only works with Ring sensors. Both can take over a hardwired system with an add-on, but that job isn't DIY friendly, and ADT's technician does it for you.
+- ## How The Monitoring Works
+  Both are monitored 24/7 for police, fire, and medical, and neither needs a landline. Ring connects over Wi-Fi first and falls back to cellular, so expect a little delay if the Wi-Fi or power goes out. ADT goes straight to cellular.
+  - ### Two-Way Voice
+    ADT's keypad lets the monitoring agent talk to you and hear the house. The break-in scenario from the transcript. Ring just calls your phone.
+- ## Pro Installation vs DIY Setup
+  Ring ships to you and you install it. It took Ben about two hours and isn't intimidating. ADT's technician installed everything, including the outside camera near the second story: the ladder, the hole drilled from outside to inside. Ben leans toward having it professionally installed.
+- ## Nest Cameras vs Ring Cameras
+  Ring uses its own doorbell and outdoor camera. ADT uses the Google Nest doorbell and Nest Cam. Quality is a tie: HD, night vision, motion alerts, live view, two-way talk on every camera. The H3s below are where they differ. Put the section's "Winner:" line after the last H3.
+  - ### Continuous Recording
+    $3 per month per camera with Ring against a flat $10 per month with ADT. Work out when each is cheaper: two or three cameras favors Ring, more than that favors ADT.
+  - ### Recording Without Wi-Fi
+    Nest cameras keep recording for up to one hour when the Wi-Fi is out. Ring cameras stop recording completely.
+  - ### Ring Privacy Concerns
+    The Super Bowl commercial about using AI and everyone's Ring cameras to find a lost dog, and why that worried people. Ben saw nothing alarming in his own use, but it matters to a lot of buyers.
+  - ### Ring Virtual Guard
+    Agents watch your outside cameras, talk to someone suspicious through the camera, and can send the police before a break-in happens. $99 per month. ADT has nothing like it.
+- ## Smart Home And Automation
+  Both connect to Z-Wave devices, but Ring is limited. It wouldn't sync with Ben's door lock even though the website lists it as compatible, and it doesn't work with a Nest thermostat. ADT connects to nearly anything Z-Wave. Ring has no built-in automations and needs third-party apps. ADT has rules built into its app (lock the door at 8 AM, arm the system, turn the lights off).
+- ## The Mobile Apps
+  A tie. Both are easy to use and do what you need: arm and disarm, watch cameras, control devices, change settings. Keep this section short.
+- ## What ADT And Ring Cost
+  A pricing table: equipment, each monthly plan, continuous recording, Virtual Guard, contract. Ring is month to month with no penalty. ADT has a one-year minimum even when you buy the equipment upfront, or you can finance the equipment at no interest for up to 36 months and you owe the monitoring as long as there's a balance. It used to be three years no matter what. The existing-sensors point can lower ADT's upfront cost.
+- ## Should You Get ADT Or Ring?
+  The conclusion, per the conclusion rules.
 - ## Frequently Asked Questions
+
+## Titles Ben Has Already Used
+
+These are the titles of his other comparison articles. Make yours clearly different in its structure and hook.
+
+- Ring vs Cove 2026 - Which Is Better? I Installed Both at Home to Find Out
+- Cove vs SimpliSafe 2026 - Same Monthly Price, Which Is Better?
+- SimpliSafe vs ADT 2026 - Which is Better?
+- SimpliSafe vs Vivint 2026 - DIY or Pro Install? I Tested Both
+- Vivint vs ADT Home Security: My Pick After Testing Both
+
+## Ben's Other Articles
+
+You may mention these by name where it helps the reader ("as I found in my Ring review"). Mention each at most once. Don't add links.
+
+- ADT Home Security Review 2026
+- Ring Alarm Review 2026
+- Ring vs Cove
+- SimpliSafe vs ADT
+- Vivint vs ADT
+- Best ADT Alternatives for 2026
+- How to Cancel ADT & 4 Ways to Avoid the Termination Fee
+- Does ADT Need a Landline?
+- Just Bought a House With ADT? Here Is What You Need to Know
 
 ## Ben's Transcripts
 
@@ -53,12 +144,49 @@ You may reorder or merge sections if the article reads better.
 
 So in today's video, I'm going to compare the Ring Home Security System versus the ADT Home Security System. And if you've watched any of my other videos before, you'll know that I've done reviews on each one of these systems individually, but this video I'm going to compare the two. So I'm going to cover the different features of each system, the pros and cons, and the pricing. So if you watch this video till the end, you'll know everything you need to know about each system, and then ultimately you can decide which one is best fit for you. So starting with the security equipment and monitoring first, the Ring system that I purchased came with the keypad, the base station, sensors for doors and windows, motion sensor, the Ring doorbell camera, and then the Ring outside camera. The ADT system came with a touchscreen keypad, sensors for doors and windows, motion sensor, glass break sensor, the Nest doorbell camera, and the Nest outside camera. This system from Ring is the whole home enhanced kit. It costs $500. I was able to pick it up on sale for $367. The ADT system, I was able to also get this on sale, and I was able to get the Nest doorbell camera included at no additional charge. And at the time of this recording, the sales for both ADT and Ring are still ongoing. So I'll make sure to include a link down in the description below. So if you're looking to get Ring, or if you're looking to get ADT, you can make sure you're getting a good deal on your end. Now, both of these systems are monitored 24 seven to police fire medical, but the way in which they do the monitoring does vary a little bit. So the Ring system will connect your Wi-Fi, and then it has a cellular backup to connect to the monitoring station. Whereas ADT, it just goes straight to cellular. So the good news is that neither system needs a landline in order for it to work, but you can expect a little bit of a delay and the response time with Ring in the case that your Wi-Fi or your power were to go out, because it's going to try and connect that first and then fall back to the cellular versus with ADT, it's just going to go straight to cellular. Now, the other advantage with ADT that you don't have with Ring is that built inside of the keypad is two-way voice. So imagine a scenario where you're inside of the house while the break-in is happening, you're probably not going to be in a position to answer your phone. So if the agent for the monitoring station is trying to communicate to you through the keypad, and they just kind of hear people running around, yelling, for example, then they know there's an emergency. So allows them to verify the emergency quicker and then dispatch out that way. Whereas with Ring, they're just going to simply call you on your phone. Now, each one of these systems is going to connect wirelessly to all the different sensors that come with it. The advantage though with ADT is that it can use wireless sensors most of the time from other companies. So if you moved into a house that already has an existing system installed, there's a high likelihood that ADT will be able to use it and that will cut down on your upfront costs. Whereas the Ring system, it can only use sensors from Ring. Now, there is one exception to that for both of these systems and that each one can use a hardwired system. So if you moved into a house that already has a hardwired system installed, there should be kind of like this metal box in the closet somewhere. There's an attachment you can buy for Ring that will then connect those sensors to the Ring system. And the same goes for ADT as well. Now, that type of setup and that installation is definitely not DIY friendly. That's actually very technical to do. So although it is compatible and possible with Ring, it's going to be really hard to do. Whereas with ADT, it's all going to be professionally installed. Now, that brings me to last key difference that I want to highlight and that is Ring is a DIY system versus ADT is a professionally installed system. So when you order Ring, they're going to ship it all out to you and you're on your own for installing everything. If that sounds intimidating, it's really not that bad. Took me about two hours to get everything set up. But when you compare that with ADT, it was nice to have somebody do it for you. When they installed the outside camera, for example, I have it close to the second story. So they were the ones climbing the ladder, drilling the hole from the outside to the inside. And they did a terrific job. I was very excited with how they did it. But it's just nice not having to worry about any of that or Google a bunch of stuff to figure it out. So I definitely lean more towards having it professionally installed. But if you're on the fence and if you're wondering if you're able to do it or not when it comes to DIY, it actually is pretty straightforward. So again, you really shouldn't be intimidated if you're worried about doing it yourself. They make the process super simple. So let's move on to the cameras next. Now it comes as no surprise, the Ring system uses the Ring cameras, right? So you're going to get the Ring doorbell camera and the Ring outside camera. Now when you compare that with ADT, they have partnered up with Nest. So you're actually going to get a Nest doorbell camera and a Nest outside camera when you order ADT. Now in terms of overall quality for both these cameras, I would argue that it's a tie. I mean, the quality for both of these is awesome. Like they're all high definition, they're night vision, and they really check the boxes of everything that you'd expect with a security camera in 2026. So they have motion sensors built into the lens of each camera. So whenever there's activity, not only will it record a video, but it'll send a notification to your phone. You can pull it out and view it live. You can obviously talk to people through all the different cameras. So not just the doorbell cameras, but also the outside cameras. So overall, both these cameras are awesome. I don't think you're going to make a mistake or have any regrets if you go with either one. But there are a few key differences that I want to highlight between the two. So the first one is that both these systems offer a 24 seven continuous recording feature. And it is a little bit more depending on what system you get. So with ring, it's an extra $3 per month per camera versus ADT. It's going to be an extra $10 per month, regardless of how many cameras you get. So if you only want to have, you know, two to three cameras, it might make more sense to have the ring cameras if you want that 24 seven continuous recording. If you want more than that, it's probably going to save you a little bit of money by using ADT. Now, another key difference between the two is that the nest cameras that come with ADT will still continue to record up to one hour if your Wi-Fi goes out. So if your power goes out and your Wi-Fi goes out, well, you're still going to have video recording up to one hour. Whereas with the ring cameras, you just lose out on your recording completely. Now, another one of the cons of the ring cameras is that there have been some privacy concerns as of recently. If you saw that infamous Supermall commercial where they discuss the feature of AI built inside of the cameras and they use that AI to kind of help find your dog throughout the neighborhood using everybody else's ring cameras, that raised a lot of red flags for customers. And I think the biggest reason is because if it can detect, you know, if it can use AI to detect dog, who says they can't use that to detect people, right? And see where people are at. The other concern is that maybe they're taking that data and selling it and using it for something. So there does come with some privacy concerns with the ring cameras. Now, when I was using them, I didn't see anything that would cause any alarm for me personally, but it is something to keep in mind because I know that is important for a lot of people. Now, the one feature that ring offers that ADT does not is a feature called virtual guard. And what that's going to allow them to do is monitor the outside cameras on your behalf. So how it works is if somebody were to approach the home and they're looking kind of suspicious, right? Like peeking through the windows and whatnot, the cameras will alert an agent at the monitoring station and they'll try and communicate to that person through the cameras. They can also dispatch out to the police as well. And this can be a big benefit in many situations because in that situation you're preventing or deterring the crime from happening versus waiting for someone to actually commit the break-in and then dispatch out to the police. So you're looking at $99 per month for that service. So it is quite a bit more, but it is a unique feature that you don't see with ADT. So let's cover home automation next. And while ring does have some home automation features, especially more compared to other DIY systems like Cove or SimpliSafe, it doesn't really compare in terms of the amount of home automation features compared to ADT. So both of these systems can connect to Z-Wave compatible devices. So we're talking like your light switches, door locks, thermostats, that kind of thing, but the amount of devices or which device they can connect to is going to vary a little bit. So a simple example is with ring. It can connect to a Z-Wave door lock or a thermostat, but it doesn't work with like your Nest thermostat, for example, which came as a big surprise to me. I also tried to connect it to my door lock, which on the website says it's compatible, but for whatever reason, like it would not sync up at all. So I didn't have any luck trying to get this system connect to my Z-Wave based devices, but they do advertise that you can control some of those devices from your phone, syncing it up to the ring system. So if I were to go this route and I wanted some home automation, I would make sure I'm buying the equipment from the ring website. Now, if you compare that to ADT, ADT can connect to pretty much anything that's Z-Wave compatible. So Nest thermostat, your door locks, your light switches. I mean, this has a lot more flexibility in the amount of devices that you can connect to. Now, the other difference that I found between the two is just setting up automations. So ring doesn't set up any automations on their end. And if you want that feature, you actually have to use third-party apps and services to be able to set up automations to, you know, for example, turn the lights on and off at 9 PM at night, Monday through Friday. Whereas with ADT, all that comes baked in. So if you want to set up a rule to make sure your door is locked at 8 AM, Monday through Friday, arm the system and turn the lights off, well, you can do all that within the ADT app. Whereas with ring, you're going to have to sync up third-party apps to have that kind of level of flexibility that you'd get with ADT. So when it comes to home automation, I definitely lean more towards ADT. So moving on to the apps next, I would say it's a tie between the both of these. Both of these systems have great apps. The ring app is really easy to use. It's very intuitive, as well as with the ADT app. So I don't really have much to add on this one or compare and contrast because both these apps are going to do exactly what you need them to do. You can arm and disarm your system, watch your cameras, control things, change settings. So I think you'll be happy with either or when it comes to the mobile app. So moving on to pricing and contract next, and starting with ring. Ring is great because there is no contract. It is month-to-month service, so you can cancel whenever you want, and there's no penalty. Now, when you compare that to ADT, who unfortunately still has a one-year minimum agreement, even when you purchase the equipment upfront. Now, alternatively, you can choose to not pay anything upfront except for your first month, and they'll basically finance the cost of the equipment at no interest for up to 36 months. But as long as you have a balance on that account, you're obligated to pay for the monthly monitoring. So it's not exactly where I would like it to be. I would prefer no contract, just like I'm sure those who are watching, but it's a step in the right direction because historically in the past, no matter what, ADT would do a three-year contract. So at least this is a little bit better than what it used to be. Now, moving on to the equipment costs, the ring system that I bought here is the whole home enhanced kit, cost $500. I was able to pick it up on sale for $336. Now, when you compare that to the ADT system, like I said before, I was able to get a Nest camera included at no additional charge. And if you were to compare all the different sensors and everything that I got with Ring, compare one for one, you're probably looking in the range of about $500 to $600 for all the equipment. So it is going to be a little bit more for the equipment costs with ADT than with Ring. The only thing I would keep in mind though, is that if you have an existing system in the house and that equipment is still good, those upfront costs could potentially be lower with ADT than we'd find with Ring if you can use those existing sensors. When it comes to the monthly monitoring, ADT comes in at $36 per month. That's going to cover the monitoring of police, fire, medical, as well as the app on your phone. Now, if you want the monitoring with smart home access, so being able to control lights and door locks from the app on your phone, you're looking at $42 per month. And if you want all of that, plus access to the cameras remotely, you're looking at $48 per month. Now, when we compare that with Ring, you're looking at $25 per month for Ring. That's going to cover the camera access as well as the 24-7 monitoring to police, fire, medical. So with all that being said, which system would I recommend? Because obviously Ring is a lot more affordable in the monthly compared to ADT. And the way I think about it is this. It's if I have existing Ring equipment, so maybe already have a Ring doorbell camera and a Ring outside camera, and I just want to add a little bit extra security onto the home, I think that the Ring alarm is a great addition to that. And it's already pretty affordable since you already have a lot of the equipment. Now, if we want to really get the house secure and have all the different features that come with ADT that you don't get with Ring, then this is obviously going to be a better fit. When you're having a system that goes straight to cellular, you have two-way voice, you can take over and use a lot of the existing equipment side of the house. So although it is a little bit more, I do feel like there are features that you're getting with ADT that you're not necessarily getting with Ring to compensate for that price. So basically my takeaway is if you have some equipment inside the house with Ring already, and you're just looking to add a little bit more protection, I'd probably go with Ring. But in most situations, I would pick ADT. Even though it has that higher price point, I feel like the additional features make it worth it. So if you guys feel like I missed something, make sure to leave a comment down below. Like I said before, I'll include the links for the discounts for both of these systems in the description as well. And I will catch you all in the next one.
 
+## Facts From Ben's Reviews Of Each System
+
+These come from Ben's own ADT review and Ring Alarm review. Use them to add detail. Where one disagrees with the transcript above, the transcript and the prices in the Brief win.
+
+### From his ADT review
+
+- The ADT touchscreen panel sits on a table or shelf. Ben keeps his near the front door. He uses it to arm and disarm, change settings, add user PINs, and check sensors without pulling out his phone.
+- ADT's monitoring runs over a cellular connection, so if the Wi-Fi goes out or the power is lost, the system stays connected to the monitoring center.
+- The door sensors stick on with adhesive. The glass break sensor listens for the sound of breaking glass, and the technician placed Ben's facing his sliding glass doors.
+- The installation visit: the technician walked the house with Ben to decide where everything would go, mounted the sensors, set up the panel, installed both cameras, tested the system, and showed him how to use it. It took about two to three hours.
+- If a sensor or camera stops working later, ADT sends someone out to fix it.
+- The camera plan includes Google's Nest Aware subscription, which gives 30 days of cloud video storage and facial recognition, so alerts can say who is at the door.
+- The Nest cameras aren't locked to ADT. If you cancel ADT, they keep working through the Google Home app.
+- ADT's monthly price doesn't go up as you add cameras. You can buy more Nest Cams anywhere and add them yourself.
+- You need two apps for now. The ADT app runs the alarm and the smart home devices, and you watch the Nest cameras in the Google Home app. Ben finds that a little annoying.
+- ADT supports Z-Wave door locks, light switches, thermostats, and garage door openers. Ben has a smart lock on the front door and a Google Nest thermostat connected. He has a scene set up so that arming the system also locks the front door and turns off the lights.
+- Ben paid for his ADT equipment upfront so his agreement is 12 months.
+
+### From his Ring Alarm review
+
+- Ring is owned by Amazon. It started with the video doorbell and added the alarm later.
+- Ben's Whole Home Enhanced kit came with a base station, a keypad, four door and window sensors, one motion sensor, the video doorbell, and the outdoor camera.
+- The base station has a 24-hour backup battery and cellular backup.
+- The keypad has push buttons and no touchscreen. You can arm and disarm from it, and it has buttons for police, fire, and medical. You can't view cameras or change settings on it. Ben ended up using the app for almost everything.
+- Setup: plug in the base station, connect it to the router, and the Ring app walks you through each device. When Ben opened the app, the equipment he bought was already listed. He pulled the battery tab on each sensor and it synced on its own. The sensors are peel and stick.
+- The doorbell can be hardwired or run on its battery.
+- Ring stores motion clips for up to 180 days.
+- Ring's notifications use AI to describe what the camera saw, such as "Amazon delivery driver at front door", instead of "motion detected".
+- Everything in Ring runs in a single app: cameras, doorbell, and alarm.
+- Ben's door lock that wouldn't pair was a Kwikset. The QR code wouldn't scan and manual pairing didn't work either.
+- For routines, Ring needs a third-party app such as IFTTT. Ring works with Alexa for voice commands.
+- Ring sells glass break sensors and smoke and CO detectors as add-ons. They weren't in Ben's kit.
+
 ## Company Data
 
 ### ADT
 
 ```yaml
 name: "ADT"
+slug: "adt"
+phone: "(866) 968-7164"
+phoneUnformatted: "18669687164"
+website: "https://www.getsafestreets.com/secureliving"
 rating:
   overall: 4.5
   equipment: 5
@@ -66,6 +194,7 @@ rating:
   pricing: 3.5
   easeOfUse: 4.5
   customerService: 4
+logo: "../../assets/logos/adt-logo.png"
 promo: "Nest Doorbell Camera + Full Security at No Cost"
 
 # ── Overview ──────────────────────────────────────────────
@@ -181,13 +310,15 @@ review: >
   ADT is a rock solid option with a long proven track record in home security. 
   It's a more affordable option to Vivint without sacrifcing on quality. They offer robust security monitoring,
   smart home features to automate the whole house, and high quality cameras to catch everything going on around the home.
-
 ```
 
 ### Ring
 
 ```yaml
 name: "Ring"
+slug: "ring"
+phone: ""
+website: "https://ring.com/"
 rating:
   overall: 3.5
   equipment: 4
@@ -195,6 +326,7 @@ rating:
   pricing: 3.5
   easeOfUse: 4.5
   customerService: 3.5
+logo: "../../assets/logos/ring-logo.png"
 promo: "Save $150 on Whole Home Enhanced Kit"
 
 # ── Overview ──────────────────────────────────────────────
@@ -312,750 +444,244 @@ review: >
   Ring offers the lowest priced security system at just $19.99 per month. As we have seen with other companies like Simplisafe, I wouldn't be surprised if that price rises
   over the next few years. The security features and equipment are very basic. So this setup would be best for those who already have the Ring cameras and want to add a little more security
   to their setup. The cameras are great and easy to install. I also enjoyed the descriptive ai notifications that come through the app. The upfront cost for Ring is more than other companies.
-
 ```
 
-## Competitor Articles (structure and length only)
+## Example Article (structure and length only)
 
-Never link to these, name them, or cite them as sources.
+This is another site's comparison of two different systems. Use it for structure, length, and rhythm only. Its facts, opinions, and wording are not Ben's. It says "we"; you never do.
 
-### SafeHome.org, 2965 words
-
-# Comparing ADT vs Ring
-
-There’s no doubt that ADT and Ring are both [great home security systems](https://www.safehome.org/security-systems/best/). Each brand takes two very different approaches, with Ring focusing on camera-based security and ADT offering a more traditional approach. We’re going to help you decide which option is best for you.
-
-Ring and ADT have both left a lasting mark on the home security industry. ADT has been protecting homes for over 150 years, while Ring popularized video doorbell cameras. That said, past accomplishments only go so far — what do these companies bring to the table right today?
-
-That's why we bought the latest ADT and Ring security systems to see how they perform in a real-world environment. While we preferred ADT's professional-grade approach, others may appreciate Ring's budget-friendly DIY option. Let’s compare both side-by-side to help you decide whether ADT or Ring is the better security system for your home.
-
-**Pro Tip:** Want Ring Alarm’s easy DIY setup and ADT’s high-quality equipment and monitoring? Check out our [SimpliSafe review](https://www.safehome.org/security-systems/simplisafe/reviews/), the perfect middle-ground between the two. As simple as it may be, SimpliSafe is surprisingly good at protecting homes.
-
-![The ADT Base with the numeric touch keypad, emergency help buttons (right side) and dedicated arming/disarming buttons (left side)](https://www.safehome.org/app/uploads/2025/07/ADT-Base-1.jpg "ADT Base – 1")
-
-The ADT Hub, which powers our entire system.
-
-## Similarities Between ADT & Ring Alarm
-
-For all their differences, the list of similarities between ADT and Ring grew in recent years. For instance, Ring now offers full home security systems, including 24/7 professional monitoring just like ADT. Meanwhile, ADT gives you the option to start with equipment bundles you can customize or build a security system from the ground up.
-
-We’ve already mentioned their stellar reputations, but what else do these two have in common?
-
-**FYI:** We’re finding that wireless systems are fast becoming the gold standard in the industry. Many of today’s [best wireless home security systems](https://www.safehome.org/security-systems/best/wireless/) (like Ring Alarm) can be installed in under 30 minutes with no tools.
-
-### Monitoring Options
-
-Both companies offer professional monitoring, but they take different approaches. ADT leads in professional monitoring, with six monitoring centers across North America that back each other up for redundancy.
-
-ADT doesn't offer a self-monitoring plan. Ring, on the other hand, has two dedicated self-monitoring plans with cloud storage and security features, starting at $4.99 per month. If you want professional monitoring through Ring, that runs $20.00 per month on its Ring Pro plan.
-
-**Did You Know?** ADT doesn’t offer a self-monitoring subscription, but on premium plans you do get the features included in a Google Home Premium subscription. Some of the perks are facial recognition and cloud storage for the Google Nest Cams that ADT offers.
-
-### App Control
-
-It’s not especially surprising that both ADT and Ring offer apps. Most security systems today do. Few of them offer apps as robust as Ring and ADT, though. In fact, both show up on our list of the [best home security system apps of 2026](https://www.safehome.org/security-systems/best/mobile-app/).
-
-ADT+ puts control over your entire smart security system in the palm of your hand. It gave us access not only to our ADT equipment but to all of our smart home devices. The intuitive interface made it a snap to make changes, and we were especially impressed by how many options we had when it came to customizing features.
-
-Ring systems rely on the Ring – Always Home app, which has been updated and improved over the years to the point where it’s just as powerful as ADT+. Not only can you control all your devices, from entry sensors to doorbell cameras, but it also provides real-time alerts and access to live footage, even if you decide to self-monitor your system.
-
-![Ring Wireless Home Security System](https://www.safehome.org/app/uploads/2020/02/ring-alarm-unboxing-1.jpg "Ring Wireless Home Security System")
-
-Ring Wireless Home Security System
-
-### Customer Service
-
-In contrast, ADT is built on professional installation. On the day of installation, ADT’s technician showed up at our home and took care of everything for us. They offered advice on the best places to install equipment, and they stayed at the end and explained how to use it all.
-
-Ring, on the other hand, draws trust from scale rather than history. As part of Amazon, Ring benefits from fast shipping, responsive customer support, and hassle-free returns, making the overall customer experience simple and convenient.
-
-Both companies offer industry-leading money-back guarantees. Ring’s, for instance, is thirty days, plenty of time to decide whether a system is right for you. [ADT’s guarantee is a generous six months](https://www.safehome.org/security-systems/adt/contract/), well beyond anyone else's.
-
-Bottom line – while these are two very different companies, they both offer great value for the money. The question is, which approach to home security most appeals to you? We’ll get into that below, but you can get even more details by checking out our [comprehensive Ring Alarm review](https://www.safehome.org/security-systems/ring-alarm/reviews/) and our [ADT hands-on testing and review page](https://www.safehome.org/security-systems/adt/reviews/).
-
-## Differences Between Ring Alarm and ADT
-
-OK, so these two companies have some similarities. In fact, on paper, they’re starting to look more and more alike. They still take very different approaches to home security, though, and those differing approaches ultimately make them more dissimilar than similar.
-
-What do we mean?
-
-### Installation
-
-Let’s start with something basic, but something that says a lot about a home security company’s ethos: installation.
-
-From the beginning, Ring has been committed to providing DIY installation. When you set up your system, you get to decide where the equipment goes. In fact, Ring’s process is designed to make setup easy and straightforward so that anyone can do it, with easy instructions and step-by-step guidance from the Ring app.
-
-In contrast, ADT is built on professional installation. On the day of installation, ADT’s technician showed up at our home and took care of everything for us. They offered advice on the best places to install equipment, and they stayed at the end and explained how to use it all.
-
-You can see now why we aren’t telling you which one of these two systems you should buy. It all comes down to which approach makes you most comfortable.
-
-**FYI:** Right now, new ADT customers can get a $100 Visa Reward Card with any newly installed system. We used our card to buy some extra equipment.
-
-### Home Automation
-
-We found that Ring equipment integrates seamlessly with existing smart home devices. System components work smoothly with Alexa as expected. Thousands of other smart home devices like thermostats and door locks can also be connected. We connected our Yale smart locks, an Ecobee thermostat, and a Genie garage door opener with Ring.
-
-ADT offers some of that flexibility. For instance, ADT equipment works with both Alexa and Google Home. However, the company also offers its own [home automation equipment](https://www.safehome.org/home-automation/), including a smart hub, light bulbs, routers, plugs, and front door locks. There’s something to be said for uniformity, especially if you care about style.
-
-As with every aspect of these two companies, it’s up to you to decide which approach suits you best.
-
-### Solar Panels
-
-While both companies let you choose between plug-in and battery-powered cameras, only Ring offers solar powered outdoor security cameras. They work with virtually no maintenance. That means we don’t need to pull out the ladder every few months to charge the outdoor camera above our garage doors.
-
-ADT hasn't moved into solar-powered cameras yet. That said, there are third-party solar panels compatible with the Google Nest Cams that ADT carries. While they’re easy to set up, Ring's native solar options are a cleaner, more integrated solution.
-
-### Contracts
-
-None of Ring’s systems require contracts, and you can save a few dollars paying annually instead of monthly.
-
-ADT requires a minimum three-year commitment. The good news is it means you can pay for your equipment in monthly installments over 36 months.
-
-**Did You Know?** ADT’s not the only company that offers equipment financing. [Vivint’s plans](https://www.safehome.org/security-systems/vivint/) let you pay off your system over a maximum of 60 months. Otherwise, systems can easily cost well over $1,000 up front.
-
-## Standout Features & Tech
-
-Perhaps the most important differences between these two home security systems, though, have to do with the specific features they each offer. Ultimately, these determine what kind of experience you have with the systems and just how safe they keep you and your family.
-
-Keep in mind that features can vary depending on which packages and plans you select. Here’s an overview of what you get from each company, though.
-
-### Ring Alarm Features
-
-The first thing to note about Ring home security systems is that there are different plans or tiers that you can choose to purchase. We mention it here because, as you go up in price, each tier has different features. That means the features we describe below can sometimes be plan-specific.
-
--   **Self-Monitoring Options:** Only Ring offers self-monitoring subscriptions. Ring Protect Basic and Ring Protect Plus offer up to 180 days of video recording history as well as person, package, and vehicle alerts.
--   **Professional Monitoring:** Ring's professional monitoring plan (Ring Protect Pro) is $20 per month and adds extra features like facial recognition and active warnings, which can scare off porch pirates. A comparable plan from ADT starts at $49.99 per month.
--   **Alexa Compatibility:** As an Amazon-owned company, it’s no surprise that Ring works well with Alexa. The Ring Alexa skill gives plenty of voice commands to control any of your Ring devices. However, Ring lacks broader integration and can only control a handful of third-party smart devices.
--   **Lifetime Theft Protection:** Home security equipment gets stolen more often than you might think. If that happens, Ring replaces stolen devices for free. This theft protection never expires as well.
-
-### Ring Outdoor Cam
-
--   **Two-Way Talk:** It’s one thing to be able to pull up real-time video when you get an alert. Ring cameras also come with two-way talk, though, so you can let would-be thieves know you’ve got your eye on them and the police are on their way. You don’t have to be facing an emergency to make good use of this feature. We use it while we’re at work to remind our cat that she’s not allowed on the couch.
--   **Cloud Storage:** [Ring's security cameras](https://www.safehome.org/home-security-cameras/ring/) can store video clips for up to 180 days with a Ring Protect subscription. Basic coverage for one camera starts at $4.99 per month, while the Plus plan covers unlimited cameras for $10 per month.
--   **Snapshot Capability:** Another cool feature of Ring home security systems is that you can take snapshots on your screen. This is basically like taking a photograph to capture a frame from your security footage with the viewing device.
--   **Thirty-Second Call Response:** Ring’s professional monitoring averaged a 30-second response time in our tests. That means faster verification and quicker dispatch of emergency personnel when an alert is triggered.
-
-**Did You Know?** The average response time across the home security industry is between 30 and 40 seconds. Deep Sentinel has the fastest response time we’ve come across – just 20 seconds. You can check out our [latest Deep Sentinel review](https://www.safehome.org/security-systems/deep-sentinel/reviews/) to find out more about this innovative, camera-based system.
-
-### ADT Features
-
-We've mentioned it a time or two already, but ADT has been around for a while. Over 150 years in the business is a long time to refine a security system. In fact, we're pretty sure Ring would be the first to admit that many of its own best features were actually pioneered by older home security companies like ADT. For all Ring's innovative approaches, ADT remains a more advanced system.
-
-So just what are the hallmarks of an ADT system?
-
--   **In-House 24/7 Monitoring:** ADT has six redundant monitoring centers owned and operated by ADT. Ring outsources its monitoring service, and it shows. We regularly received faster and more comprehensive responses from ADT than Ring.
-
--   **Two-Way Talk Capabilities:** ADT offers two-way talk capabilities as well, just as Ring home security systems do. Being able to talk between devices in the home or remotely will come in handy more often than you might think.
--   **Mover’s Savings Package:** ADT will work with you to save you money if you need to move. All you have to do is let them know that you are moving, and they will schedule a re-installation. We like the flexibility offered here.
--   **Flexible Equipment Financing:** Both Ring and ADT let you finance your equipment. ADT offers financing for up to 60 months, while Ring offers financing through Affirm with shorter repayment windows. ADT also combines your monthly payments with your monthly monitoring charges, so you pay one flat fee every month.
--   **Guaranteed Theft Protection:** Unlike Ring’s theft protection guarantee, which only protects Ring equipment, ADT’s guarantee reimburses up to $500 of your home insurance deductible in the event of a burglary. That helps you financially recover regardless of what the thief stole.
-
--   **Professional Installation:** ADT will professionally install the equipment for you so that you do not have to worry about improper installation or the safety of your home.
--   **Certificate for Use by Homeowners Insurance Companies:** ADT will send you a certificate that can be turned in to your insurance company. Doing this will allow you to be eligible for certain rebates and reductions on your homeowner’s insurance policy.
--   **Six-Month Money-Back Guarantee:** Customer service matters, and ADT backs its equipment with a six-month money-back guarantee. If your system malfunctions and ADT can’t resolve the issue within six months, the company will refund your monitoring and installation fees.
--   **Home Automation Options:** ADT’s home automation options allow certain appliances and equipment to be monitored, automated, and operated remotely from your phone or tablet. Being able to use your smartphone to operate your security system is a huge plus in our book.
-
-**FYI:** With ADT, you can also connect any Z-Wave smart device into your system, opening up the potential to build out a smart home ecosystem.
-
-### ADT vs. Ring Alarm: Costs and Fees
-
-The final important point of comparison is the cost of each home security system. After all, you’ll have to purchase the equipment and pay for a monthly monitoring service if you want to keep your home and family secure day and night. Let’s have a look at what you can expect to spend with each company.
-
-![Ring Stick Up Cam](https://www.safehome.org/app/uploads/2020/11/Ring-Stick-Up-Cam.jpg "Ring Stick Up Cam")
-
-Ring Outdoor Cam
-
-### Ring Pricing
-
-Ring's basic five-piece alarm kit starts at $199.99, while their more comprehensive 14-piece kit costs $329.99. We recommend starting with a basic kit to test the waters, then adding individual sensors and cameras as needed. This is easy with a DIY system like Ring Alarm. You can do it all yourself instead of scheduling a technician to come back out for every add-on.
-
-Here's a quick breakdown of the current kit pricing:
-
-#### Ring Alarm Sales
-
-| Ring Kit | Price |
-| --- | --- |
-| 5-Piece Alarm Kit | $199.99 |
-| 8-Piece Alarm Kit | $249.99 |
-| 10-Piece Alarm Kit | $299.97 |
-| 14-Piece Alarm Kit | $329.99 |
-| 8-Piece Alarm Pro Kit | $299.99 |
-| 13-Piece Alarm Pro Kit | $499.95 |
-| 14-Piece Alarm Pro Kit | $379.99 |
-
-Once you purchase the equipment, you'll have three main Ring Home plans to choose from.
-
-The Ring Basic option costs $4.99 per month or $49.99 per year. It covers one device at a single location and includes 180-day video history and smart alerts.
-
-The Ring Plus package steps things up at $9.99 per month or $99.99 per year. You get the same core features as Basic, but it covers unlimited Ring devices at one location.
-
-Ring Pro is $19.99 per month or $199.99 per year. It includes everything in the Plus plan, plus 24/7 professional monitoring, AI features, and extended warranty coverage.
-
-To learn more about Ring’s offerings, have a look at our guide to [Ring’s packages, plans, and pricing](https://www.safehome.org/security-systems/ring-alarm/).
-
-**Did You Know?** Ring has one of the most affordable monitoring packages in the business. To put it in context, the industry average is around $30 to $40 per month for professional monitoring, and even DIY brands regularly charge $30 per month. So $19.99 per month for a plan with camera cloud storage and monitoring is a great deal in our book.
-
-### ADT Pricing
-
-![The Nest Video Doorbell's profile](https://www.safehome.org/app/uploads/2023/01/The-Nest-Video-Doorbell_s-profile.png "The Nest Video Doorbell_s profile")
-
-The Google Nest Doorbell is a major upgrade from the old ADT video doorbells.
-
-ADT is more expensive than Ring Alarm, but you get professional-grade equipment and industry-leading professional monitoring. Equipment packages start at around $400 and monitoring starts at $49.99 per month. The good news is that ADT frequently runs promotions throughout the year that can slash costs significantly.
-
-As you can see, ADT is more expensive than Ring on a monthly basis, but you won’t have to fork out hundreds of dollars on day one. Keep in mind though, you will need to enter into a contract with ADT for monitoring and equipment. Thankfully, they do offer that 6-month money-back guarantee that we mentioned earlier.
-
-To really get a closer look, head on over to our in-depth breakdown of [ADT’s pricing and plans here](https://www.safehome.org/security-systems/adt/).
-
-## Which Is Better: Ring Alarm or ADT?
-
-So which is better? It completely depends on your priorities and budget. If you're looking for an affordable, DIY-friendly system that you can set up in under an hour, Ring Alarm is the clear winner. With professional monitoring for just $19.99 per month and no contracts required, it's perfect for renters and budget-conscious homeowners.
-
-On the other hand, if you're a homeowner who values professional installation, premium equipment, and the most reliable monitoring in the industry (and you don't mind paying for it), then ADT is the better choice. You'll also get more comprehensive smart home integration with ADT, which is something we particularly value.
-
-Either way, these are both industry leaders with proven track records. Ring excels at making security accessible and affordable, while ADT delivers unmatched professional service and reliability. You really can't go wrong with either choice – it just depends on what matters most to you.
-
-### Security.org, 3386 words
-
-# ADT vs. Ring Alarm: Comparing Old vs. New
+# Cove vs. Vivint 2026
 
 * * *
 
-ADT's professional installation and superior smart-home integration make it better than Ring, despite Ring's affordable DIY setup and flexible monitoring options.
+Vivint wins with AI-powered equipment reducing false alarms and superior integration with smart home devices, but Cove offers cost-effective DIY solutions without contracts.
 
-If you’re choosing between ADT and Ring for home security, you’re looking at two fundamentally different approaches. ADT has over a century of experience and offers professional-grade equipment and installation. Meanwhile, Ring offers modern DIY-friendly systems powered by Amazon’s technology. We tested both systems extensively in our homes and found that while Ring is budget-friendly and flexible in its approach to monitoring, ADT offers better protection and professional support.
+We wanted to see if Cove or Vivint was the better home security system.
 
-![Our ADT Home Security Yard Sign](https://www.security.org/app/uploads/2022/01/Our-ADT-Home-Security-Yard-Sign.jpg "Our ADT Home Security Yard Sign")
+After six weeks of testing each system, we decided we liked Vivint more. The AI capabilities stood out. It accurately distinguished between family members and potential threats, significantly reducing the number of false alarms we received.
 
-Our ADT Home Security Yard Sign was proudly displayed in front of our house to scare off potential burglars.
+But Cove is good, too. We were impressed that we got everything up and running ourselves within 30 minutes. Plus, it’s affordable, and we didn’t need to sign a contract like we did with Vivint.
 
-## ADT vs. Ring Alarm: In A Nutshell
+In this guide, we’ll compare Cove and Vivint’s equipment, ease of installation, monitoring costs, apps, and third-party device integration. We’ll even test their customer service and response times.
 
-Here’s a quick comparison showing the differences between these two security providers. As you’ll see, they have their own approach to protecting your home.
+Here’s how it went.
 
-| Features and details | ADT | Ring Alarm |
+## Key Similarities
+
+While they might seem like opposite home security systems, Cove and Vivint have a few things in common.
+
+-   **Professional monitoring:** You need to purchase a monitoring plan for your Cove and Vivint equipment to work. Cove has three choices, and so does Vivint, with tiers that step up from $24.99 to $34.99 (adds doorbell camera access) to $44.99 (full camera access) per month.
+-   **Environmental monitoring:** Both systems offer monitoring for their smoke, CO, and flood sensors.
+-   **Multiple storage solutions:** There are cloud and local storage options for your security footage. If you choose the former, you’ll need to pay an extra fee.
+
+## Key Differences
+
+There are several significant differences between Cove and Vivint. These are the ones that stood out to us:
+
+-   **Installation:** We set up the Cove security system ourselves. Vivint required professional installation, as some devices needed to be connected to our home’s wiring.
+-   **Contracts:** Cove’s monitoring plans are like a Netflix subscription. You pay month to month and can cancel at any time. With Vivint, you can only do this if you pay for the equipment upfront. We chose to sign a three-year contract instead, which dropped HomeProtect’s equipment price to $199.99 and waived the installation fee. If you’d rather finance more equipment, the payments can be spread out over a maximum of five years.
+-   **Third-party integration:** Vivint connects with over 4,000 smart home devices through Z-Wave. This enables complex automations like having your lights gradually dim when you start a movie on your smart TV.
+
+**\>> Check Out:** The Best Smart Home Devices of 2026
+
+Cove wins on DIY setup and cost, but Vivint’s AI cameras and smart home integration won overall.
+
+## Equipment Costs and Quality
+
+Cove and Vivint let you design your home security system so you don’t pay for anything you don’t need. Both brands have an extensive list of devices you can choose from. Here’s what both companies offer:
+
+| Device | Cove | Vivint |
 | --- | --- | --- |
-| **Installation** | Professional (ADT); DIY (ADT Blu) | DIY |
-| **Monitoring** | Professional (ADT); professional or self-monitoring (ADT Blu) | Self-monitored or professional |
-| **Monitoring contracts** | 3 years (no long-term contract with ADT Blu) | Month to month |
-| **Cost of equipment** | $350 and up ($250 and up with ADT Blu) | $200 and up |
-| **Cost of professional monitoring** | $49.99 per month ($24.99 per month with ADT Blu) | $20 per month |
-| **Security system control options** | ADT Base, app, voice control | App, remote keypad, voice control |
-| **Smart home support** | Z-Wave, Alexa, Google Assistant, and direct integrations | Z-Wave, Alexa, and Google Assistant |
-| **Supported cameras** | Google Nest cameras | Ring-brand cameras |
-| **Cost of cloud storage** | Included in highest monitoring plan | $10 per month |
-| **Money-back guarantee** | 6 months | 30 days |
+| Hub | Yes | Yes |
+| Alarm panel | Yes | Yes |
+| Motion detector | Yes | Yes |
+| Key remote | Yes | Yes |
+| Door sensor | Yes | Yes |
+| Glass-break sensor | Yes | Yes |
+| Window sensor | Yes | Yes |
+| Smoke and carbon monoxide detector | Yes | Yes |
+| Flood sensor | Yes | Yes |
+| Panic button | Yes | Yes |
+| Outdoor camera | Yes | Yes |
+| Indoor camera | Yes | Yes |
+| Smart lock | No | Yes |
+| Video doorbell | Yes | Yes |
+| Siren | Yes | No |
+| Emergency pendant | Yes | No |
+| Thermostat | No | Yes |
 
-## Do ADT and Ring Have Similarities?
+While both brands offer similar equipment types, there’s a significant price difference. Cove’s Hub and Alarm Panel costs $300 total, while Vivint’s Smart Hub Pro runs $399.99. Cove still offers one indoor camera free with most packages, and additional cameras start at $59.99 each. On the other hand, Vivint’s cameras start at $199 for their basic indoor model.
 
-ADT and Ring share some common ground when it comes to core security features.
+Vivint’s equipment pricing depends on the package. HomeProtect equipment runs $349.99, or $199.99 if you sign a three-year contract. HomeProtect Pro, the fully integrated smart home option, requires a minimum of $749.99 in equipment spend after discounts.
 
-Let’s start by talking about their equipment. Both [home security systems](https://www.security.org/home-security-systems/) rely on wireless sensors to detect intrusion, support environmental hazard sensors, and offer state-of-the art security cameras with AI-powered alerts. So far so good.
+But the extra cost is worth it. Plus, you can finance the equipment, so you’re not spending it all upfront.
 
-![Ring Spotlight Camera](https://www.security.org/app/uploads/2020/03/Ring-Spotlight-Camera-Battery-on-Table-Image.jpg "Ring Spotlight Camera on Table")
 
-We bought a Ring Spotlight Camera to see if it could deter porch pirates when we had a package at the door.
 
-As far as monitoring goes, ADT and Ring both offer 24/7 professional monitoring with emergency dispatch for police, fire, and medical emergency services.
+Cove Security System and Cameras
 
-Both companies also support smart home integration. For starters, their security cameras and video doorbells work with voice assistants. During our testing, we could arm both systems with Alexa or Google Assistant. The cameras from both providers also delivered crisp 1080p HD or higher video with reliable motion detection.
+Cove’s cameras are designed to be budget-friendly, so they lack some features Vivint has. The free indoor camera uses AI-powered object tracking to distinguish people from pets or vehicles. Still, that’s nowhere near the depth of Vivint’s routine-learning AI.
 
-## How Are They Different?
+**\>> Read More:** Cove Home Security System Review for 2026
 
-Beyond those minor similarities, ADT and Ring Alarm almost never see eye to eye. Let’s have a look at their key differences.
+Vivint’s cameras use advanced AI that can differentiate between people, packages, vehicles, and animals. It even learns your family’s routines over time, becoming more accurate at identifying unusual activity. This noticeably reduced false alarms during our tests. If AI’s what you’re looking for, take a read through our list of the best indoor cameras with artificial intelligence.
 
--   **Equipment:** ADT goes beyond security equipment to offer smart thermostats, lights, and locks. With Ring, you’ll need to buy these smart home devices separately, though the system does integrate with select third-party products.
--   **Installation:** ADT uses professional installation for all systems, although DIY installation is available separately through ADT Blu, which uses a different equipment lineup. Ring focuses on DIY installation as its primary option, with professional installation available through third-party providers.
--   **Monitoring:** ADT offers both systems with monitoring contracts (up to 3 years) and month-to-month options. Ring doesn’t require a contract no matter what, so you can pause monitoring anytime you want.
--   **Security cameras:** Ring is best known for its dozens of top-of-the-line security cameras and doorbell cameras. ADT’s cameras are also of great quality, since they are from Google Nest, with four camera and two doorbell camera options available.
+**Pro Tip:** AI-powered cameras save you money too. By reducing false alarms, you avoid potential fines from your local police department. Some cities charge over $500 for repeated false alarm dispatches.1
 
-There’s lots to discuss in order to see which is better, so let’s get into the details of our experience with ADT and Ring installed in our home.
+The image quality was spectacular. It let us zoom in to get a good look at unexpected visitors without pixelating their faces.
 
-## ADT and Ring Features and Tech
 
-When it comes to securing your home, it’s vital to choose technology you can rely on. We’ve tested ADT and Ring Alarm systems before, and we know both are reliable. So, we’re going to go over exactly how ADT and Ring Alarm protected our home.
 
-### ADT Features and Tech
+Vivint Panel showing doorbell
 
-ADT uses the ADT Base as the hub of the system — a compact device that connects wirelessly to all sensors and communicates with ADT’s monitoring centers. It’s cellular-ready, which means it can use cellular signals to send alerts when its primary communication is out. Our Wi-Fi tends to drop out during storms, so the cellular backup came in handy on more than one occasion.
+It also works great at night. We tested the Vivint Outdoor Camera Pro and Spotlight Pro by having a friend loiter around our car. It shone a bright light on him and followed him until he was out of sight.
 
-![Arming the ADT Home Security Control Panel](https://www.security.org/app/uploads/2022/01/Arming-with-ADT-Home-Security-Control-Panel.jpg "Arming the ADT Home Security Control Panel")
+**Equipment winner:** Despite the costs, Vivint has superior security equipment. We love that it uses AI to record events worth capturing instead of every random movement.
 
-We used our ADT Home Security Control Panel to conveniently arm our system with it installed at our front door.
+## DIY vs. Professional Installation
 
-ADT’s touch-screen panel is cellular-ready, which means it can use cellular signals to send alerts when its primary communication is out. Our Wi-Fi tends to drop out during storms, so the cellular backup came in handy on more than one occasion.
+Technically, it’s easy to set up Cove and Vivint systems.
 
-**Side Note:** Newer ADT systems no longer include a touch screen panel, but uses a physical keypad built into a cylindrical base station. While we do miss the touch screen, the new base station looks sleeker and is more versatile to different placement options.
+With Vivint, professional installation is free on HomeProtect if you sign a three-year contract and costs $199 if you don’t, though complex installations may run higher. HomeProtect Pro also requires professional installation, but it isn’t included in the equipment price. We found it worth it as the technician expertly placed all devices and integrated all of our smart home devices. Some components may be simple enough to handle yourself, but installing hardwired devices like the doorbell camera would be difficult for most homeowners.
 
-The ADT Base couldn’t do anything on its own to protect our home, though. That’s where the wireless sensors and devices come in. ADT offers a wide range of accessories and components, like motion sensors, entry sensors, glass break sensors, smoke alarms, and more. We bought one motion sensor and three entry sensors for our home. Each component connected to our ADT Base, monitoring our home for activity. Adding more sensors or alarms was as easy as ordering them online and adding them to our control panel.
+Installing Cove products was much easier. First, we picked the best spots around the house to install the cameras and sensors. Next, we plugged them in and stuck the devices to our doors and windows. Finally, we synced them to the main hub. It took us less than 30 minutes.
 
-We could also add [home automation devices](https://www.security.org/home-automation/), but we controlled them mainly through the ADT app. The first automation we set up was lowering the temperature in our house when we armed our system. It made a noticeable impact on our heating bill during our month of testing. We also paired ADT with Google Assistant for voice AI since we also bought Google Nest Cams, but it can be paired with Alexa too.
 
-### Ring Alarm Features and Tech
 
-Ring Alarm is more app-centric. Most of the core functionalities are easiest to access in the app, from arming and disarming the system to naming and designating sensors.
+Installing Cove’s Door Sensor
 
-That said, Ring Alarm systems also have a central device called a base station — essentially a hub — that connects the system to the app. Unlike ADT’s touch-screen panel, though, the base station lacks an interface. Instead, we had to use a wireless keypad to arm and disarm the system when we weren’t using the app.
+**FYI:** Cove now offers professional installation starting at $129 for basic setups. The price increases based on the number of devices and the complexity of your system.
 
-![Ring System](https://www.security.org/app/uploads/2021/07/Ring-System.jpg "Ring System")
+**Winner installation:** We felt a sense of accomplishment setting up our Cove security system, so we’ll give them the win in this category.
 
-We liked the clean aesthetic of Ring Alarm’s core components despite the cameras being boxy.
+## Monitoring Costs
 
-The Ring app is the hub for everything from alarm controls to video feeds. In our testing, we found the app intuitive. We had no trouble checking sensor statuses, viewing camera feeds, and adjusting settings. The app even sends alerts that distinguish between people, packages, and vehicles detected by the cameras.
+Cove and Vivint require a monitoring plan for the products to work. With Cove, you can choose between three plans with different features. Here’s a comparison between Cove’s three plans:
 
-Much like ADT, Ring Alarm has a cellular chip, but its main communication method is Wi-Fi. However, activating the cellular chip requires a professional monitoring plan, starting at $20 per month. If you plan to self-monitor Ring, you need a reliable internet connection to ensure all alerts go through but we always recommend professional monitoring.
+| Feature | Cove Basic | Cove Plus | Cove Premium |
+| --- | --- | --- | --- |
+| 24/7 professional monitoring | Yes | Yes | Yes |
+| Environmental monitoring | Yes | Yes | Yes |
+| Triple-touch communications | Yes | Yes | Yes |
+| Cove InstaText | Yes | Yes | Yes |
+| Cove LiveAssist | Yes | Yes | Yes |
+| Smash and grab protection | Yes | Yes | Yes |
+| Cellular backup | Yes | Yes | Yes |
+| Hourly automated system check | Yes | Yes | Yes |
+| Hub battery backup | 24 hours | 24 hours | 24 hours |
+| Equipment warranty | 1 year | 1 year | Lifetime, two years for cameras |
+| Smartphone control | Yes | Yes | Yes |
+| Cloud video storage | No | Yes | Yes |
+| $5/month equipment reward | No | No | Yes |
+| Camera support | No | Yes | Yes |
+| Monthly cost | $22.99 | $32.99 | $42.99 |
 
-The only issue is that Ring’s equipment selection is lacking specialized sensors. While Ring covers the basics well, ADT offers more options like CO and water leak detectors. Ring’s smoke and CO listeners also don’t detect hazards directly. They only listen for your existing alarms, which adds an extra point of potential failure.
+Like its equipment, Cove’s monitoring plans are affordable. The basic package has all essential features we look for in a home security system. But Cove Plus has bonuses worth considering.
 
-**Tip:** For a full list of Ring home security equipment, read our [Ring Alarm review](https://www.security.org/home-security-systems/ring-alarm/review/), in which we tested a basic Ring Alarm kit along with a few extra devices.
+First of all, at least Plus is required if your system includes cameras. Without it, your cameras won’t integrate with your Cove system. Step up to Premium and you’ll also get a $5-per-month equipment reward which can help if you plan to scale your security system with new devices.
 
-Ring’s strongest tech asset is its wide selection of security cameras and [doorbell cameras](https://www.security.org/doorbell-camera/). Ring started as a doorbell camera brand, after all. The cameras seamlessly connect to the Ring Alarm, and we could monitor our home from anywhere with the Ring app. Since we subscribed to the cloud storage plan, the cameras automatically recorded motion clips we could review up to 180 days after the clip got recorded.
+**Did You Know?** Some systems come with yearly price increases to their monitoring plans. When we tested SimpliSafe, we got used to getting a price increase email. Although, it usually comes with some extra features.
 
-![Ring Doorbell Installed](https://www.security.org/app/uploads/2021/03/Ring-Doorbell-Installed.jpg "Ring Doorbell Installed")
+Meanwhile, Vivint’s monitoring costs now start from $24.99 per month for a basic system with limited capabilities. This includes 24/7 professional monitoring, the mobile app, and smart home automation features. The $34.99 tier adds doorbell camera access, and prices go up to $44.99 per month for full camera access with video verification and cloud storage.
 
-To make our Ring Doorbell stand out against our white house, we ordered the Venetian Bronze color scheme.
+We experienced this while we were out grocery shopping. A friend popped in to return our drill when we weren’t home; they let themself in with a spare key. The monitoring center called to confirm everything was OK. We pulled up the live feed and called off the alarm after seeing it was our friend.
 
-### Who’s the Winner?
+**Monitoring winner:** We prefer Cove’s affordable monitoring plans over Vivint. It came with more features and gave us a better bang for our buck.
 
-Based on our experience testing both systems, ADT is a little better when it comes to features and tech. It offers more control options and a larger selection of equipment with more highly specialized functionality. For a little more information, check out our [ADT review](https://www.security.org/home-security-systems/adt/review/).
+## Testing the Apps
 
-## ADT and Ring Security Cameras
+After spending $300 on a Cove Hub and Alarm Panel or $399.99 for a Vivint Smart Hub Pro, you’d think these devices are how we’d run our home security system. But we found the apps much easier to use — especially when we weren’t at home.
 
-ADT and Ring believe in the power of security cameras as crime just like we do,1 and both offer several video surveillance options.
+**\>> Check Out:** Best Security Systems With Apps of 2026
 
-### ADT Security Camera Options
+Cove let us monitor the status of our devices, review notifications, and live stream footage. We could arm the system if we forgot to do so before leaving the house. When solicitors came to our door, we spoke to visitors through our video doorbell; we let them know we were happy with our current internet provider without getting up from our chair.
 
-With ADT, we got Google Nest Cams. We separately [reviewed ADT’s security cameras](https://www.security.org/security-cameras/adt/reviews/), so head on there if you want more details. But essentially, the Nest Cams are some of the smartest security cameras on the market right now.
 
-![Nest Cam outside lens](https://www.security.org/app/uploads/2021/09/Nest-Cam-outside-lens.jpg "Nest Cam outside lens")
 
-We found the Nest Cam (battery) to be a solid versatile option because it runs on batteries and can work indoors and outdoors.
+The Cove App
 
-When we [reviewed Nest Cams](https://www.security.org/security-cameras/nest/review/), we noted how great they are with advanced features such as person detection and facial recognition. They even used AI to learn the faces of people who frequently visited our home. This meant our alerts told us who was at our house too which helped us decide which notifications we needed to pay attention to. When we had a friend drop off their drill for us to borrow, our Nest Cam told us when they arrived. Facial recognition let us know it was our friend and not a stranger.
+We could set schedules for the alarm system. This saved us from having to manually arm and disarm it every day. We set it up to turn on at 8:30 a.m. daily, which is when we left for the office. Then we chose to disarm it at 5:30 p.m., just before we walked in the door.
 
-**FYI:** To enable facial recognition on the Nest Cams, you’ll need a Nest Aware subscription starting at $8 per month but you don’t need to pay that additional fee if you have an ADT system. ADT monitoring plans that support security cameras include Nest Aware in their monthly rate.
+We found it just as easy to manage our Vivint security system in its app. It included all the same features with a few extras. We particularly liked Vivint’s enhanced AI features. The system suggests automations based on your habits. It recommended a schedule for locking out doors at our typical bedtime and adjustments to our thermostat when we usually leave for work.
 
-The current Nest camera lineup includes:
 
--   Nest Cam Battery (here’s our [Nest Cam Battery review](https://www.security.org/security-cameras/nest/review/) for more information)
--   Nest Cam Indoor Wired
--   Nest Cam Outdoor Wired
--   Nest Cam With Floodlight
--   Nest Doorbell (wired and battery) (here’s our [Nest Doorbell review](https://www.security.org/doorbell-camera/nest/review/) for more information)
 
-Given that ADT and Google Nest charge the same amount for these cameras, we recommend buying through ADT to get the option of ADT monitoring.
+Vivint App
 
-### Ring Security Camera Options
+**FYI:** Vivint has a smartwatch app that lets you operate equipment and receive alerts. You can even unlock your front door with a gentle tap on the screen as you walk toward it.
 
-Ring started as a brand offering a handful of doorbell cameras, which later expanded into security cameras and then security systems. As you’d expect, the company put its security camera expertise to good use.
+**App winner:** We’re calling it a draw. Both apps made it easy for us to manage our devices. It was also easy to set up automations, so we didn’t need to enter a pin each time we wanted to arm or disarm the system.
 
-We found all of our Ring cameras reliable, and they often include a wide swath of security features beyond what we normally see in other security cameras. The [Ring Spotlight Cam we reviewed](https://www.security.org/security-cameras/ring/review/spotlight-cam-battery/), for example, came with two integrated motion-sensitive spotlights.
+## Third-Party Device Integration
 
-![Ring Stickup Cam Wired](https://www.security.org/app/uploads/2020/03/Ring-Stick-Up-Camera-Wired.jpg "Ring Stick Up Camera Wired")
+Cove doesn’t support Alexa, Google Assistant, or any other third-party smart home devices. Every function — arming, disarming, viewing cameras — is only available through Cove’s own app or the Alarm Panel.
 
-We placed our Ring Outdoor Cam Wired on our living room table in the corner next to an outlet.
+Vivint sells several smart home products, such as a thermostat and garage door opener. But it can also connect to other third-party products, which you can manage within the app.
 
-Like most cameras besides the Google Nest Cams, Ring cameras lack facial recognition. Although, they could still distinguish people from other moving objects which kept our false alerts down. Ring’s premium cameras use radar-assisted motion detection and activity zones to fine-tune our alerts even more.
+**\>>Learn More:** Vivint Security Review
 
-The current lineup includes:
 
--   Ring Indoor Cam
--   Ring Outdoor Cam
--   Ring Spotlight Cam
--   Ring Floodlight Cam
 
-Ring also remains great at making doorbell cameras, as you can see in our [Ring video doorbell review](https://www.security.org/doorbell-camera/ring/review/). While testing it, we could speak to our guests through our smartphone. We used that feature to spook away a porch pirate once while we were at work.
+Vivint App Thermostat
 
-The cameras use the same app as the security system, which means when we received an alert from one of our Ring Alarm sensors, we could immediately check the live feed of the closest camera.
+Some of the products include Philips Hue light bulbs and Chamberlain MyQ garage door openers. The Vivint Smart Hub has a Z-Wave radio, allowing it to connect to over 4,000 other devices like smart locks and light dimmers. We found it easy to add them in the app and set up automations.
 
-### Who’s the Winner?
+**Pro Tip:** Create a “goodnight” routine that triggers multiple actions with one command. Our setup locks all doors, turns off lights except hallway nightlights, adjusts the thermostat to sleeping temperature, and arms the security system in stay mode. Our system does all that just from saying “Alexa, goodnight.”
 
-The security camera category is a toss-up between ADT and Ring. Since ADT has partnered with Google Nest, a whole world of AI-based indoor and outdoor surveillance has opened to customers. With Ring, you get the full features of the cameras on the Ring app. This is a tough one to call, but we’d give the edge to ADT for all around quality and professional installation.
+Our favorite was ensuring the front door was always locked after 8 p.m. It was part of our evening ritual; we didn’t have to lie in bed retracing our steps, wondering if we checked it or not.
 
-## Monitoring: Professional or DIY?
+**Third-party devices winner:** Vivint let us transform our place into a smart home. Adding non-Vivint devices helped free up space on our phone’s home screen, as we no longer needed to use all the individual native apps. It also let us trigger other smart devices based on the status of our security system.
 
-Hardware isn’t the only thing you should look at when comparing security systems. You should also consider how it’s monitored, and ADT and Ring are completely different in this area.
+## Customer Service Experiences
 
-ADT provides professional monitoring for all systems. The company has six monitoring centers staffed by trained security professionals 24/7. When an alarm triggers, these operators verify the threat and can dispatch police, fire, or medical responders within seconds. In our testing, ADT responded within 30 seconds on average.
+Not only do you have 24/7 professional monitoring with Vivint and Cove, but they’re also on standby if you need help with your account or devices.
 
-![ADT Home Security - Camera Night Vision](https://www.security.org/app/uploads/2022/01/ADT-Home-Security-Camera-Night-Vision.jpg "ADT Home Security – Camera Night Vision")
+Both brands have phone and web chat support. Calling them is the fastest option, though. We got through to someone after a few short rings; they then answered some questions we had about the monitoring plans.
 
-ADT Home Security – Camera Night Vision
+The web chat option was also quick. Plus, we didn’t have to speak to a bot. With Cove, it asked us for some details about the inquiry. When we were done, it connected us to an agent. They were responsive and answered all of our questions.
 
-ADT monitoring starts at $49.99 per month, which covers professional monitoring, cellular backup, and app access. Higher tiers are available with additional features including video monitoring and home automation. See [ADT’s current pricing](https://www.security.org/home-security-systems/adt/) for the latest plan details.
+Vivint takes the same approach. We filled in some fields and were connected to a consultant. We didn’t have to wait long for responses; they answered everything we threw at them.
 
-On the other side of the coin, Ring doesn’t require professional monitoring. You can self-monitor without monthly fees. The downside is that you’ll be the one to respond to every alert. You’ll have to verify the alerts yourself and then call emergency services if necessary. We know we don’t have time for that so we signed up for professional monitoring.
+**Customer service winner:** We’ll call it a draw. Cove and Vivint were available when we needed help, and they answered our questions perfectly.
 
-![Ring App](https://www.security.org/app/uploads/2021/03/Ring-App.jpg "Ring App")
+## Emergency Response Times
 
-The Ring App gave us complete control over every component in our Ring security system.
+The final test we performed showed how Cove and Vivint react in an emergency scenario.
 
-[Professional monitoring from Ring](https://www.security.org/home-security-systems/ring-alarm/) costs $20 per month, which is included in the AI Pro plan. We found that this plan, despite costing well under half of what ADT Pro Install costs, offers enough for us. It provides all the core capabilities we look for including cellular backup and cloud storage for unlimited cameras at one address.
+**Did You Know?** The Vivint monitoring center also responds to alerts from home safety equipment like smoke alarms: They send first responders the moment they detect a fire.
 
-There’s also a $99 per month virtual security guard plan (professional monitoring for security camera) that can be added in the same way as professional monitoring, but we think it’s overpriced considering SimpliSafe offers a similar service for $32.99 per month. Take a look at our [SimpliSafe review](https://www.security.org/home-security-systems/simplisafe/review/); it offers a good balance between Ring and ADT.
+While testing Cove, we accidentally wound up with an officer at our front door. This was because we were too late to respond to the monitoring agent. Cove’s RapidSOS technology sends precise location data and alarm details directly to 911 dispatchers. That cuts response times significantly since the monitoring agents don’t need to convey this information over a call.
 
-### Who’s the Winner?
+We had a less embarrassing experience with Vivint. Their monitoring center sent text messages to our listed contacts before getting in touch with 911. So, our friend involved in the testing canceled the alert before we had a second visit from an officer.
 
-From a budget perspective, Ring is the winner because you have the option to self-monitor for free or pay $20 for professional monitoring. When it comes to features, reliability, and whole-home protection, however, ADT is the clear winner.
+**Emergency response winner:** It’s another draw. Cove and Vivint didn’t waste any time alerting us of an incident. We also like that the monitoring center will receive notifications even if the internet or power is out.
 
-## Installation: Professional or DIY?
+## Overall Winner: Cove or Vivint
 
-Another decision you’ll have to make is whether to have your system installed by the pros or do it yourself.
+Cove has everything you need to protect your home. The devices and monitoring plan are budget-friendly, and they dispatch emergency personnel quickly.
 
-ADT uses professional installation for all its systems. Professional installation starts at $100, with prices varying based on the complexity of your system. During our professional installation, the ADT technician spent two hours setting up our devices and explaining each feature. They even showed us how to use smart home integrations and walked us through the mobile app.
+However, Vivint has better-quality products powered by AI. They also let you integrate third-party devices acting as the brain of your smart home. You can set and forget a series of automation to lock the doors, switch off the lights, and turn on your security system.
 
-We went with professional installation so our ADT technician could choose the best locations for our equipment to maximize our system’s coverage. If you prefer a DIY approach, ADT offers a separate platform called [ADT Blu](https://www.security.org/home-security-systems/adt/review/blu/) with its own equipment lineup designed for self-installation.
+While you’ll pay more upfront and commit to a contract if financing, Vivint’s advanced AI capabilities and comprehensive smart home integration make it the superior choice for tech-savvy homeowners who want cutting-edge security. The AI alone prevented dozens of false alarms during our testing, saving us time and potential false alarm fees.
 
-The installation service is covered by a six-month money-back guarantee. If anything goes awry because of faulty installation and ADT can’t fix it within six months, you’ll receive a full refund. That’s the industry-best in terms of money-back guarantees and one of the reasons ADT is our [favorite professionally installed security system](https://www.security.org/home-security-systems/best/professional-install/).
+## FAQs
 
-Ring takes a DIY-first approach to installation. The system comes with clear instructions and an intuitive app that guides you through each step. We had our five-piece Ring Alarm system installed and running in less than 30 minutes. Professional installation is available via OnTech, but we don’t think you’ll need it given the DIY process is so simple.
-
-![Ring Doorbell - Mounting plate outside](https://www.security.org/app/uploads/2021/03/Ring-Doorbell-Mounting-plate-outside.jpg "Ring Doorbell – Mounting plate outside")
-
-The instruction stickers throughout our Ring Doorbell ensured we installed it correctly.
-
-### Who’s the Winner?
-
-This is a matter of preference. If you want professional installation, there are not a lot of options better than ADT. If you prefer to do things yourself or if you want to avoid installation fees, Ring Alarm’s DIY setup is the way to go.
-
-## Customer Service and Support
-
-Customer support is one of the often ignored factors that actually has a huge impact on your overall home security experience. We always end up having to contact support at some point no matter which system we’re using, so picking a company with good after-sales support is necessary.
-
-Customer service is a top priority for ADT. Yes, there are lots of negative customer reviews online and our experience with ADT support is hit or miss, but the fact that its customer support is available 24/7 invites confidence. We used their live chat for quick questions and called them when we needed more technical guidance.
-
-![ADT Home Security - Control App Clip History](https://www.security.org/app/uploads/2022/01/ADT-Home-Security-Control-App-Clip-History.jpg "ADT Home Security – Control App Clip History")
-
-The ADT Control app let us review the footage from each time our cameras identified motion.
-
-We also like that ADT has dealers all over the country, so it won’t take too long to provide service if your system needs repairs.
-
-Ring, on the other hand, has a strong online presence. Even though its live-chat support is not available 24/7 (only 5 a.m. to 9 p.m. MT), there are helpful tutorials on the Ring website and the phone line is available 24/7. Between those two options, we were always able to troubleshoot our issues on our own. There’s no need to wait for a technician to show up.
-
-All Ring products are covered by a one-year limited warranty and a 30-day refund policy.
-
-### Who’s the Winner?
-
-Although both companies offer good customer support and we could always get the help we needed, ADT wins by a hair thanks to its 24/7 live chat option. When it’s late at night and we need help with our security system, we don’t like having to pick up the phone to get our system issues resolved like we had to with Ring.
-
-## Final Words: ADT or Ring?
-
-After extensive testing, ADT is our top choice. The combination of high-quality equipment, reliable monitoring, and smart home integration creates a security ecosystem that’s hard to beat. While Ring offers impressive flexibility and value, ADT’s decades of security expertise show in the details, like faster response times and sophisticated sensor options.
-
-Even though ADT fits our preferences better, ADT and Ring Alarm are both exceptional security systems with top-notch features and tech. It all comes down to your preference.
-
-##### Choose ADT if you want:
-
--   Professional installation and monitoring.
--   A more complete smart-home experience.
--   An easy-to-use system with loads of control options.
--   Cellular monitoring and a reliable professional monitoring network.
-
-##### Go with Ring Alarm if you want:
-
--   DIY setup.
--   Flexible monitoring options.
--   Affordable equipment and monitoring.
--   Security camera–heavy setup.
-
-## FAQs on ADT and Ring
-
-Still having trouble choosing? These FAQs (and our answers) may help.
-
--   [Which is better at integrating with third-party home-automation products: ADT or Ring?](https://www.security.org/home-security-systems/adt-vs-ring/#)
-
-    Both ADT and Ring use Z-Wave to integrate with third-party home-automation products, but ADT supports more types of products than Ring. Ring is currently limited to smart locks, smart smoke and carbon monoxide detectors, smart dimmers and switches, and a few smart thermostats. ADT has wider support for smart lighting systems, garage door controllers, and more.
-
--   [Can Ring monitor ADT systems?](https://www.security.org/home-security-systems/adt-vs-ring/#)
-
-    Ring doesn’t take over monitoring for other security systems. It monitors only Ring-branded systems.
-
--   [Can ADT monitor Ring Alarms?](https://www.security.org/home-security-systems/adt-vs-ring/#)
-
-    ADT can take over monitoring for other systems, but it currently doesn’t support Ring Alarms. Ring uses proprietary equipment that only its partner monitoring center has access to.
-
--   [Can I pair Ring security cameras with ADT?](https://www.security.org/home-security-systems/adt-vs-ring/#)
-
-    No. ADT works only with security cameras from its own lineup and Google Nest cameras. Ring security cameras won’t pair with ADT systems.
-
--   [Do either ADT or Ring Alarm offer video verification?](https://www.security.org/home-security-systems/adt-vs-ring/#)
-
-    ADT includes video verification with plans that support cameras. This feature allows monitoring agents to visually confirm emergencies before sending authorities. Ring offers a more advanced option. The Virtual Security Guard service costs an extra $99 per month and features live agents actively monitoring your camera feeds.
-
-### US News & World Report, 1934 words
-
-# Ring Alarm vs. ADT
-
-Our rankings, ratings and product reviews are unbiased. We do not rank or rate products or services based on our financial relationships with the companies that produce them. Our in-house research team collects extensive information used in our evaluation process, although we may not cover all options available in the marketplace. See our full [methodology](https://realestate.usnews.com/home-services/home-security-systems/best-home-security-systems#methodology).
-
-## How Do Ring Alarm and ADT Compare?
-
-[Ring Alarm](https://realestate.usnews.com/home-services/home-security-systems/ring-alarm) is our pick as the best home security company for customization, offering multiple monitoring plans and a wide inventory of security cameras, sensors and other life safety devices. [ADT](https://realestate.usnews.com/home-services/home-security-systems/adt-security) is best for professional monitoring, featuring six in-house monitoring centers and positive feedback on monitoring services from real users.
-
-| Company | U.S. News Rating | Best for... | Base Cost | Monthly Fees | Plan Lock | Installation Options | Monitoring Options | Trial Period | Warranty | Voice Assistance | Learn More |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|
-[
-
-![Ring Alarm logo](https://www.usnews.com/object/image/00000172-cc9f-dc84-a3f3-dcbf92c30000/200619-ring-submitted.png?update-time=1600861721777&size=responsiveFlow230)
-
-](https://go.skimresources.com/?id=130783X1592963&xs=1&url=https%3A%2F%2Fring.com%2Fproducts%2Fsecurity-system-alarm-5&xcust=homesecurity-{{DATA_TRACKING_PLACEMENT}}-{{USN_CLICK_ID}}-{{BROWSER}}&sref={{SREF}})[
-
-###### Ring Alarm
-
-](https://realestate.usnews.com/home-services/home-security-systems/ring-alarm)
-
- |
-
-4.0
-
-* * *
-
-**U.S. News** Rating
-
- |
-
-Best for Customization
-
- |
-
-$244.95 and Up
-
- |
-
-$0 and Up
-
- |
-
-No Contract
-
- |
-
-DIY
-
- |
-
-Professional, Self-Monitoring
-
- |
-
-30 Days
-
- |
-
-1 Year
-
- |
-
-Yes
-
- |
-
-[Buy at Ring](https://go.skimresources.com/?id=130783X1592963&xs=1&url=https%3A%2F%2Fring.com%2Fproducts%2Fsecurity-system-alarm-5&xcust=homesecurity-{{DATA_TRACKING_PLACEMENT}}-{{USN_CLICK_ID}}-{{BROWSER}}&sref={{SREF}})
-
- |
-|
-
-[
-
-![ADT logo](https://www.usnews.com/object/image/00000181-24c6-d295-a5e7-a6de2a1e0000/190621-adt-protectyourhome-logo-graphic-graphic.png?update-time=1654179416334&size=responsiveFlow230)
-
-](https://secure.money.com/pr/p62ea87df7d7?s1={{DATA_TRACKING_PLACEMENT}}&s2={{SREF}}&s3={{USN_CLICK_ID}})[
-
-###### ADT
-
-](https://realestate.usnews.com/home-services/home-security-systems/adt-security)
-
- |
-
-4.1
-
-* * *
-
-**U.S. News** Rating
-
- |
-
-Best Professional Monitoring
-
- |
-
-$711.20 and Up
-
- |
-
-$24.99 and Up
-
- |
-
-No Contract
-
- |
-
-DIY, Professional
-
- |
-
-Professional
-
- |
-
-180 Days
-
- |
-
-90 Days
-
- |
-
-Yes
-
- |
-
- |
-
-## Packages and Equipment
-
-Ring Alarm
-
-Ring offers one of the largest equipment inventories, including multiple wired and wireless camera models, sensors, branded smart lighting systems, as well as life safety sensors. This makes Ring a top option for anyone who appreciates choice and wants to build their own custom system.
-
-Ring also features over 50 different pre-set bundles that start under $100. These range from standard security kits (e.g., a base station and sensors) to multi-camera bundles for video surveillance.
-
-ADT
-
-ADT partners with Google to sell a full lineup of Google Nest-branded cameras, including wired, battery and floodlight models. ADT’s sensor range includes entry and motion sensors as well as a glass break and a water and temperature detector.
-
-ADT doesn’t sell any pre-built packages. To order an ADT Pro Install system, you’ll call the number displayed online for a free quote. You can build a custom system via a virtual or in-home consultation.
-
-Our Pick: Ring Alarm
-
-Ring offers a much larger selection of cameras and other security components, allowing you to expand your system and choose the model and features you specifically need – for example, a mounted camera with 360-degree views or a stick-up indoor camera with a privacy shutter.
-
-It’s also easy to purchase anything from a single camera to a full security system from Ring, as the process can be done entirely online. ADT requires a consultation.
-
-## Monitoring
-
-Ring Alarm
-
-Ring has four monitoring plans, including two self-monitoring and two professional monitoring, that start at $4.99 per month. [Self-monitoring plans](https://realestate.usnews.com/home-services/home-security-systems/best-self-monitored-home-security-systems) include the ability to view four camera feeds at once with 30 minutes of live video streaming, plus 180 days of recorded video history.
-
-Professional monitoring plans add intelligent features, from video descriptions to familiar faces and unusual event alerts, which can cut down on the number of notifications you receive per day. Ring’s Virtual Security Guard plan features live video monitoring and active threat deterrence by trained security professionals, though Ring’s monitoring center team is made up of third-party agents.
-
-Additionally, 24/7 video recording and continuous live view can be added to any plan (priced per camera). This is an unusual add-on that isn’t offered by many leading security companies.
-
-ADT
-
-ADT Pro Install systems exclusively support [professional monitoring](https://realestate.usnews.com/home-services/home-security-systems/should-i-get-professional-monitoring). Plans start at $24.99 per month and will be automatically assigned based on the equipment in your system. Only the top-tier plan supports systems with cameras, for example.
-
-ADT has six company-operated and fully redundant monitoring centers across the country.
-
-Our New Jersey-based tester Caitlyn Fitzpatrick added that the mobile monitoring process for ADT can get confusing based on the cameras having a different branding from standard ADT components.
-
-“The big headache with the ADT home security system is that some of the devices are ADT while others are Google,” she noted. “Depending \[on\] what devices you get, you’ll probably need the ADT+ app, the Google Home app and the Nest app. Then, you have to remember which device goes to which.”
-
-Our Pick: Ring Alarm
-
-For flexible and customizable monitoring options, Ring is our pick. You have the freedom to choose between self-monitoring and professional monitoring – with the ability to switch plans at any time – plus the option to keep costs low by using your Ring system without any paid plan. Though features without a monitoring plan are limited, you’ll still be able to view live video and answer doorbell notifications.
-
-## Camera Quality
-
-Ring Alarm
-
-During our in-home testing, we found that Ring’s cameras had average performance during the day, struggling with clarity at night and farther distances.
-
-Ring’s indoor camera captured all details of a person at a 5-foot distance and nearly all up to 10 feet both during the day and at night. At night, however, details beyond 10 feet were almost indistinguishable. The outdoor camera picked up nearly all details at 5 feet and about half at 10 feet. Beyond this point, few details, if any at all, were perceptible.
-
-While Ring’s indoor and outdoor cameras were relatively competitive, its doorbell camera performed worse than most we tested, capturing nearly all details of a person at 5 feet during the day and no details at all past 10 feet during the day or farther than 5 feet at night.
-
-ADT
-
-ADT’s camera fleet, despite their sleek, modern appearances, struggled with clarity in all lighting conditions and at all tested distances, performing near the bottom of the cameras we tested.
-
-ADT’s Google Nest Cam functions as an indoor and outdoor camera. When testing indoors, at least half of all details were visible up to 15 feet. Outdoors, the same camera captured about half of all details only at a 5-foot distance. At night, in both testing locations, detail clarity dropped off significantly at 10 feet, with hardly any distinguishing details visible farther away.
-
-ADT’s doorbell camera had the poorest performance of all those we tested. It picked up about half of all details only at a 5-foot distance during the day. No matter the lighting condition, no details were visible farther than 5 feet away.
-
-Our Pick: Ring Alarm
-
-The cameras we tested from Ring had overall higher quality performance compared to those from ADT, capturing more details of the subject in all lighting conditions and at farther distances. The better the clarity, the better you will be able to recognize faces and spot small objects without blurry pixelization.
-
-## More Considerations
-
-**Ring Alarm:** Fitzpatrick found Ring’s [DIY installation process](https://realestate.usnews.com/home-services/home-security-systems/best-diy-systems) to be mostly easy, taking over one hour due to required up-front camera charging and system updates and a few unclear steps. She appreciated that the sensors came with mounting tape already attached to the back for a quick and drill-free installation.
-
-Despite being a beginner to home security installation and use, Fitzpatrick found the battery-powered Ring doorbell to be “incredibly easy to place and set up.” She added: “I think just about anyone could handle setting up the Ring doorbell.”
-
-**ADT:** The ADT Pro Install product line must be installed by ADT technicians, who are advertised to have an average of seven years of experience. During installation, ADT’s technicians can add additional products if you find there are still some you would like to complete your home security setup. After installation, the technician will walk you through how to navigate the system, including using the monitoring app and integrating smart devices.
-
-(For a DIY security approach, the [ADT Blu](https://realestate.usnews.com/home-services/home-security-systems/adt-blu) line, released in 2026, may be a better fit.)
-
-**Our Pick: Ring Alarm**
-
-Ring is more flexible when it comes to installation. The DIY setup was easy to complete, according to our tester, but if you’re in need of a bit of assistance, you can also opt for professional installation through one of Ring’s third-party partners.
-
-**Ring Alarm:** Ring works with Amazon Alexa for voice control and is Z-Wave compatible. Ring security systems can integrate with third-party smart locks, thermostats, garage door openers, water shutoff sensors and plug-in outlets. Any device that is certified as “Works with Ring” will be accessible through the Ring app as well for centralized control.
-
-**ADT:** ADT systems are compatible with both Amazon Alexa and Google Home. Integration with smart lights, locks and thermostats or any of the over 4,500 certified Z-Wave devices is also possible. Automation rules for conditional triggers and actions can be added, edited or deleted in the ADT+ app or online through the web portal.
-
-**Our Pick: ADT**
-
-ADT has slightly broader third-party automation capabilities, extending compatibility to Google Home as well as Amazon Alexa, for example.
-
-**Ring Alarm:** Contracts aren’t imposed by Ring, and you can return Ring equipment for a full refund within 45 days of the original shipment.
-
-**ADT:** A 36-month monitoring contract is required with system purchase. While ADT technically offers a money-back guarantee, there are several strings attached.
-
-Qualifying for the money-back guarantee requires that (1) ADT has made attempts to resolve a system-related issue within the first six months of system activation, (2) you have purchased and made continual payments towards ADT’s extended limited warranty and (3) you have maintained professional monitoring service since original activation.
-
-**Our Pick: Ring Alarm**
-
-Ring doesn’t require any contracts, and its return window comes with fewer strings attached compared to ADT’s.
-
-**Ring Alarm:** A one-year warranty is included standard with all purchases of Ring equipment. You can purchase an extended warranty through a third-party partner, though this costs extra and must be selected prior to the expiration of the original manufacturer’s warranty.
-
-**ADT:** A 90-day limited equipment warranty is included with purchase, though it covers parts only, not installation or labor services. Warranty coverage can be extended through ADT’s purchasable extended limited warranty, referred to as its Quality Service Plan (QSP).
-
-**Our Pick: Ring Alarm**
-
-Ring’s included warranty is four times the length of ADT’s, giving it the edge when it comes to warranty protection.
-
-**Ring Alarm:** Customer service is available 24/7 via phone and live chat. Ring Community, a company-supported online forum, can also be used to post questions for other Ring users to answer. In our survey of 87 Ring users, the company’s customer service received a 4.4 out of five.
-
-**ADT:** Phone support (24/7) and live chat (8 a.m. to 10 p.m. ET Monday through Friday and 8 a.m. to 8 p.m. Saturday and Sunday) are both available. ADT also has multiple support guides available online for help with troubleshooting and system operation. ADT received a score of 4.5 out of five for its customer service, based on our survey of 90 ADT users.
-
-**Our Pick: Ring Alarm**
-
-While both companies’ customer service experiences were rated highly overall, Ring offers around-the-clock support. Plus, its community-centered discussion board creates one centralized medium for immediate support from real users.
-
-Ring Alarm: Pros and Cons
-
-Pros:
-
--   Large equipment inventory for system customization
-
--   Several monitoring plans to choose from, plus the ability to use your system without a paid plan
-
--   Beginner-friendly DIY installation process
-
-Cons:
-
--   Inconsistent event notifications with entry sensors
-
--   Lacks Google Home compatibility
-
-ADT: Pros and Cons
-
-Pros:
-
--   Sleek camera design with Google Nest partnership
-
--   Six company-operated and fully-redundant monitoring centers
-
--   More than 150 years in the home security business
-
-Cons:
-
--   Poor video clarity at far distances
-
--   Complicated in-app monitoring experience
+-   What cameras does Cove security use?
+    
+    Cove has partnered with Eufy to create indoor, outdoor, and doorbell cameras. These devices are different from the other products Eufy offers on its website.
+    
+-   Does Vivint call the police?
+    
+    Vivint tries to contact you first before sending the police. They’ll speak to you through the control panel and ask for your passcode. If you can’t be reached, they’ll call 911.
+    
+-   Can you monitor Cove from your phone?
+    
+    The Cove app lets you access live feeds from your cameras. You can also access previous recordings.
+    
+-   Do you have to pay Vivint monthly?
+    
+    Vivint doesn’t offer an annual payment option like other providers, such as Ring. Instead, you’ll pay monthly for your monitoring service and any equipment financing.
+    
+-   Does Cove have a backup battery?
+    
+    There is a built-in backup battery in the Cove Hub that lasts up to 24 hours if there’s a power outage. The Alarm Panel also has a built-in battery, but it only lasts four hours. Once the electricity is back on, the battery will start recharging automatically.
