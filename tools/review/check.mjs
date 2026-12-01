@@ -141,17 +141,29 @@ const firstH2 = blocks.findIndex((b) => b.kind === "h2");
 const introBlocks = blocks.slice(0, firstH2 < 0 ? blocks.length : firstH2).filter((b) => b.kind !== "jsx");
 const introParas = introBlocks.filter((b) => b.kind === "p");
 const otherIntro = introBlocks.filter((b) => b.kind !== "p");
-if (introParas.length !== 2) add("WARN", "intro paragraphs", `${introParas.length} paragraphs before the first H2 (expected 2)`);
 if (otherIntro.length) add("FAIL", "intro clutter", `${otherIntro.length} list, table, or heading blocks before the first H2`);
-const p2Range = type === "comparison" ? [30, 60] : type === "guide" ? [40, 70] : [50, 80];
-introParas.slice(0, 2).forEach((p, i) => {
-  const n = words(p.text), [lo, hi] = i === 0 ? [50, 80] : p2Range;
-  add(range(n, lo, hi) ? "PASS" : "WARN", `intro paragraph ${i + 1}`, `${n} words (${lo} to ${hi}), line ${p.line}`);
+// Style guide 5.4: hook, proof and verdict, the other side (comparisons and reviews), then an
+// optional one-line hand-off of 12 words or fewer.
+const lastIntro = introParas[introParas.length - 1];
+const hasHandoff = introParas.length >= 3 && lastIntro && words(lastIntro.text) <= 12;
+const bodyParas = hasHandoff ? introParas.slice(0, -1) : introParas;
+const introSpec = {
+  comparison: { parts: [[30, 60], [30, 60], [15, 40]], total: [90, 160] },
+  review: { parts: [[30, 60], [30, 70], [15, 40]], total: [90, 160] },
+  "best-of": { parts: [[30, 60], [40, 80]], total: [80, 150] },
+  guide: { parts: [[40, 80], [30, 70]], total: [80, 150] },
+}[type];
+const partNames = ["hook", "proof and verdict", "the other side"];
+if (bodyParas.length !== introSpec.parts.length) add("WARN", "intro paragraphs", `${bodyParas.length} paragraphs before the first H2, not counting a hand-off (expected ${introSpec.parts.length})`);
+bodyParas.slice(0, introSpec.parts.length).forEach((p, i) => {
+  const n = words(p.text), [lo, hi] = introSpec.parts[i];
+  add(range(n, lo, hi) ? "PASS" : "WARN", `intro ${partNames[i]}`, `${n} words (${lo} to ${hi}), line ${p.line}`);
 });
-const introTotal = introParas.slice(0, 2).reduce((s, p) => s + words(p.text), 0);
-if (introParas.length) add(introTotal < 150 || (type === "guide" && introTotal <= 150) ? "PASS" : "WARN", "intro total", `${introTotal} words (under 150)`);
+const introTotal = introParas.reduce((s, p) => s + words(p.text), 0);
+if (introParas.length) add(range(introTotal, ...introSpec.total) ? "PASS" : "WARN", "intro total", `${introTotal} words (${introSpec.total[0]} to ${introSpec.total[1]})${hasHandoff ? ", including the hand-off" : ""}`);
 if (introParas[0] && /^[^.?!]*\?/.test(stripInline(introParas[0].text))) add("FAIL", "intro opening", "first sentence is a question");
-if (introParas[1] && /\?\s*$/.test(stripInline(introParas[1].text))) add("FAIL", "intro ending", "paragraph 2 ends on a question");
+if (introParas[0] && type !== "guide" && /\d/.test(stripInline(introParas[0].text))) add("WARN", "intro hook", "the hook has a number (numbers go in paragraph 2)");
+if (lastIntro && /\?\s*$/.test(stripInline(lastIntro.text))) add("FAIL", "intro ending", "the intro ends on a question");
 
 // Headings
 const h2s = blocks.filter((b) => b.kind === "h2"), h3s = blocks.filter((b) => b.kind === "h3");

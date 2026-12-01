@@ -12,7 +12,7 @@ Includes alternatives articles ("ADT alternatives").
 
 **Order:**
 
-1. **Subtitle and intro.** The top pick and the one reason. See "Subtitle And Intro" in SKILL.md.
+1. **Subtitle and intro.** The top pick and the one reason in the subtitle. The intro follows style guide 5.4: the reader's problem as the hook, then how many systems I tested, the top pick, and the runners-up.
 2. **`<CompanyCard>` for the top picks**, with `rank`.
 3. **The ranked list.** A short list of every pick with what it's best for ("SimpliSafe, best for renters"). On an alternatives article, open this section with what a good alternative has to match.
 4. **Comparison table.** One row per feature that decides the choice: monthly price, upfront cost, installation, contract, cameras, smart home.
@@ -42,7 +42,7 @@ A review follows the order a buyer goes through, from ordering to living with it
 
 **Order:**
 
-1. **Subtitle and intro.** The verdict in the subtitle. The brand's standing and the doubt in paragraph 1. What I did and who it fits in paragraph 2.
+1. **Subtitle and intro.** The verdict in the subtitle. The intro follows style guide 5.4: the brand's position as the hook, what I did and the verdict in paragraph 2, and one honest caveat in paragraph 3.
 2. **`<CompanyCard>`, then `<ProsCons>`,** so the reader who wants the short answer has it.
 3. **At-a-glance table.** Monthly price, upfront cost, installation, contract, connection, cameras, smart home.
 4. **Ordering and what came in the box.** What I bought and what it cost me.
@@ -64,7 +64,7 @@ A review follows the order a buyer goes through, from ordering to living with it
 
 **Order:**
 
-1. **Subtitle and intro.** The winner in the subtitle. Why these two are worth comparing in paragraph 1. Proof I tested both and the reader's real choice in paragraph 2.
+1. **Subtitle and intro.** The winner in the subtitle. The intro follows style guide 5.4: why these two are worth comparing as the hook, proof I tested both and the winner in paragraph 2, and the other system's due in paragraph 3.
 2. **`<CompanyCard>` for both.**
 3. **At-a-glance table.** One row per category the article covers, in the same order as the sections.
 4. **What they have in common and where they differ.** Short. Two brief lists, or two short paragraphs. This tells the reader they're comparing the right two systems before the detail starts. Each item starts with the category ("Contracts", "Installation").
@@ -87,7 +87,7 @@ How-to guides ("how to cancel ADT") and question guides ("does SimpliSafe work w
 
 **Order:**
 
-1. **Subtitle and intro.** The answer comes first. See "Guide Openings" under "Subtitle And Intro" in SKILL.md.
+1. **Subtitle and intro.** The answer comes first. See the guide rules in style guide 5.4.
 2. **The direct answer or the steps.** The first H2 delivers what the title promised. For a how-to, numbered steps ("Step 1: Call ADT"). For a question, the answer and the conditions that change it. Don't put background ahead of it.
 3. **What it costs or what to watch for.** Fees, deadlines, and the mistakes that cost money. A table when there are several cases.
 4. **The cases that differ.** "If you're still under contract", "If you bought the house with the system installed". Readers scan for their own situation, so each case gets its own heading.

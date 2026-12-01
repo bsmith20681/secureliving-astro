@@ -367,49 +367,73 @@ Bad:
 
 ### 5.4 Intro
 
-The intro is two paragraphs between the subtitle and the first H2. Nothing else goes there: no heading, no bullet list, no TL;DR box, and no "in this article I'll cover."
+The intro runs from the subtitle to the first H2: two or three short paragraphs, plus an optional one-line hand-off. Nothing else goes there: no heading, no bullet list, no TL;DR box, and no callout. The shape is adapted from how Security.org opens its articles: a hook, proof with the verdict, the other side, then a hand-off.
 
-| Type | Paragraph 1 | Paragraph 2 | Total |
-| --- | --- | --- | --- |
-| Review, best-of | 50 to 80 words | 50 to 80 words | Under 150 |
-| Comparison | 50 to 80 words | 30 to 60 words | Under 150 |
-| Guide | 50 to 80 words | 40 to 70 words | 110 to 150 |
+| Type | Hook | Proof and verdict | The other side | Total |
+| --- | --- | --- | --- | --- |
+| Comparison | 30 to 60 words | 30 to 60 words | 15 to 40 words | 90 to 160 |
+| Review | 30 to 60 words | 30 to 70 words | 15 to 40 words | 90 to 160 |
+| Best-of | 30 to 60 words | 40 to 80 words | None | 80 to 150 |
+| Guide | 40 to 80 words (the answer) | 30 to 70 words (what changes it) | None | 80 to 150 |
 
-**Write it like a short story, not a summary:** context, then doubt, then what Ben did to find out.
+The hand-off line counts toward the total.
 
-- **Paragraph 1 establishes the stakes and creates tension.** Name the product or brands in the first sentence. Give the reader one reason to care: reputation, price, or a claim the brand makes. Then raise the doubt the article resolves. Paragraph 1 has no numbers and no feature lists. End it on the doubt, usually as a statement ("Both protect your home. The question is how much of the work you want to hand off."). A question is allowed now and then, but never one the subtitle already answers.
-- **Paragraph 2 proves it and hands off.** Give one or two specific testing actions ("I tripped the alarm to gauge volume" beats "I tested it thoroughly") and one or two hard numbers, each making a point. Then write one line that points to where the decision lies ("that's where these two systems split"). It always ends on a statement.
-- **One plain hand-off is allowed** when it names the testing: "Here's what I found after a month with it." Use it at most once, as the intro's last line, right after a line that says what Ben did.
-- **On reviews,** paragraph 2 can say in one sentence who the system suits.
-- **On comparisons:**
-  - Paragraph 1 says why these two are worth comparing: both are good, and they take different approaches.
-  - Paragraph 2 says once that Ben tested both, with at most one number.
-  - End by naming the reader's real choice as decisions they'd make ("whether you want to install it yourself or have it done for you").
-- **On best-of articles,** paragraph 1 opens on the verdict. On a best-of for a specific reader (renters, budget, alternatives), it opens on the reader's situation.
-- **On guides, nothing is held back.**
+**What each part does:**
+
+1. **The hook (paragraph 1).** Name the product or brands in the first sentence. Give the reader one reason to care, using the hook menu below. Two to four sentences, with no numbers and no feature lists. It can end on the question the article settles, written as a statement ("I wanted to know whether Vivint's extra cost actually buys a better system.").
+2. **Proof and verdict (paragraph 2).** Say what Ben did, with numbers that make a point: what he paid, how long he lived with it, how many systems he tested. Then give the pick in one plain sentence ("After living with both, I like Vivint more.") and its standout reason. Don't hold the pick back for the end. The subtitle already gave it away.
+3. **The other side (paragraph 3, comparisons and reviews).** On a comparison, give the losing system its due ("But Cove is good, too.") with its real strength. On a review, give one honest caveat: the main limit, and who should look elsewhere. One to three sentences.
+4. **The hand-off (optional).** One short line that sends the reader into the article and names the testing or the comparison: "Here's how the two compared." "Here's what I found after a month with it." Use at most one. Never "Let's dig in", "In this article", or "Read on."
+
+**Hook menu.** Pick the one that fits the article:
+
+| Type | Hook | Example |
+| --- | --- | --- |
+| Comparison | The two brands' positions, then the question the article settles | "Cove and Vivint sit at opposite ends of home security." |
+| Review | The brand's position or its promise | "SimpliSafe built its name on a fast setup and no-contract monitoring." |
+| Best-of | The reader's problem, then that it can be solved | "Good home security doesn't have to come with a three-year contract." |
+| Alternatives | A tension line about the leader | "Vivint earns its spot on my list. But it isn't the right fit for everyone." |
+| Guide | The reader's situation, or a quick scene in second person | "Canceling ADT isn't complicated, but ADT doesn't make it obvious either." |
+| Safety | Empathy, stated plainly, with no jokes | "A break-in is one of the worst things that can happen at home." |
+
+**By type:**
+
+- **Comparison:** the hook says why these two are worth comparing, usually because they take very different approaches. Paragraph 2 says Ben bought and tested both, then names the winner. Paragraph 3 gives the other system its due.
+- **Review:** paragraph 2 can say in one sentence who the system suits. Paragraph 3 is the caveat, and it points somewhere when it can ("If video matters most to you, Ring is the better buy.").
+- **Best-of:** paragraph 2 says how many systems Ben tested, names the top pick and why, then the one or two runners-up and who they suit. The hand-off is usually "Here's what sets each one apart."
+- **Guide:** nothing is held back.
   - Paragraph 1 opens on the reader's situation and gives the answer in a sentence they could stop on. Numbers are welcome when they are the answer.
   - Paragraph 2 says what changes the answer (the condition, the fee, the deadline) and what the rest of the guide settles. That's the one place a line about the article is allowed.
 
 **Never:**
 
-- Open with the category ("Home security is important...", "Choosing a system can be daunting...")
-- Open with a question
+- Open with the category ("Home security is important...", "There are a lot of great systems to choose from...")
+- Open with a question. The hook may end on the question the article settles, written as a statement.
 - Restate the subtitle as the first sentence
 - List the features or categories compared ("I compared the keypads, cameras, apps, and smart home support")
 - Stack facts, or tack trailing "which..." or "along with..." clauses onto a sentence. But do join two closely related ideas instead of splitting them into choppy sentences.
-- End paragraph 2 on a question
+- Hold the pick back on a review, comparison, or best-of, or answer your own question with "it depends"
+- Use two hand-off lines
 
 Good comparison intro:
 
-> SimpliSafe and Vivint are two of the strongest systems I've tested, and I think both are good buys, but they take very different approaches. SimpliSafe is a do-it-yourself system with no contract, and Vivint is a premium system that a technician installs for you, with a higher price to match.
+> Cove and Vivint sit at opposite ends of home security. Cove is a budget system you install yourself, and Vivint is a premium system a technician installs for you. I wanted to know whether Vivint's extra cost actually buys a better system.
 >
-> I bought both systems with my own money and tested them in my home. The monthly cost difference was just $16, smaller than I expected. So the decision comes down to whether you want to install it yourself or have it done for you, and what you want to pay for smart home control.
-
-Good review intro:
-
-> SimpliSafe built its name on a fast setup and no-contract monitoring. After a month with the latest system in my home, that part still holds. What's changed is the competition. Ring and Arlo now ship better cameras for less money, and SimpliSafe's price has crept up enough to make easy a harder sell.
+> I bought both myself, paying $250 for Cove and a little over $1,000 for Vivint, and installed them in my home. After living with both, I like Vivint more. Its cameras are clearer, and one app runs my alarm, door lock, and thermostat.
 >
-> I tripped every sensor, tested the outdoor camera at night, and called the monitoring center twice to see how fast a real person picks up. The starter kit cost me $250. The system is as painless as ever. Whether that's worth the camera trade-off depends on what you're protecting.
+> But Cove is good, too. It still gives you two-way voice and professional monitoring, and it costs me $16 less a month than Vivint.
+>
+> Here's how the two compared.
+
+Good review intro (the testing details are illustrative):
+
+> SimpliSafe built its name on a fast setup and no-contract monitoring. I wanted to know if that's still enough now that Ring and Arlo ship better cameras for less money.
+>
+> I tripped every sensor, tested the outdoor camera at night, and called the monitoring center twice to see how fast a real person picks up. After a month with the $250 starter kit, I'd still recommend SimpliSafe to anyone who wants easy, no-contract security.
+>
+> Its cameras are the weak spot, though. If video matters most to you, Ring is the better buy.
+>
+> Here's what I found after a month with it.
 
 Good guide intro:
 
@@ -417,7 +441,13 @@ Good guide intro:
 >
 > What it costs depends on where you are in your contract. Cancel early and ADT bills you for most of what's left, and that can run into the hundreds. Below are the steps in order, what the fee comes to at each point in a contract, and the two ways I know of to get out without paying it.
 
-Bad (packed with facts, lists what was compared, gives the whole answer away):
+Bad (opens on the category, describes the article, and gives no proof or pick):
+
+> There are a lot of great home security systems to choose from, but two of my favorites are the Cove security system and the Vivint security system.
+>
+> In this article, I'm going to compare the two systems side by side so that you can figure out which one is a better fit for you.
+
+Bad (packed with facts and lists what was compared):
 
 > Cove and Ring are both DIY home security systems with cheap professional monitoring, cellular backup, and no contract. Once I lined up the same coverage, the monthly bills landed about $3 apart, which leaves the equipment to settle it, along with whether you already have Ring gear on your house.
 
@@ -461,6 +491,7 @@ Every article ends with a conclusion: the last H2 before the FAQ.
 1. **The first sentence is the answer.** "Vivint is the better system." No recap and no "After comparing the two..."
 2. **Say who each option is for,** tied to a situation: a budget, renting, wanting someone else to install it.
 3. **End on a recommendation for a specific reader, or on the next step.** Never end on a send-off: "you can't go wrong either way", "it's up to you", "both are great options", "stay safe", "peace of mind", "I hope this helped." Even a tie names who should get which.
+   - Pointing readers that neither pick fits to an alternative is a good last line too, with an internal link to the best-of or alternatives article ("If neither one fits, my list of the best Vivint alternatives has more options.").
 4. **Nothing new.** Every fact in the conclusion already appeared in the body.
 5. **Links go here:** the affiliate link for each recommended system, and the internal link to each brand's review.
 

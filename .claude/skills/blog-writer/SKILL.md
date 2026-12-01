@@ -167,7 +167,7 @@ These are not suggestions. Check each one before you finish.
 1. Length: between <90% of target> and <110% of target> words. Reach it with detail from the transcripts, not filler.
 2. Start with the title as an H1 line (`# ...`). <The numbered title rules for this type, from style guide 5.1, including the character limit.>
 3. Put the subtitle on the next line, as `Subtitle: <one sentence>`. <The numbered subtitle rules for this type, from style guide 5.3.>
-4. Open with two intro paragraphs before the first H2. <The numbered intro rules for this type, from style guide 5.4.>
+4. Open with the intro before the first H2. <The numbered intro rules for this type, from style guide 5.4: the hook, proof and verdict, the other side, and the optional hand-off.>
 5. Use the headings in the outline as written. Any heading you add is 3 to 6 words for an H2 and 1 to 4 words for an H3.
 6. <Comparison only> End every comparison section with a line that starts "Winner:" and names the winner or says it's a draw, with one sentence on why.
 7. Put a conclusion section last before the FAQ. <The numbered conclusion rules for this type, from style guide 5.7.>

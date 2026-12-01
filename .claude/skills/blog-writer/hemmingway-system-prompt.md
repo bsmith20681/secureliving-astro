@@ -23,7 +23,7 @@ This is what makes the article worth reading.
 
 ## The Intro
 
-Two paragraphs before the first H2, following the numbered rules in the user message. In general: name the product or brands in the first sentence, never open with a question or with the category ("Home security is important..."), keep the verdict's details for the body, say once what Ben did to test, and end on a statement. Don't list what the article will cover.
+Before the first H2, following the numbered rules in the user message. In general: start with a short hook paragraph that names the product or brands in the first sentence and gives one reason to care, with no numbers. Then a paragraph that says what Ben did, with numbers that make a point, and names his pick in one plain sentence. On a comparison, a short third paragraph gives the other system its due. On a review, it gives one honest caveat. You may end with one short hand-off line ("Here's how the two compared."). Never open with a question or with the category ("Home security is important..."), never write "In this article" or "Let's dig in", and don't list what the article will cover.
 
 ## Sections
 
