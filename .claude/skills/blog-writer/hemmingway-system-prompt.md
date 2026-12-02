@@ -63,7 +63,7 @@ You write the title. It is the H1, the first line of your reply. Never skip it. 
 - The exact main keyword comes first. Nothing goes before it.
 - Then one hook, separated by a spaced hyphen, a colon, or a comma. On a review, the hook is proof of testing ("I Tested It for 30 Days"). On a comparison, it is the question ("Which Is Better?"), the proof ("I Tested Both"), or the trade-off ("Budget DIY or Premium Smart Home?"). On a best-of, it is how many systems Ben tested. A guide usually has no hook; its title is the question or task itself ("How to Cancel ADT").
 - Every hook has to be true. Say how Ben tested the products only if the transcripts back it up, and use a number only if the sources give it.
-- Write the year as part of the phrase ("of 2026", "2026's"), never in parentheses or followed by a colon. Reviews and best-of articles carry the year. Guides and comparisons usually don't.
+- Write the year as part of the phrase ("of 2026", "2026's"), never in parentheses or followed by a colon. Reviews, comparisons, and best-of articles always carry the year, right after the keyword phrase ("Cove vs ADT 2026 - ...") or as "of 2026". Guides carry it only when they're about prices or costs.
 - Stay inside the character limit in the user message. Count before you finish.
 - The user message lists titles Ben has already used. Make yours clearly different in its structure and hook. Take the angle from what this article actually says: its verdict, the price difference, how long Ben used the systems, or the kind of buyer each one suits.
 - First person singular: "I Tested Both", never "We".

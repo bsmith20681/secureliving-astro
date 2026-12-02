@@ -281,31 +281,31 @@ An article has two titles when the article schema in `src/content.config.ts` has
 1. The exact main keyword comes first. Nothing goes before it.
 2. 60 characters at most, spaces included. Short is fine. Don't add "| SecureLiving".
 3. The year depends on the type:
-   - Reviews and best-of articles always carry it.
+   - Reviews, comparisons, and best-of articles always carry it.
    - Guides carry it only when they're about prices or costs.
-   - Comparisons carry it only if there's room.
-   - Write it as "of 2026", "2026's", or at the end of the keyword phrase ("Cove Security Review 2026"). Never in parentheses and never followed by a colon.
-4. No hook needed: "Cove Home Security Review 2026". A comparison can add the question: "Cove vs ADT - Which Is Better?"
+   - Write it as "of 2026", "2026's", or at the end of the keyword phrase ("Cove Security Review 2026", "Cove vs ADT 2026"). Never in parentheses and never followed by a colon.
+4. No hook needed: "Cove Home Security Review 2026". A comparison can add the question: "Cove vs ADT 2026 - Which Is Better?"
 5. Guides use the query itself: "How to Cancel ADT", "Does SimpliSafe Work Without WiFi?"
 
 **The title (H1)** is the headline on the page.
 
 1. The exact main keyword comes first.
-2. Then one hook, after a spaced hyphen, a colon, or a comma. Pick the hook by type:
+2. Reviews, comparisons, and best-of articles carry the year, written the same way as in the SEO title: right after the keyword phrase ("Ring vs Cove 2026 - ...") or as "of 2026". The year never sits inside the hook.
+3. Then one hook, after a spaced hyphen, a colon, or a comma. Pick the hook by type:
    - Review: proof of testing, with a number when the sources give one ("I Tested It for 30 Days", "Hands-On Review").
    - Comparison: the question ("Which Is Better?"), the proof ("I Tested Both"), or the trade-off ("Budget DIY or Premium Smart Home?").
    - Best-of: how many systems Ben tested ("9 Tested", "I Tested 5 Systems").
    - Guide: usually none. A short promise is fine when it's true ("It's Easier Than You Think").
-3. Every hook is true. Use no invented number of systems, length of time, or credential.
-4. Up to about 70 characters.
-5. Don't reuse a template. Each title should differ in structure and hook from Ben's other titles of the same type. Take the angle from what this article actually says: its verdict, the price difference, how long Ben used the systems, or the buyer each system suits.
+4. Every hook is true. Use no invented number of systems, length of time, or credential.
+5. Up to about 70 characters.
+6. Don't reuse a template. Each title should differ in structure and hook from Ben's other titles of the same type. Take the angle from what this article actually says: its verdict, the price difference, how long Ben used the systems, or the buyer each system suits.
 
 Examples (the testing details are illustrative):
 
 | Type | SEO title | Title |
 | --- | --- | --- |
 | Review | SimpliSafe Review 2026 | SimpliSafe Review 2026 - I Tested It for 30 Days at Home |
-| Comparison | ADT vs Ring - Which Is Better? | ADT vs Ring - Hands-Off Protection or DIY Savings? I Tested Both |
+| Comparison | ADT vs Ring 2026 - Which Is Better? | ADT vs Ring 2026 - Hands-Off Protection or DIY Savings? |
 | Best-of | Best No-Contract Home Security Systems of 2026 | Best No-Contract Home Security Systems of 2026, 9 Tested |
 | Guide | How to Cancel ADT | How to Cancel ADT Without Paying More Than You Have To |
 

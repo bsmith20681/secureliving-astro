@@ -100,6 +100,7 @@ if (fm.title) {
   const n = fm.title.length;
   add(n <= titleMax ? "PASS" : "FAIL", "title length", `${n} chars (max ${titleMax})`);
   if (/\(\s*20\d\d\s*\)|20\d\d\s*:/.test(fm.title)) add("FAIL", "title year", "year in parentheses or followed by a colon");
+  else if (["review", "comparison", "best-of"].includes(type)) add(/\b20\d\d\b/.test(fm.title) ? "PASS" : "FAIL", "title year", /\b20\d\d\b/.test(fm.title) ? "has the year" : `missing the year (${type} titles always carry it)`);
 } else add("FAIL", "title", "missing");
 if (hasSeoTitle && fm.seoTitle) add(fm.seoTitle.length <= 60 ? "PASS" : "FAIL", "seoTitle length", `${fm.seoTitle.length} chars (max 60)`);
 
