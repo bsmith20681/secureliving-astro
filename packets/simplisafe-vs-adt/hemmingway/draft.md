@@ -1,198 +1,219 @@
 
 
-If you want a home security system that offers a great combination of security, cameras, and smart home features, you should buy ADT. I would only recommend SimpliSafe if you want the Active Guard service or don’t want to sign a contract.
+SimpliSafe vs ADT 2026 - DIY Vs Professional Installation?
+Subtitle: SimpliSafe is a great DIY security system, but ADT is much easier to use.
 
-This is an interesting comparison because I bought and tested both of these systems. I have a full review of each system, but I wanted to put together a head-to-head so you could get a better idea of which system to buy.
+SimpliSafe and ADT take very different approaches to home security. SimpliSafe is a budget system that you install yourself, while ADT is a premium system installed by a technician. Which one is worth your money?
 
-The gap between the two systems is only about $15 a month.
+I bought and lived with both systems in my home. The SimpliSafe system cost me about $500 (with a 50% off sale), the same equipment from ADT would have been about $700. ADT is about $15 per month more expensive than SimpliSafe for security with cameras and smart home.
+
+SimpliSafe is a good choice for anyone who wants to install a security system themselves and wants to try live camera monitoring (Active Guard).
+
+Here’s a quick comparison of the two:
 
 ## SimpliSafe vs ADT At A Glance
 
-Below is a quick comparison table of the two systems:
+Category | SimpliSafe | ADT  
+--- | --- | ---  
+Installation | DIY | Professional  
+Keypad | Push Button Keypad | 7-inch touchscreen  
+Existing Equipment | Can’t use existing equipment | Can use existing hardwired and many wireless sensors  
+Monitoring Connection | Wi-Fi, falls back to cellular | Straight to cellular  
+Two-Way Voice | No | Yes  
+Cameras | SimpliSafe (lose access if you cancel) | Google Nest (work in Google Home app if you cancel)  
+Live Camera Monitoring | Yes (Active Guard) | No  
+Home Automation | No (Works with Alexa/Google) | Yes (Z-Wave)  
+App | Great | Good  
+Contract | None (month-to-month) | 12 month agreement (even if you pay for equipment upfront)  
+Upfront Cost | $500 (I got 50% off) | $700  
+Monthly Cost | $33 (monitoring + cameras) | $48 (monitoring + cameras + smart home)  
 
-|  | SimpliSafe | ADT |
-| --- | --- | --- |
-| Monthly Price | $32.99 – $79.99 | $36.99 – $48.99 |
-| Upfront Cost | $965 (list price) | $500 – $700 |
-| Installation Type | DIY | Professional |
-| Contract Length | None | 12 month |
-| Control Panel | Basic Keypad | Touch Screen |
-| Connection To Monitoring | Wi-Fi w/ cellular backup | Cellular |
-| Two-way Voice | No | Yes |
-| Cameras | Yes | Yes (Google Nest) |
-| Camera Recording | Motion clips | Motion clips or 24/7 |
-| Smart Home | Not available | Yes |
+**What SimpliSafe and ADT have in common**
 
-## SimpliSafe And ADT Equipment Compared
+  * 24/7 professional monitoring for police, fire and medical (doesn’t use a landline)
+  * HD cameras with night vision, motion alerts, live view from your phone and two-way talk
+  * Good apps
 
-The SimpliSafe system that I purchased had a ton of equipment, including the following:
+**The main differences between the two**
 
-* Base station
-* Push button style keypad
-* Door and window sensors
-* Motion sensor
-* Glass break sensor
-* Inside camera
-* Outside camera
-* Doorbell camera
-* Smart door lock attachment
+  * Installation: SimpliSafe is DIY, ADT sends a technician to your house
+  * Keypad: SimpliSafe’s push-button style is very basic, ADT’s is a 7-inch touchscreen
+  * Existing equipment: ADT can use existing security systems, SimpliSafe can’t
+  * Monitoring: SimpliSafe connects over Wi-Fi first (cellular backup), ADT goes straight to cellular
+  * Two-way voice: only ADT has two-way voice through the panel
+  * Cameras: SimpliSafe cameras are only good if you have SimpliSafe, ADT uses Google Nest cameras that aren’t locked to their service
+  * Live camera monitoring: only SimpliSafe offers this
+  * Home automation: only ADT offers this
 
-The ADT system that I purchased included the following equipment:
+## SimpliSafe vs ADT Equipment
 
-* Command panel (7 inch touch screen)
-* Door and window sensors
-* Motion sensor
-* Glass break sensor
-* Google Nest doorbell camera
-* Google Nest outdoor camera
+My SimpliSafe system included a base station, a push-button style keypad, door/window sensors, a motion sensor, a glass break sensor, an indoor camera, an outdoor camera, a doorbell camera and a smart lock (that attaches to your existing deadbolt).
 
-Both systems include the basics of what you want in a security system, but there is one big difference between the two systems, and that’s the control panel. The SimpliSafe uses this traditional push button style keypad, which is pretty basic. The ADT system has a 7 inch touch screen that is much easier to use. It’s almost like using an iPad.
+The ADT system I got came with the “Command Panel”, a 7-inch touchscreen style keypad, door/window sensors, motion sensor, glass break sensor, a Google Nest doorbell camera and a Nest outdoor camera.
 
-### How ADT Uses Existing Sensors
+The first big difference between the two is the keypad. The SimpliSafe one is very basic, while the ADT one is a joy to use (like using an iPad). It’s so much easier to arm/disarm, change settings, bypass a sensor or add new devices with the ADT touchscreen.
 
-If you move into a house that has an existing security system, ADT can potentially take over that system and use the existing sensors. If you have a hardwired system, ADT will be able to use that. If it’s a wireless system, they can use sensors from companies like Honeywell and 2GIG.
+The second big difference is that SimpliSafe only works with SimpliSafe equipment. But ADT can take over an existing security system that’s hardwired in your home (or can use many wireless sensors from other brands like Honeywell or 2GIG) which can lower your upfront cost.
 
-When you compare that with SimpliSafe, they only use SimpliSafe equipment. The advantage of ADT being able to use existing sensors is that it lowers your upfront cost.
+**Winner: ADT**
 
-## Professional Monitoring With SimpliSafe And ADT
+## Installing SimpliSafe or ADT
 
-Both companies provide 24/7 professional monitoring to police, fire, and medical.
+SimpliSafe is the company that took DIY home security mainstream. Their process is very refined: you connect the base station to power, download the app and then sync the sensors, keypad and cameras. Then you just “peel and stick” the sensors onto doors and windows.
 
-There are some differences in how they monitor. The SimpliSafe system connects to your Wi-Fi first and then it has a cellular backup. The ADT system uses a cellular connection.
+I had almost zero issues with the SimpliSafe installation. It took me about 2-3 hours. You’ll see a lot of people say it only takes 30 minutes, but it’s definitely doable in under an afternoon.
 
-Neither of the systems uses a landline, which is great. However, if your power goes out, and your Wi-Fi goes down, the SimpliSafe system will try to call out through the Wi-Fi and then it’ll have to use the cellular backup. That could cause a slight delay in the alarm response time, whereas the ADT system will always use the cellular connection, which can result in a faster response time.
+With ADT, a technician comes to your house and walks through the home with you. Then you can sit back and sip lemonade while they install everything.
 
-Another nice thing about ADT is that there is a two-way voice built right into the panel. So if you are inside of the house during a break-in, the agent can talk to you directly through the panel. That’s useful because if you are inside the house during a break-in, you probably can’t answer your phone!
+For example, if you want your outdoor camera plugged in, the technician has to drill from the outside of the house to the inside. I didn’t want to climb a ladder to do that!
 
-SimpliSafe only has the ability to call your cell phone.
+The ADT tech was here for about 2-3 hours and then showed me how to use the system. There is a certain peace of mind in knowing that someone who does this all day long set your system up properly the first time.
 
-ADT also has six different monitoring stations around the country, so if one goes down, you still have five others.
+Tip: if you want your SimpliSafe outdoor camera to be wired, you need to drill a hole from the outside of your house to the inside.
 
-If you don’t want to pay for professional monitoring, SimpliSafe has a free plan that allows you to arm and disarm the system and view your cameras.
+**Winner: ADT** (at least for me, since the technician drilled the hole for the outdoor camera, though SimpliSafe was the easiest DIY installation I’ve ever done)
 
-## DIY Installation vs Professional Installation
+## SimpliSafe and ADT Monitoring
 
-### Installing The SimpliSafe System Yourself
+Both companies offer 24/7 professional monitoring for police, fire and medical, without a landline. But they reach the monitoring center in different ways.
 
-SimpliSafe is a do-it-yourself system, and they’ve refined the process to make it very easy to set up. When you get the SimpliSafe system in the mail, you just need to plug in the base station and download the app. Then you just need to sync up all the sensors, cameras, and the keypad. The sensors come with a peel and stick adhesive backing, so it’s really hard to mess up.
+### SimpliSafe Monitoring
 
-The entire installation process took me about two to three hours.
+The SimpliSafe system first attempts to reach the monitoring center over your home Wi-Fi network (and has a cellular backup connection if you don’t have Wi-Fi).
 
-### What ADT’s Professional Installation Is Like
+If your power and Wi-Fi went out during a break-in, it’s possible that the SimpliSafe system would try to reach the monitoring center over Wi-Fi first (before falling back to the cellular backup) which could cause a small delay.
 
-ADT is different because they send a technician to your house. They’ll walk through the home and then install everything for you. When they install the cameras, they have to drill a hole in the wall from the outside to the inside of your house (if you want to plug in the camera), and I’m glad they did that for me!
+During an alarm event, SimpliSafe just calls your phone.
 
-The technician spent about two to three hours at my house, and when he was done, he showed me how to use the system.
+SimpliSafe hasbeen around for a while now and will keep your home protected. They also have some self-monitoring options (including a free plan where you can arm/disarm from the app).
 
-Having a professional install the system is a nice peace of mind. There’s someone who does this all day long, and they will make sure everything is set up correctly.
+### ADT Monitoring
 
-## SimpliSafe Cameras vs ADT’s Google Nest Cameras
+The ADT system goes straight to a cellular network to reach the monitoring center each time (which may mean a quicker response time).
 
-The cameras from both systems are great, and they have the following features:
+Two-way voice is built right into the ADT panel. During an alarm, the agent not only calls your phone, but also talks to you through the panel. So if you were home during a break-in and couldn’t answer your phone, the agent could hear people shouting or running and dispatch the police faster.
 
-* High definition
-* Night vision
-* Motion detection
-* Live view on your phone
-* Two-way audio
+ADT also has six monitoring centers, so if one goes down there are five more to backup. I think a company that’s been around as long as ADT and is this big must be doing something right with their monitoring!
 
-The ADT system uses the Google Nest cameras, which are not proprietary. The SimpliSafe system only uses their own cameras. If you cancel your service with SimpliSafe, you lose access to the cameras. If you cancel ADT, you can still use the Google Nest cameras with the Google Home app.
+**Winner: ADT**
 
-Both systems have the ability to record video clips when there is motion, but only ADT has the option of 24/7 continuous recording (for an extra cost).
+## ADT and SimpliSafe Cameras
 
-The Google Nest cameras will still record for up to an hour if you don’t have Wi-Fi, whereas the SimpliSafe cameras won’t record at all.
+ADT uses Google Nest cameras which are not locked into the ADT system. They show up in the ADT app, but if you ever cancel ADT they will continue to work in the Google Home app.
 
-The SimpliSafe cameras do have one issue that I noticed. The outdoor camera, when I viewed it live, had a lot of stuttering and lag. I didn’t experience any issues with the Google Nest cameras.
+SimpliSafe cameras are proprietary, so if you cancel SimpliSafe you lose your cameras.
 
-### Why Active Guard Is SimpliSafe’s Best Feature
+The features of both types of cameras are apples to apples: high definition video, night vision, motion alerts, live view from your smartphone and two-way talk.
 
-One of the new features of SimpliSafe is their Active Guard service, where an agent will monitor your outside cameras and talk to anyone that looks suspicious. If they see someone looking like a potential burglar, they can try to scare them off, and even dispatch the police.
+Both record video clips when there is motion in front of the lens. But you can upgrade the ADT (Nest) cameras to record 24/7 (for more money). The Nest cameras will also record up to an hour of video without Wi-Fi. SimpliSafe cameras don’t record without Wi-Fi.
 
-This is a nice feature because it’s deterring crime instead of waiting for the crime to happen. You don’t get this feature with ADT.
+I found that the SimpliSafe outdoor camera stuttered and lagged quite a bit when I was walking around my pool area (and viewing it live from the app, even though it was plugged in). The video clip I downloaded after the fact was smooth. But the Google Nest cameras I had with ADT were very smooth.
 
-This service is available at night for $49 per month or 24/7 for $79 per month.
+### SimpliSafe Active Guard
 
-## Smart Home And Home Automation With SimpliSafe And ADT
+The big pro for SimpliSafe is their Active Guard service. An agent at the monitoring station watches your outdoor cameras, talks to someone casing your house through the camera and can dispatch the police before a break-in takes place. This deters crime instead of just waiting for the alarm to go off. ADT doesn’t offer this service. Overnight Active Guard monitoring costs about $49 per month, 24/7 is about $79 per month.
 
-The SimpliSafe system is very basic. You don’t get any smart home features with the system (except for the door lock that you attach to your existing deadbolt).
+**Winner: ADT** (for the cameras themselves), but **SimpliSafe if you want Active Guard**
 
-The ADT system works with any Z-Wave device. You can control your lights, garage door opener, thermostat, etc. And you can set up automations. For example, you could set up an automation that arms the system, turns off the lights, and locks the door every night at 9 PM.
+## Home Automation with ADT or SimpliSafe
 
-Both systems will work with Amazon’s Alexa and Google Assistant.
+There’s not really a comparison to be made here. There’s no home automation with SimpliSafe, except for the smart lock that attaches to your existing deadbolt (you can lock and unlock your door from your phone and set up a basic automation that locks the door when you arm the system).
 
-## SimpliSafe App vs ADT App
+SimpliSafe doesn’t support Z-Wave (a wireless smart home protocol), so no third-party light switches, thermostats or door locks. You can use the Alexa or Google Assistant to arm the SimpliSafe system by voice.
 
-The apps for both of these systems are excellent. You can do everything you need to do in the app, including arm and disarm the system, watch your cameras, and control your devices.
+ADT can connect to any device that is Z-Wave compatible (light switches, garage door openers, door locks, etc.). You can create automations like “at 9 p.m. Monday to Friday, arm the alarm system, turn the lights off and lock the front door”.
 
-The only thing that I don’t like is that with ADT, you have to switch over to the Google Home app to view your camera footage. The SimpliSafe app does everything in one app.
+Tip: come up with a list of the automations you want to set up before the ADT technician leaves your house (and make sure any devices you buy are Z-Wave compatible).
 
-## SimpliSafe vs ADT Pricing And Contracts
+**Winner: ADT**
 
-SimpliSafe is a month-to-month service, with no contract. ADT requires a 12-month minimum contract (even if you pay for the equipment upfront).
+## SimpliSafe and ADT Mobile App
 
-If you don’t want to pay for the equipment upfront, ADT will let you put the equipment on your monthly bill for up to 36 months at no interest.
+The apps for both of these systems work great. I think the SimpliSafe app is really well designed (intuitive and responsive) and so is the ADT app. You can arm and disarm the system remotely, see your cameras and control any devices.
 
-The SimpliSafe system that I bought was a little over $900, but I got 50% off, so I only paid about $500. An equivalent system from ADT would have cost about $700.
+The only complaint I have about the ADT app (and it’s a little petty) is that if you want to watch the cameras remotely or download video to your phone, you switch to the Google Home app. With SimpliSafe everything is in one app.
 
-Below is a comparison of the monthly monitoring plans:
+**Winner: SimpliSafe** (narrowly)
 
-| SimpliSafe | $32.99 | $49.99 | $79.99 |
-| --- | --- | --- | --- |
-| 24/7 Professional Monitoring | Yes | Yes | Yes |
-| Active Guard Service | No | 8 PM – 6 AM | 24/7 |
+## SimpliSafe and ADT Contracts
 
-| ADT | $36.99 | $42.99 | $48.99 |
-| --- | --- | --- | --- |
-| 24/7 Professional Monitoring | Yes | Yes | Yes |
-| Smart Home | No | Yes | Yes |
-| Cameras | No | No | Yes |
+SimpliSafe service is month-to-month. You buy the security equipment upfront, sign up for a service plan and can cancel at any time with no penalty.
 
-You can try the SimpliSafe system for 60 days and return it for a full refund. All SimpliSafe equipment comes with a lifetime warranty.
+ADT has you sign a minimum 12-month agreement, even if you buy the equipment upfront. You also have the option to finance the equipment (no interest) for up to 36 months. But as long as there is a balance on the equipment you have to keep the service. Once you are past the one-year mark, you can pay off the equipment and be done with the service agreement.
 
-## Should You Pick SimpliSafe Or ADT?
+I’m not a fan of having a contract with ADT, but it’s a lot more flexible than the 36-month contracts they used to require. Plus, if you are getting a home security system, you’ll probably have it for more than a year!
 
-Pick SimpliSafe if:
+If you cancel an ADT service agreement before the term is up you pay 75% of the remaining monthly charges (with 30 days notice). SimpliSafe has a 60-day money back guarantee (on equipment purchased directly from them) and ADT has a 30-day trial.
 
-* You want the Active Guard service
-* You want a month-to-month service and don’t want a contract
+Tip: if you choose ADT and want to keep the service agreement to 12 months, pay for the equipment upfront.
 
-Pick ADT if:
+**Winner: SimpliSafe**
 
-* You want a solid home security system that includes cameras and smart home automation
-* You don’t care about having a 12-month contract
+## What Does SimpliSafe Cost vs ADT?
 
-If I were to buy a home security system today, I would go with ADT. Even though it’s $15 more per month, I feel like you get a lot more for your money.
+The costs below are what I paid for my systems:
+
+### Upfront Equipment Cost
+
+SimpliSafe | ADT  
+--- | ---  
+Listed price: $965.89  
+I paid $519 (50% off sale) | About $700 for the same equipment  
+
+But ADT can often use existing security equipment in your house which could bring the cost below SimpliSafe (if the existing equipment is in good shape).
+
+### Monthly Monitoring Plans
+
+SimpliSafe | ADT   
+--- | ---  
+$32.99 per month (monitoring and camera access) $49 per month (with overnight Active Guard, 8 p.m. to 6 a.m.) $79 per month (with 24/7 active Guard) | $36.99 per month (monitoring and app) $42 per month (with smart home) $48 per month (with cameras)  
+
+There’s also a free plan with SimpliSafe (you can arm and disarm from the app and see live camera views) and a self-monitoring plan with camera recordings for $9.99 per month.
+
+SimpliSafe use to be the “bare bones” very affordable home security system. Their prices have crept up over time.
+
+**Winner: SimpliSafe** (lower monthly and upfront cost)
+
+## Which Should You Buy?
+
+ADT is the better system for core security with cameras and smart home in my opinion. I think the $15 per month you pay extra is justified by the two-way voice, monitoring that goes straight to a cellular network, the Google Nest cameras (which aren’t proprietary and can record without Wi-Fi), the superior camera quality and the home automation capabilities.
+
+But SimpliSafe is the system to get if you want live camera monitoring (Active Guard), as ADT doesn’t offer that.
+
+Get SimpliSafe if:
+
+  * You want to install it yourself this weekend
+  * You don’t want to sign a contract
+  * You want one app for everything
+  * You want a person to watch your outdoor cameras (Active Guard)
+
+Get ADT if:
+
+  * You want the best equipment
+  * You don’t mind signing a 12-month agreement
+  * You want to use the existing alarm system in your house
+  * You want to integrate smart home devices
+
+For the most complete security system (with cameras and home automation) I recommend ADT.
 
 ## Frequently Asked Questions
 
-### Is SimpliSafe or ADT better?
+Which is better: SimpliSafe or ADT?
 
-I prefer ADT over SimpliSafe. It has a better control panel, higher-quality cameras, and it supports smart home automation. I only recommend SimpliSafe if you want the Active Guard service, or if you don’t want to sign a contract.
+For me, it’s ADT because of the better quality cameras, two-way voice and home automation. But you pay about $15 more per month. If you want a less expensive system and don’t care about smart home capabilities, get SimpliSafe.
 
-### Is SimpliSafe cheaper than ADT?
+Is ADT more expensive than SimpliSafe?
 
-SimpliSafe is usually a little cheaper than ADT, but it really depends on which monitoring plan you want. If you want the Active Guard service, SimpliSafe is going to be a lot more expensive than ADT.
+Yes, ADT equipment costs more and you have to pay for a monitoring service. SimpliSafe equipment is less expensive and they have a free service plan (with limited features).
 
-### Does ADT require a contract?
+Does ADT require a contract?
 
-Yes, ADT requires a minimum of a 12-month contract.
+Yes, you have to sign a minimum 12-month service agreement with ADT (even if you purchase the equipment upfront).
 
-### Can you install ADT yourself?
+Can ADT use my existing alarm equipment?
 
-No, ADT is a professionally installed system.
+Many times, ADT can take over a hardwired alarm system that is already installed in your home. They can also use some wireless sensors from other brands.
 
-### What happens to the cameras if I cancel my service?
+Do SimpliSafe cameras work if I cancel my service?
 
-If you cancel SimpliSafe, you lose access to the cameras because they are proprietary. If you cancel ADT, you still have access to your Google Nest cameras through the Google Home app.
-
-### Does SimpliSafe work with smart home devices?
-
-SimpliSafe does not support any third-party smart home devices (except for the door lock that you attach to your existing deadbolt). You can control the system with Amazon’s Alexa or Google Assistant.
-
-### Can ADT use the sensors that are already in my house?
-
-If you have a hardwired security system in your home, ADT can take over that existing system. If it’s a wireless system, they can use sensors from other brands, such as Honeywell and 2GIG.
-
-### What is the difference between the SimpliSafe Home and Away modes?
-
-When you put the system in “home” mode, the sensors on the doors and windows are still armed, but the motion sensors in the house are turned off. That allows you to walk around the house without triggering the alarm. When you put the system in “away” mode, all the sensors are turned on.
+No, SimpliSafe cameras are proprietary and don’t work if you cancel your service. If you cancel ADT, your Google Nest cameras still work in the Google Home app.
