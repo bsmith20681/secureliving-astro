@@ -1,0 +1,23 @@
+---
+import ArchiveLayout from '../../../layouts/ArchiveLayout.astro';
+import { getCategoryArticles, paginateArticles, type ArchivePage } from '../../../lib/pagination';
+
+// Pages 2 and up. Page 1 is index.astro, so there's no /page/1/.
+export async function getStaticPaths() {
+  const pages = paginateArticles(await getCategoryArticles('Home Security Systems'));
+
+  return pages.slice(1).map((page) => ({
+    params: { page: String(page.currentPage) },
+    props: page,
+  }));
+}
+
+const page = Astro.props as ArchivePage;
+---
+
+<ArchiveLayout
+  title="Home Security Systems"
+  heading="Category: Home Security Systems"
+  baseUrl="/home-security-systems/"
+  {...page}
+/>

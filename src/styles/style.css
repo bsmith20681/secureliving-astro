@@ -770,7 +770,7 @@ figcaption {
 
 /* Archive Pagination */
 .archive-pagination {
-  margin-top: var(--space-10);
+  margin: var(--space-10);
 }
 
 .archive-pagination .nav-links {

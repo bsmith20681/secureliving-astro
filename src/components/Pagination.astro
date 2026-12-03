@@ -1,0 +1,49 @@
+---
+import { pageUrl } from '../lib/pagination';
+
+interface Props {
+  currentPage: number;
+  totalPages: number;
+  /** The archive's first page, with a trailing slash, such as "/home-security-systems/". */
+  baseUrl: string;
+}
+
+const { currentPage, totalPages, baseUrl } = Astro.props;
+
+// Same pattern as the old WordPress theme (mid_size 2): always show the first and last
+// page, plus two pages either side of the current one, with "…" over any gap.
+const MID_SIZE = 2;
+const items: (number | 'dots')[] = [];
+for (let page = 1; page <= totalPages; page++) {
+  const nearCurrent = Math.abs(page - currentPage) <= MID_SIZE;
+  if (page === 1 || page === totalPages || nearCurrent) {
+    items.push(page);
+  } else if (items[items.length - 1] !== 'dots') {
+    items.push('dots');
+  }
+}
+---
+
+{totalPages > 1 && (
+  <nav class="archive-pagination" aria-label="Posts pagination">
+    <div class="nav-links">
+      {currentPage > 1 && (
+        <a class="prev page-numbers" href={pageUrl(baseUrl, currentPage - 1)} rel="prev">&larr; Previous</a>
+      )}
+
+      {items.map((item) =>
+        item === 'dots' ? (
+          <span class="page-numbers dots">&hellip;</span>
+        ) : item === currentPage ? (
+          <span class="page-numbers current" aria-current="page">{item}</span>
+        ) : (
+          <a class="page-numbers" href={pageUrl(baseUrl, item)}>{item}</a>
+        )
+      )}
+
+      {currentPage < totalPages && (
+        <a class="next page-numbers" href={pageUrl(baseUrl, currentPage + 1)} rel="next">Next &rarr;</a>
+      )}
+    </div>
+  </nav>
+)}

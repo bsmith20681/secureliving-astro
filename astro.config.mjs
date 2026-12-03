@@ -36,6 +36,9 @@ export default defineConfig({
 
         if (url === 'https://secureliving.com/') {
           item.priority = 1.0;
+        } else if (/\/page\/\d+\/$/.test(url)) {
+          // Paginated archive pages (/home-security-systems/page/2/) get the default priority
+          item.priority = 0.3;
         } else if (url.includes('/home-security-systems/') && url !== 'https://secureliving.com/home-security-systems/') {
           item.priority = 0.8;
         } else if (url === 'https://secureliving.com/home-security-systems/') {
