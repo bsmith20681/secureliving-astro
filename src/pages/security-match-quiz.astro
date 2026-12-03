@@ -343,6 +343,17 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
           if (utmSourceInput) utmSourceInput.value = utmSource;
         }
 
+        const propertyParam = urlParams.get('property')?.trim().toLowerCase();
+        if (propertyParam) {
+          const propertyInputs = quiz.querySelectorAll('input[name="property_type"]') as NodeListOf<HTMLInputElement>;
+          const match = Array.from(propertyInputs).find((input) => input.value.toLowerCase() === propertyParam);
+          if (match) {
+            match.checked = true;
+            quiz.querySelector('.quiz-step[data-step="1"]')?.classList.remove('quiz-step--active');
+            showStep(2);
+          }
+        }
+
         function showStep(step: number) {
           const currentEl = quiz.querySelector('.quiz-step--active') as HTMLElement | null;
           const nextEl = quiz.querySelector(`.quiz-step[data-step="${step}"]`) as HTMLElement | null;
