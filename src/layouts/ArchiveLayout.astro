@@ -17,20 +17,25 @@ interface Props {
   totalPages: number;
   /** The archive's first page, with a trailing slash, such as "/home-security-systems/". */
   baseUrl: string;
+  /** Meta description. */
+  description?: string;
+  /** JSON-LD graph. Leave out to use the site default. */
+  graph?: Record<string, unknown>;
 }
 
-const { title, heading, articles, currentPage, totalPages, baseUrl } = Astro.props;
+const { title, heading, articles, currentPage, totalPages, baseUrl, description, graph } = Astro.props;
 
 const pageTitle = currentPage > 1 ? `${title} - Page ${currentPage}` : title;
+const pageDescription = description && currentPage > 1 ? `${description} Page ${currentPage}.` : description;
 
 const authors = await getCollection('authors');
 const authorMap = Object.fromEntries(authors.map((a) => [a.id, a.data.name]));
 ---
 
-<PageLayout title={pageTitle}>
+<PageLayout title={pageTitle} description={pageDescription} {...(graph ? { graph } : {})}>
   <div class="archive-header">
     <div class="container">
-      <h1>{heading}</h1>
+      {Astro.slots.has('header') ? <slot name="header" /> : <h1>{heading}</h1>}
     </div>
   </div>
 

@@ -4,6 +4,8 @@ import { getEntry } from 'astro:content';
 import { Image } from 'astro:assets';
 import ArticlePromoBox from '../components/companies/ArticlePromoBox.astro';
 import { buildPiece, assembleGraph } from '@jdevalk/seo-graph-core';
+import { authorUrl } from '../lib/pagination';
+import { authorProfileUrl, personId } from '../lib/schema';
 
 interface Props {
   title: string;
@@ -44,6 +46,15 @@ const authorEntry = authorSlug ? await getEntry('authors', authorSlug) : null;
 const authorName = authorEntry?.data.name;
 const authorImage = authorEntry?.data.image;
 const authorBio = authorEntry?.data.bio;
+const authorPageUrl = authorEntry ? authorUrl(authorEntry.id) : undefined;
+// Points at the Person defined in full on the author page (same @id), so search engines
+// connect this article to that author.
+const authorSchema = {
+  '@type': 'Person',
+  ...(authorEntry ? { '@id': personId(authorEntry.id) } : {}),
+  name: authorName ?? 'Secure Living',
+  ...(authorEntry ? { url: authorProfileUrl(authorEntry.id) } : {}),
+};
 
 const companyEntry = companySlug ? await getEntry('companies', companySlug) : null;
 
@@ -58,10 +69,7 @@ const articlePiece = buildPiece({
   url: canonicalURL,
   datePublished: pubDate.toISOString(),
   dateModified: (updatedDate || pubDate).toISOString(),
-  author: {
-    '@type': 'Person',
-    name: authorName ?? 'Secure Living',
-  },
+  author: authorSchema,
   publisher: {
     '@type': 'Organization',
     name: 'Secure Living',
@@ -82,10 +90,7 @@ const reviewPiece = (review && companyEntry) ? buildPiece({
     ratingValue: companyEntry.data.rating.overall,
     bestRating: 5,
   },
-  author: {
-    '@type': 'Person',
-    name: authorName ?? 'Secure Living',
-  },
+  author: authorSchema,
   publisher: {
     '@type': 'Organization',
     name: 'Secure Living',
@@ -143,7 +148,7 @@ const displayDate = (updatedDate || pubDate).toLocaleDateString('en-US', {
                     )}
                     <div class="post-meta__text">
                       <span class="post-meta__label">Written By</span>
-                      <span class="post-meta__value">{authorName}</span>
+                      <a class="post-meta__value post-meta__author-link" href={authorPageUrl}>{authorName}</a>
                     </div>
                   </div>
                 )}
@@ -176,7 +181,7 @@ const displayDate = (updatedDate || pubDate).toLocaleDateString('en-US', {
                   </div>
                 )}
                 <div>
-                  <p class="author-bio__name">{authorName}</p>
+                  <p class="author-bio__name"><a href={authorPageUrl}>{authorName}</a></p>
                   {authorBio && <p class="author-bio__description">{authorBio}</p>}
                 </div>
               </div>
