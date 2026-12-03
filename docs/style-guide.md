@@ -75,7 +75,6 @@ Security.org and SafeHome.org are the model for structure and for showing the te
 - **Put a first-hand moment in every major section.** It needs something concrete: minutes, a device count, a price Ben paid, something that went wrong. This is also why the site ranks. Google's quality guidelines reward first-hand experience, and Ben's measurements (install time, how loud the siren was, how long the monitoring center took to answer) are original data nobody else has.
 - **Give each section a small arc.** The problem, what Ben tried, what happened, what it means for you.
 - **React.** "That surprised me." "I didn't love that." "Unfortunately." A plain reaction after a fact makes a review read like one person's experience.
-- **Make numbers make a point.** "$16 a month more" beats two prices side by side.
 - **Give the losing side its due.** "But Cove is good, too." It reads as honest, and it sells the second system to the reader it fits.
 - **Keep the complaints.** They make the praise believable.
 - **Name the flaw, then point somewhere.** State it plainly, then say what it means for the reader or which system to look at instead: "The cameras trail Ring's. If video matters most, Ring is the better buy."
@@ -709,4 +708,5 @@ Read every draft through these passes before handover. The tools catch some of e
 
 ## Changelog
 
+- **Dec. 3, 2026:** Removed the "Make numbers make a point" rule and its "$16 a month more" example from Part 1.
 - **Dec. 2, 2026:** Revised from *Writing for Humans and Robots*. Added AP Stylebook and Merriam-Webster as fallbacks, a purpose statement, tone dimensions, a default reader, inclusive language, statistic checking and survey details, company support as a source, quoting rules, an affiliate honesty rule, benefit-led selling, call-to-action rules, possessives, money and number additions, the ellipsis and ampersand bans, list and table tests, heading rules for parallel siblings, topic words first, and snippets, featured-snippet formats, image resolution, file names and screenshots, internal link density, Part 5.11 on keywords, URLs, and awkward keywords, and Part 8 on self-editing.

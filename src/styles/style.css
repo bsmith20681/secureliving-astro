@@ -154,6 +154,20 @@ td {
   padding: var(--space-2);
 }
 
+/* Striped rows: white, then light grey */
+tbody tr:nth-child(odd) td {
+  background-color: var(--white);
+}
+
+tbody tr:nth-child(even) td {
+  background-color: var(--gray-100);
+}
+
+/* Bold the first column */
+tbody td:first-child {
+  font-weight: 700;
+}
+
 a {
   color: var(--primary-700);
   transition: 0.2s ease-in-out;
