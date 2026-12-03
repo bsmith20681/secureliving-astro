@@ -43,6 +43,16 @@ export function getCategoryArticles(category: string): Promise<Article[]> {
   return getCollection('articles', ({ data }) => data.category === category);
 }
 
+/** All articles written by one author, by their id in authors.json, such as "ben-smith". */
+export function getAuthorArticles(authorId: string): Promise<Article[]> {
+  return getCollection('articles', ({ data }) => data.author === authorId);
+}
+
+/** An author's page: "ben-smith" becomes "/author/ben-smith/". */
+export function authorUrl(authorId: string): string {
+  return `/author/${authorId}/`;
+}
+
 /** The URL slug for a category: "Home Security Systems" becomes "home-security-systems". */
 export function categorySlug(category: string): string {
   return category.toLowerCase().replace(/\s+/g, '-');

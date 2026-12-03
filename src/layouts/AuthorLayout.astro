@@ -1,0 +1,68 @@
+---
+import ArchiveLayout from './ArchiveLayout.astro';
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import { buildPiece, assembleGraph } from '@jdevalk/seo-graph-core';
+import { authorUrl, type ArchivePage } from '../lib/pagination';
+import { siteUrl, organizationId, organizationPiece, websitePiece, authorProfileUrl, personId } from '../lib/schema';
+
+interface Props extends ArchivePage {
+  author: CollectionEntry<'authors'>;
+}
+
+const { author, articles, currentPage, totalPages } = Astro.props;
+const { name, bio, image } = author.data;
+
+const baseUrl = authorUrl(author.id);
+const profileUrl = authorProfileUrl(author.id);
+
+// The site's Organization and WebSite, plus ProfilePage + Person. Articles point their
+// author at this Person's @id, so search engines can tie every article to it.
+const graph = assembleGraph([
+  organizationPiece,
+  websitePiece,
+  buildPiece({
+    '@type': 'ProfilePage',
+    '@id': `${profileUrl}#profilepage`,
+    url: profileUrl,
+    name: `${name} - Author at Secure Living`,
+    isPartOf: { '@id': websitePiece['@id'] },
+    mainEntity: { '@id': personId(author.id) },
+  }),
+  buildPiece({
+    '@type': 'Person',
+    '@id': personId(author.id),
+    name,
+    description: bio,
+    url: profileUrl,
+    image: new URL(image.src, siteUrl).href,
+    worksFor: { '@id': organizationId },
+  }),
+]);
+---
+
+<ArchiveLayout
+  title={`${name} - Author at Secure Living`}
+  heading={name}
+  description={`${name} is the owner of SecureLiving.com. Read his hands-on home security system reviews, comparisons, and guides.`}
+  graph={graph}
+  baseUrl={baseUrl}
+  articles={articles}
+  currentPage={currentPage}
+  totalPages={totalPages}
+>
+  <Fragment slot="header">
+    <div class="author-header">
+      <div class="author-header__avatar">
+        <Image src={image} alt={name} width={160} height={160} loading="eager" />
+      </div>
+      <div class="author-header__text">
+        <p class="author-header__label">Author</p>
+        <h1 class="author-header__name">{name}</h1>
+        <p class="author-header__bio">{bio}</p>
+      </div>
+    </div>
+
+    {articles.length > 0 && <h2 class="author-header__posts-heading">Articles by {name}</h2>}
+  </Fragment>
+</ArchiveLayout>

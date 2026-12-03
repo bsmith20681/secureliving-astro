@@ -1,6 +1,7 @@
 ---
 import Seo from '@jdevalk/astro-seo-graph/Seo.astro';
-import { makeIds, buildWebSite, buildPiece, assembleGraph } from '@jdevalk/seo-graph-core';
+import { assembleGraph } from '@jdevalk/seo-graph-core';
+import { organizationPiece, websitePiece } from '../lib/schema';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
@@ -20,23 +21,7 @@ interface Props {
 const { title, description, noindex, openGraph, graph: graphProp } = Astro.props;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 
-const siteUrl = 'https://secureliving.com';
-const ids = makeIds({ siteUrl });
-const orgId = ids.organization('secureliving');
-
-const baseGraph = assembleGraph([
-  buildPiece({
-    '@type': 'Organization',
-    '@id': orgId,
-    name: 'Secure Living',
-    url: siteUrl,
-    logo: {
-      '@type': 'ImageObject',
-      url: `${siteUrl}/images/cropped-favicon-sm-32x32.png`,
-    },
-  }),
-  buildWebSite({ url: `${siteUrl}/`, name: 'Secure Living', publisher: { '@id': orgId } }, ids),
-]);
+const baseGraph = assembleGraph([organizationPiece, websitePiece]);
 
 const resolvedGraph = graphProp !== undefined ? graphProp : baseGraph;
 ---

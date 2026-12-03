@@ -669,6 +669,64 @@ figcaption {
   margin: 0;
 }
 
+/* Author Page Header */
+.author-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  max-width: 900px;
+}
+
+.author-header__avatar {
+  flex-shrink: 0;
+}
+
+.author-header__avatar img {
+  display: block;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.author-header__label {
+  margin: 0 0 var(--space-1);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--primary-700);
+}
+
+.archive-header .author-header__name {
+  margin: 0 0 var(--space-3);
+}
+
+.author-header__bio {
+  margin: 0;
+  font-size: var(--text-lg);
+  line-height: 1.6;
+  color: var(--gray-700);
+}
+
+.author-header__posts-heading {
+  margin: var(--space-12) 0 0;
+  font-size: var(--text-2xl);
+}
+
+@media only screen and (max-width: 480px) /* --breakpoint-phone */ {
+  .author-header {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-4);
+  }
+
+  .author-header__avatar img {
+    width: 120px;
+    height: 120px;
+  }
+}
+
 /* Post Card */
 .post-card {
   display: flex;
@@ -971,6 +1029,13 @@ figcaption {
 
 .post-meta__value {
   font-weight: 700;
+}
+
+/* Author name links to the author page */
+.post-meta__author-link,
+.author-bio__name a {
+  color: inherit;
+  text-decoration: underline;
 }
 
 @media only screen and (max-width: 480px) /* --breakpoint-phone */ {

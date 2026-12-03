@@ -1,0 +1,21 @@
+---
+import AuthorLayout from '../../../layouts/AuthorLayout.astro';
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { getAuthorArticles, paginateArticles, type ArchivePage } from '../../../lib/pagination';
+
+// One page per author in authors.json, such as /author/ben-smith/
+export async function getStaticPaths() {
+  const authors = await getCollection('authors');
+
+  return Promise.all(
+    authors.map(async (author) => {
+      const [firstPage] = paginateArticles(await getAuthorArticles(author.id));
+      return { params: { author: author.id }, props: { author, ...firstPage } };
+    })
+  );
+}
+
+const props = Astro.props as ArchivePage & { author: CollectionEntry<'authors'> };
+---
+
+<AuthorLayout {...props} />
