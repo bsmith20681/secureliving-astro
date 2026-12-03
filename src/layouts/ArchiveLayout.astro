@@ -1,37 +1,43 @@
 ---
 import PageLayout from './PageLayout.astro';
+import Pagination from '../components/Pagination.astro';
 import { getCollection } from 'astro:content';
 import type { CollectionEntry } from 'astro:content';
 import { Image } from 'astro:assets';
+import { categorySlug } from '../lib/pagination';
 
 interface Props {
+  /** Page title, such as "Home Security Systems". " - Page 2" is added on later pages. */
   title: string;
-  category: string;
-  categorySlug: string;
+  /** The H1, such as "Category: Home Security Systems". */
+  heading: string;
+  /** This page's articles, already sorted and sliced (see paginateArticles). */
   articles: CollectionEntry<'articles'>[];
+  currentPage: number;
+  totalPages: number;
+  /** The archive's first page, with a trailing slash, such as "/home-security-systems/". */
+  baseUrl: string;
 }
 
-const { title, category, categorySlug, articles } = Astro.props;
+const { title, heading, articles, currentPage, totalPages, baseUrl } = Astro.props;
+
+const pageTitle = currentPage > 1 ? `${title} - Page ${currentPage}` : title;
 
 const authors = await getCollection('authors');
 const authorMap = Object.fromEntries(authors.map((a) => [a.id, a.data.name]));
-
-const sortedArticles = [...articles].sort(
-  (a, b) => (b.data.updatedDate || b.data.pubDate).getTime() - (a.data.updatedDate || a.data.pubDate).getTime()
-);
 ---
 
-<PageLayout title={title}>
+<PageLayout title={pageTitle}>
   <div class="archive-header">
     <div class="container">
-      <h1>Category: {category}</h1>
+      <h1>{heading}</h1>
     </div>
   </div>
 
   <div class="container">
-    {sortedArticles.length > 0 ? (
+    {articles.length > 0 ? (
       <div class="posts-grid row">
-        {sortedArticles.map((article) => {
+        {articles.map((article) => {
           const displayDate = (article.data.updatedDate || article.data.pubDate)
             .toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
 
@@ -40,7 +46,7 @@ const sortedArticles = [...articles].sort(
 
           return (
             <div class="col-xs-12 col-sm-6 col-md-4">
-              <a href={`/${categorySlug}/${article.id}/`} class="post-card">
+              <a href={`/${categorySlug(article.data.category)}/${article.id}/`} class="post-card">
                 {article.data.image ? (
                   <div class="post-card__image">
                     <Image src={article.data.image} alt={article.data.title} width={400} />
@@ -52,7 +58,7 @@ const sortedArticles = [...articles].sort(
                 )}
 
                 <div class="post-card__content">
-                  <span class="post-card__category">{category}</span>
+                  <span class="post-card__category">{article.data.category}</span>
 
                   <h2 class="post-card__title">{article.data.title}</h2>
 
@@ -76,5 +82,7 @@ const sortedArticles = [...articles].sort(
     ) : (
       <p class="no-posts">No posts found.</p>
     )}
+
+    <Pagination currentPage={currentPage} totalPages={totalPages} baseUrl={baseUrl} />
   </div>
 </PageLayout>

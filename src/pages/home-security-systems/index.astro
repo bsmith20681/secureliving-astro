@@ -1,15 +1,13 @@
 ---
 import ArchiveLayout from '../../layouts/ArchiveLayout.astro';
-import { getCollection } from 'astro:content';
+import { getCategoryArticles, paginateArticles } from '../../lib/pagination';
 
-const articles = await getCollection('articles', ({ data }) => {
-  return data.category === 'Home Security Systems';
-});
+const [firstPage] = paginateArticles(await getCategoryArticles('Home Security Systems'));
 ---
 
 <ArchiveLayout
   title="Home Security Systems"
-  category="Home Security Systems"
-  categorySlug="home-security-systems"
-  articles={articles}
+  heading="Category: Home Security Systems"
+  baseUrl="/home-security-systems/"
+  {...firstPage}
 />

@@ -1,15 +1,13 @@
 ---
 import ArchiveLayout from '../../layouts/ArchiveLayout.astro';
-import { getCollection } from 'astro:content';
+import { getCategoryArticles, paginateArticles } from '../../lib/pagination';
 
-const articles = await getCollection('articles', ({ data }) => {
-  return data.category === 'Guides';
-});
+const [firstPage] = paginateArticles(await getCategoryArticles('Guides'));
 ---
 
 <ArchiveLayout
   title="Guides"
-  category="Guides"
-  categorySlug="guides"
-  articles={articles}
+  heading="Category: Guides"
+  baseUrl="/guides/"
+  {...firstPage}
 />
