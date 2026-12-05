@@ -12,6 +12,7 @@ rating:
   customerService: 4
 logo: "../../assets/logos/vivint-logo.png"
 promo: "$0 Activation with Professional Installation"
+award: "Best Smart Home Security System"
 
 # ── Overview ──────────────────────────────────────────────
 installType: "professional" # options: professional | diy | both

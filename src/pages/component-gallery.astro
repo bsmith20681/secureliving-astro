@@ -1,0 +1,248 @@
+---
+/**
+ * Internal design tool: one-page view of every component, rendered live from source.
+ * Open /component-gallery/ in dev. It is noindex, but it will appear in the sitemap if built.
+ */
+import '../styles/style.css';
+import '../styles/flexboxgrid.css';
+import '../styles/spacing-utilities.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Pagination from '../components/Pagination.astro';
+import Admonition from '../components/Admonition.astro';
+import FAQ from '../components/FAQ.astro';
+import AwardBadge from '../components/AwardBadge.astro';
+import PromoTag from '../components/PromoTag.astro';
+import StarRating from '../components/StarRating.astro';
+import CompanyCard from '../components/companies/CompanyCard.astro';
+import CompanyRating from '../components/companies/CompanyRating.astro';
+import ArticlePromoBox from '../components/companies/ArticlePromoBox.astro';
+import PromoLine from '../components/companies/PromoLine.astro';
+import ProsCons from '../components/companies/ProsCons.astro';
+
+const groups = [
+  {
+    title: 'Company components',
+    note: 'Pull their data from src/content/companies/*.yaml by slug.',
+    items: [
+      { name: 'CompanyCard', file: 'src/components/companies/CompanyCard.astro', usage: '25 uses in articles · quiz thank-you page', desc: 'Horizontal card with logo, star rating, promo tag, pros list, and call and website buttons.', example: '<CompanyCard company="vivint" />', stage: 'wide' },
+      { name: 'ArticlePromoBox', file: 'src/components/companies/ArticlePromoBox.astro', usage: 'ArticleLayout sidebar', desc: 'Sidebar card with logo, star rating, CTA button, phone link, promo tag, and top pros.', example: '<ArticlePromoBox company="vivint" />', stage: 'sidebar' },
+      { name: 'CompanyRating', file: 'src/components/companies/CompanyRating.astro', usage: '6 uses in articles', desc: 'SecureScore breakdown: donut chart for the overall score and a bar for each rating category.', example: '<CompanyRating company="vivint" />', stage: 'article' },
+      { name: 'ProsCons', file: 'src/components/companies/ProsCons.astro', usage: '32 uses in articles', desc: 'Side-by-side pros and cons with check and minus icons. Reads the company yaml or takes custom lists.', example: '<ProsCons company="cove" />', stage: 'article' },
+      { name: 'PromoLine', file: 'src/components/companies/PromoLine.astro', usage: '69 uses in articles', desc: 'One-line call to action with the current promo, affiliate link, and phone number when the company has one.', example: '<PromoLine company="adt" />', stage: 'article' },
+    ],
+  },
+  {
+    title: 'Shared pieces',
+    note: 'Small parts used inside the company components and directly in articles.',
+    items: [
+      { name: 'AwardBadge', file: 'src/components/AwardBadge.astro', usage: 'CompanyCard', desc: 'SVG shield with a two-line Editors’ Choice ribbon. The year goes in the text beside it. Shown at 160, 96, 56, and 50 px (the size used in CompanyCard).', example: '<AwardBadge size={50} decorative />', stage: 'row' },
+      { name: 'PromoTag', file: 'src/components/PromoTag.astro', usage: 'Inside CompanyCard, ArticlePromoBox', desc: 'Inline tag with a tag icon and dashed top border for a promotion.', example: '<PromoTag text="Free installation + 1 month free" />', stage: 'article' },
+      { name: 'StarRating', file: 'src/components/StarRating.astro', usage: 'Inside CompanyCard, ArticlePromoBox', desc: 'Five stars with full, half, and empty states, plus the numeric score. Shown at 5, 4.5, and 3.8.', example: '<StarRating rating={4.5} id="vivint-card" />', stage: 'row' },
+      { name: 'Admonition', file: 'src/components/Admonition.astro', usage: '53 uses in articles', desc: 'Callout box with an info icon and a left accent border.', example: '<Admonition>…</Admonition>', stage: 'article' },
+      { name: 'FAQ', file: 'src/components/FAQ.astro', usage: '29 articles', desc: 'Accordion built on native details elements. Click a question to open it.', example: '<FAQ items={[{ question, answer }]} />', stage: 'article' },
+    ],
+  },
+  {
+    title: 'Site chrome',
+    note: 'Layout-level components.',
+    items: [
+      { name: 'Header', file: 'src/components/Header.astro', usage: 'PageLayout', desc: 'Site header with logo, navigation, and the mobile menu toggle.', example: '<Header />', stage: 'bleed' },
+      { name: 'Pagination', file: 'src/components/Pagination.astro', usage: 'ArchiveLayout', desc: 'Archive page links. Shows the first and last page plus two on each side of the current one. Shown on page 3 of 9.', example: '<Pagination currentPage={3} totalPages={9} baseUrl="/home-security-systems/" />', stage: 'article' },
+      { name: 'Footer', file: 'src/components/Footer.astro', usage: 'PageLayout · quiz pages', desc: 'Site footer.', example: '<Footer />', stage: 'bleed' },
+    ],
+  },
+];
+
+const total = groups.reduce((n, g) => n + g.items.length, 0);
+const faqItems = [
+  { question: 'Does Vivint require a contract?', answer: 'Yes, unless you pay for the equipment up front. Financed equipment comes with a 42 or 60 month contract.' },
+  { question: 'Can I install Cove myself?', answer: 'Yes. Cove ships preprogrammed and most homes are set up in under an hour.' },
+];
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Component Gallery</title>
+  </head>
+  <body class="gx">
+    <header class="gx-top">
+      <div class="gx-top__inner">
+        <div>
+          <p class="gx-eyebrow">Internal page · src/pages/component-gallery.astro</p>
+          <h1 class="gx-h1">SecureLiving Components</h1>
+          <p class="gx-lede">Every component rendered live from its Astro source, with company data from the yaml files. Edit a component and this page updates.</p>
+        </div>
+        <div class="gx-stats">
+          <div class="gx-stat"><strong>{total}</strong><span>components</span></div>
+        </div>
+      </div>
+    </header>
+
+    <div class="gx-wrap">
+      <div class="gx-layout">
+        <nav class="gx-nav" aria-label="Components">
+          {groups.map((g) => (
+            <div class="gx-nav__group">
+              <span class="gx-nav__label">{g.title}</span>
+              {g.items.map((i) => <a href={`#${i.name}`}>{i.name}</a>)}
+            </div>
+          ))}
+        </nav>
+
+        <main class="gx-main">
+          {groups.map((g) => (
+            <section class="gx-group">
+              <div class="gx-group__head">
+                <h2 class="gx-h2">{g.title}</h2>
+                <p class="gx-group__note">{g.note}</p>
+              </div>
+
+              {g.items.map((i) => (
+                <article class="gx-item" id={i.name}>
+                  <div class="gx-meta">
+                    <div class="gx-meta__title">
+                      <h3 class="gx-h3">{i.name}</h3>
+                      <span class="gx-usage">{i.usage}</span>
+                    </div>
+                    <p class="gx-desc">{i.desc}</p>
+                    <div class="gx-meta__code">
+                      <code class="gx-file">{i.file}</code>
+                      <code class="gx-example">{i.example}</code>
+                    </div>
+                  </div>
+                  <div class={`gx-stage gx-stage--${i.stage}`}>
+                    <div class="gx-stage__inner">
+                      {i.name === 'CompanyCard' && (
+                        <>
+                          <CompanyCard company="vivint" />
+                          <CompanyCard company="cove" />
+                          <CompanyCard company="adt" />
+                        </>
+                      )}
+                      {i.name === 'ArticlePromoBox' && <ArticlePromoBox company="vivint" />}
+                      {i.name === 'CompanyRating' && <CompanyRating company="vivint" />}
+                      {i.name === 'ProsCons' && <ProsCons company="cove" />}
+                      {i.name === 'PromoLine' && (
+                        <>
+                          <PromoLine company="adt" />
+                          <PromoLine company="vivint" />
+                        </>
+                      )}
+                      {i.name === 'AwardBadge' && (
+                        <div class="gx-variant__sizes">
+                          <AwardBadge size={160} />
+                          <AwardBadge size={96} />
+                          <AwardBadge size={56} />
+                          <div class="gx-variant__context">
+                            <AwardBadge size={50} decorative />
+                            <div class="company-card__award-text">
+                              <span class="company-card__award-title">2026 Editors’ Choice</span>
+                              <span class="company-card__award-name">Best Smart Home Security System</span>
+                            </div>
+                          </div>
+                        </div>
+                      )}
+                      {i.name === 'PromoTag' && <PromoTag text="Free installation + 1 month free" />}
+                      {i.name === 'StarRating' && (
+                        <>
+                          <StarRating rating={5} id="gallery-5" />
+                          <StarRating rating={4.5} id="gallery-45" />
+                          <StarRating rating={3.8} id="gallery-38" />
+                        </>
+                      )}
+                      {i.name === 'Admonition' && (
+                        <Admonition>Professional installation is recommended if you rent or your walls are plaster.</Admonition>
+                      )}
+                      {i.name === 'FAQ' && <FAQ items={faqItems} />}
+                      {i.name === 'Header' && <Header />}
+                      {i.name === 'Pagination' && <Pagination currentPage={3} totalPages={9} baseUrl="/home-security-systems/" />}
+                      {i.name === 'Footer' && <Footer />}
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </section>
+          ))}
+        </main>
+      </div>
+    </div>
+  </body>
+</html>
+
+<style is:global>
+  body.gx {
+    --gx-bg: #f4f7fa;
+    --gx-surface: #ffffff;
+    --gx-ink: #14202b;
+    --gx-muted: #5b6876;
+    --gx-line: #dde4ea;
+    --gx-accent: var(--primary-700);
+    --gx-accent-soft: var(--primary-50);
+    --gx-code-bg: #eef2f6;
+    --gx-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+    background: var(--gx-bg);
+    color: var(--gx-ink);
+  }
+
+  .gx-top { background: var(--gx-surface); border-bottom: 1px solid var(--gx-line); }
+  .gx-top__inner, .gx-wrap { max-width: 1240px; margin: 0 auto; padding-inline: 16px; }
+  .gx-top__inner { padding-block: 2.8rem 2.4rem; display: flex; flex-wrap: wrap; gap: 1.2rem 3rem; align-items: end; justify-content: space-between; }
+  .gx-eyebrow { font-size: 1.2rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--gx-accent); margin: 0 0 .8rem; }
+  .gx-h1 { font-size: 3.4rem; line-height: 1.1; font-weight: 700; margin: 0; }
+  .gx-lede { font-size: 1.6rem; line-height: 1.5; color: var(--gx-muted); margin: .8rem 0 0; max-width: 60ch; }
+  .gx-stat strong { display: block; font-size: 2.6rem; line-height: 1; }
+  .gx-stat span { font-size: 1.3rem; color: var(--gx-muted); }
+
+  .gx-layout { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 3.2rem; padding-block: 3.2rem 6rem; }
+  .gx-nav { position: sticky; top: 2rem; align-self: start; display: flex; flex-direction: column; gap: 2rem; }
+  .gx-nav__group { display: flex; flex-direction: column; gap: .2rem; }
+  .gx-nav__label { font-size: 1.15rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; color: var(--gx-muted); margin-bottom: .4rem; }
+  .gx-nav a { font-size: 1.45rem; color: var(--gx-ink); text-decoration: none; padding: .45rem .8rem; border-radius: 6px; }
+  .gx-nav a:hover { background: var(--gx-accent-soft); color: var(--gx-accent); }
+
+  .gx-main { display: flex; flex-direction: column; gap: 4.8rem; min-width: 0; }
+  .gx-group { display: flex; flex-direction: column; gap: 2rem; }
+  .gx-group__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem 1.6rem; border-bottom: 2px solid var(--gx-ink); padding-bottom: .8rem; }
+  .gx-h2 { font-size: 2.2rem; line-height: 1.2; margin: 0; }
+  .gx-group__note { font-size: 1.4rem; color: var(--gx-muted); margin: 0; }
+
+  .gx-item { background: var(--gx-surface); border: 1px solid var(--gx-line); border-radius: 10px; overflow: hidden; scroll-margin-top: 2rem; }
+  .gx-meta { padding: 1.8rem 2rem 1.6rem; display: flex; flex-direction: column; gap: .8rem; border-bottom: 1px solid var(--gx-line); }
+  .gx-meta__title { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.2rem; }
+  .gx-h3 { font-family: var(--gx-mono); font-size: 1.9rem; font-weight: 600; margin: 0; }
+  .gx-usage { font-size: 1.25rem; font-weight: 500; color: var(--gx-accent); background: var(--gx-accent-soft); padding: .3rem .9rem; border-radius: 99px; }
+  .gx-desc { font-size: 1.5rem; line-height: 1.5; color: var(--gx-muted); margin: 0; max-width: 72ch; }
+  .gx-meta__code { display: flex; flex-wrap: wrap; gap: .6rem; }
+  .gx-file, .gx-example { font-family: var(--gx-mono); font-size: 1.25rem; padding: .3rem .7rem; border-radius: 5px; overflow-wrap: anywhere; }
+  .gx-file { color: var(--gx-muted); border: 1px solid var(--gx-line); }
+  .gx-example { background: var(--gx-code-bg); }
+
+  .gx-stage {
+    padding: 2.8rem 2.4rem;
+    background-color: #fbfcfd;
+    background-image: radial-gradient(circle, #e3e9ef 1px, transparent 1px);
+    background-size: 16px 16px;
+    overflow-x: auto;
+  }
+  .gx-stage__inner { margin: 0 auto; }
+  .gx-stage--article .gx-stage__inner { max-width: 760px; }
+  .gx-stage--wide .gx-stage__inner { max-width: 880px; display: flex; flex-direction: column; gap: 2.4rem; }
+  .gx-stage--sidebar .gx-stage__inner { max-width: 340px; }
+  .gx-stage--row .gx-stage__inner { display: flex; flex-wrap: wrap; gap: 2.4rem 4rem; justify-content: center; }
+  .gx-stage--bleed { padding: 0; background: var(--gx-surface); }
+  .gx-variant__sizes { display: flex; flex-wrap: wrap; align-items: center; gap: 2.4rem 3.2rem; }
+  .gx-variant__context { display: flex; align-items: center; gap: var(--space-2); background: var(--gx-surface); border: 1px solid var(--gx-line); border-radius: 8px; padding: 1.2rem 1.6rem; }
+  .gx-stage--bleed .site-header { position: relative; top: auto; }
+
+  @media (max-width: 860px) {
+    .gx-layout { grid-template-columns: minmax(0, 1fr); }
+    .gx-nav { position: static; flex-direction: row; flex-wrap: wrap; gap: 1.2rem 2rem; }
+    .gx-nav__group { flex-direction: row; flex-wrap: wrap; align-items: center; }
+    .gx-nav__label { width: 100%; }
+    .gx-stage { padding: 2rem 1.4rem; }
+  }
+</style>

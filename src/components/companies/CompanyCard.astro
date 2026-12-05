@@ -2,43 +2,39 @@
 /**
  * @component CompanyCard
  * @description Displays a security company card with logo, star rating,
- *   promo banner, pros list, and action buttons.
+ *   promo tag on the card's upper left edge, pros list, and action buttons.
  * @example <CompanyCard company="vivint" />
- * @example <CompanyCard company="vivint" rank={1} />
  * @props
  *   company: string — slug matching a companies collection entry (required)
- *   rank?: number — optional rank number to display in the top bar
+ *   rank?: number — accepted but not currently displayed (the top bar that showed it was removed)
  */
 import { getEntry } from 'astro:content';
 import { Image } from 'astro:assets';
 import PromoTag from '../PromoTag.astro';
 import StarRating from '../StarRating.astro';
+import AwardBadge from '../AwardBadge.astro';
+import { AWARD_YEAR, AWARD_LABEL } from '../../lib/awards';
 
 interface Props {
   company: string;
   rank?: number;
 }
 
-const { company, rank } = Astro.props;
+const { company } = Astro.props;
 const entry = await getEntry('companies', company);
 if (!entry) throw new Error(`Company "${company}" not found in companies collection`);
-const { name, phone, phoneUnformatted, website, rating, logo, pros, promo } = entry.data;
+const { name, phone, phoneUnformatted, website, rating, logo, pros, promo, award } = entry.data;
 
 const telHref = `tel:${phoneUnformatted || phone.replace(/[^0-9+]/g, '')}`;
 ---
 
 <a href={website} style="text-decoration: none;" target="_blank" rel="noopener noreferrer" >
-    <div style="display: flex; justify-content: flex-end;">
-      {promo && <PromoTag text={promo} />}
-    </div>
-    <div class="company-card">
-    {(promo || rank) && (
-      <div class="company-card__topbar">
-        {rank && <span class="company-card__rank">#{rank}</span>}
-        {promo && <span class="company-card__banner">{promo}</span>}
+    {promo && (
+      <div class="company-card__promo">
+        <PromoTag text={promo} />
       </div>
     )}
-
+    <div class="company-card">
     <div class="company-card__body">
       <div class="company-card__logo-col">
         <div class="company-card__logo">
@@ -50,6 +46,15 @@ const telHref = `tel:${phoneUnformatted || phone.replace(/[^0-9+]/g, '')}`;
       </div>
 
       <div class="company-card__info">
+        {award && (
+          <div class="company-card__award">
+            <AwardBadge size={50} decorative />
+            <div class="company-card__award-text">
+              <span class="company-card__award-title">{AWARD_YEAR} {AWARD_LABEL}</span>
+              <span class="company-card__award-name">{award}</span>
+            </div>
+          </div>
+        )}
 
         <ul class="company-card__features">
           {pros.slice(0, 3).map((pro) => (
@@ -65,13 +70,16 @@ const telHref = `tel:${phoneUnformatted || phone.replace(/[^0-9+]/g, '')}`;
       </div>
 
       <div class="company-card__actions">
-        <span class="btn">
-          See Packages
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="5" y1="12" x2="19" y2="12"/>
-            <polyline points="12 5 19 12 12 19"/>
-          </svg>
-        </span>
+        <div class="company-card__cta">
+          <span class="btn">
+            See Packages
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"/>
+              <polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </span>
+          <span class="company-card__cta-sub">On {name}'s website</span>
+        </div>
         {phone && (
           <span class="company-card__phone" onclick={`event.preventDefault(); event.stopPropagation(); window.location.href='${telHref}';`}>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">

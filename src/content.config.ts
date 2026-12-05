@@ -39,6 +39,9 @@ const companies = defineCollection({
     }),
     logo: image(),
     promo: z.string().optional(),
+    // Editors' Choice award line, e.g. "Best Overall Home Security System".
+    // Leave it out and the card shows no badge.
+    award: z.string().optional(),
 
     // Overview
     installType: z.enum(['professional', 'diy', 'both']),
