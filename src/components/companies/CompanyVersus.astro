@@ -1,0 +1,128 @@
+---
+/**
+ * @component CompanyVersus
+ * @description Two CompanyPickCards side by side inside one box, with a divider and a VS
+ *   circle between them. For "X vs Y" articles.
+ * @usage Near the top of a vs article. Stacks on small screens with the VS circle between.
+ * @example
+ *   <CompanyVersus
+ *     left={{ company: "vivint", label: "Best Smart Home" }}
+ *     right={{ company: "adt", label: "Best Professional Install" }}
+ *   />
+ * @props
+ *   left: { company: string; label?: string; tone?: PickTone } — tone defaults to "primary" (blue)
+ *   right: { company: string; label?: string; tone?: PickTone } — tone defaults to "secondary" (navy)
+ */
+import CompanyPickCard, { type PickTone } from './CompanyPickCard.astro';
+
+interface Side {
+  company: string;
+  label?: string;
+  tone?: PickTone;
+}
+
+interface Props {
+  left: Side;
+  right: Side;
+}
+
+const { left, right } = Astro.props;
+---
+
+<div class="versus">
+  <div class="versus__side">
+    <CompanyPickCard company={left.company} label={left.label} tone={left.tone ?? 'primary'} flat />
+  </div>
+
+  <div class="versus__badge" aria-hidden="true"><span>VS</span></div>
+
+  <div class="versus__side">
+    <CompanyPickCard company={right.company} label={right.label} tone={right.tone ?? 'secondary'} flat />
+  </div>
+</div>
+
+<style>
+  .versus {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-md);
+    background: var(--white);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+    margin: var(--space-6) 0;
+  }
+
+  /* Each side passes the shared rows through to its card so both cards line up */
+  .versus__side {
+    min-width: 0;
+    display: grid;
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+  }
+
+  /* Divider between the two cards */
+  .versus__side + .versus__badge + .versus__side {
+    border-left: 1px solid var(--gray-200);
+  }
+
+  /* VS circle on the divider, level with the logos where there's open space beside it
+     (lower down it would overlap the full-width buttons) */
+  .versus__badge {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--primary-950);
+    border: 3px solid var(--white);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  }
+
+  .versus__badge span {
+    color: var(--white);
+    font-size: var(--text-lg);
+    font-weight: 800;
+    font-style: italic;
+    letter-spacing: -0.02em;
+  }
+
+  /* Stacked: divider runs across and the VS circle sits on it */
+  @media only screen and (max-width: 768px) {
+    .versus {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .versus__side,
+    .versus__side :global(.pick-card) {
+      grid-row: auto;
+      grid-template-rows: none;
+    }
+
+    /* Room under the first card and above the second so the circle doesn't cover text */
+    .versus__side:first-child {
+      padding-bottom: var(--space-5);
+    }
+
+    .versus__side + .versus__badge + .versus__side {
+      border-left: none;
+      border-top: 1px solid var(--gray-200);
+      padding-top: var(--space-6);
+    }
+
+    .versus__badge {
+      position: relative;
+      top: auto;
+      left: auto;
+      transform: none;
+      justify-self: center;
+      margin: 0 0 -28px;
+    }
+  }
+</style>

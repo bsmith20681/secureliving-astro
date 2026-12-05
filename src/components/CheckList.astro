@@ -1,0 +1,53 @@
+---
+/**
+ * @component CheckList
+ * @description List with a green check icon in front of each item.
+ * @usage Used by CompanySpotlight and CompanyPickCard for a company's top pros.
+ * @example <CheckList items={["Month-to-month contract", "Professional installation"]} />
+ * @props
+ *   items: string[] — list items (required)
+ */
+interface Props {
+  items: string[];
+}
+
+const { items } = Astro.props;
+---
+
+<ul class="check-list">
+  {items.map((item) => (
+    <li>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+        <polyline points="22 4 12 14.01 9 11.01" />
+      </svg>
+      <span>{item}</span>
+    </li>
+  ))}
+</ul>
+
+<style>
+  .check-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .check-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-1-5);
+    margin: 0;
+    font-size: var(--text-sm);
+    line-height: 1.45;
+    color: var(--gray-700);
+  }
+
+  .check-list svg {
+    flex-shrink: 0;
+    margin-top: 0.1em;
+  }
+</style>
