@@ -11,6 +11,7 @@ rating:
   customerService: 4
 logo: "../../assets/logos/cove-logo.png"
 promo: "70% OFF + Free Indoor Camera"
+award: "Best DIY Security System"
 
 # ── Overview ──────────────────────────────────────────────
 installType: "diy" # options: professional | diy | both

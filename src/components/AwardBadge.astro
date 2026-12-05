@@ -1,0 +1,144 @@
+---
+/**
+ * @component AwardBadge
+ * @description Shield-shaped award badge drawn in SVG: a navy shield with a wide light blue
+ *   ribbon across the middle carrying the award label on two lines.
+ * @usage Show next to a company that won an award, in cards, sidebars, and top picks.
+ *   Put the year in the text beside it (see CompanyCard); the badge itself has no year.
+ * @example <AwardBadge />
+ * @example <AwardBadge size={50} decorative />
+ * @props
+ *   label?: string — ribbon text (default AWARD_LABEL, "Editors’ Choice"); split across two lines
+ *   size?: number — rendered width in px; height follows the shape (default 120)
+ *   decorative?: boolean — hide from screen readers when the same text is shown next to it
+ *   class?: string — extra class for the svg element
+ */
+import { AWARD_YEAR, AWARD_LABEL } from '../lib/awards';
+
+interface Props {
+  label?: string;
+  size?: number;
+  decorative?: boolean;
+  class?: string;
+}
+
+const { label = AWARD_LABEL, size = 120, decorative = false, class: className } = Astro.props;
+
+// Split the label into two lines as evenly as possible ("EDITORS’" / "CHOICE").
+const words = label.toUpperCase().split(/\s+/).filter(Boolean);
+let lines: string[] = [words.join(' ')];
+if (words.length > 1) {
+  let best = Infinity;
+  for (let i = 1; i < words.length; i++) {
+    const a = words.slice(0, i).join(' ');
+    const b = words.slice(i).join(' ');
+    const longest = Math.max(a.length, b.length);
+    if (longest < best) {
+      best = longest;
+      lines = [a, b];
+    }
+  }
+}
+
+// Size the text so the longest line fits the ribbon (about 148 units of usable width).
+const longest = Math.max(...lines.map((l) => l.length));
+const fontSize = Math.min(30, 148 / (longest * 0.62));
+const capHeight = fontSize * 0.72;
+const lineGap = fontSize * 0.27;
+
+// Ribbon band: y 56–120, centered on y 88.
+const ribbonCenter = 88;
+const blockHeight = lines.length * capHeight + (lines.length - 1) * lineGap;
+const firstBaseline = ribbonCenter - blockHeight / 2 + capHeight;
+const baselines = lines.map((_, i) => firstBaseline + i * (capHeight + lineGap));
+
+// Gradient ids must be unique when several badges are on one page.
+const uid = Math.random().toString(36).slice(2, 8);
+const ids = {
+  rim: `award-rim-${uid}`,
+  face: `award-face-${uid}`,
+  ribbon: `award-ribbon-${uid}`,
+};
+
+// viewBox is 200 x 180, so height = width * 0.9
+const height = Math.round(size * 0.9);
+---
+
+<svg
+  class:list={['award-badge', className]}
+  width={size}
+  height={height}
+  viewBox="0 0 200 180"
+  role={decorative ? undefined : 'img'}
+  aria-label={decorative ? undefined : `${AWARD_YEAR} ${label}`}
+  aria-hidden={decorative ? 'true' : undefined}
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <defs>
+    <!-- Light blue rim, a little brighter at the top -->
+    <linearGradient id={ids.rim} x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" class="award-badge__stop--500" />
+      <stop offset="100%" class="award-badge__stop--600" />
+    </linearGradient>
+    <!-- Navy face split down the middle: darker left, lighter right -->
+    <linearGradient id={ids.face} x1="0" y1="0" x2="1" y2="0">
+      <stop offset="50%" class="award-badge__stop--950" />
+      <stop offset="50%" class="award-badge__stop--900" />
+    </linearGradient>
+    <linearGradient id={ids.ribbon} x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" class="award-badge__stop--500" />
+      <stop offset="100%" class="award-badge__stop--600" />
+    </linearGradient>
+  </defs>
+
+  <!-- Shield: rim, white border, navy face -->
+  <path
+    d="M100 4 L186 30 L186 92 C186 132 148 158 100 176 C52 158 14 132 14 92 L14 30 Z"
+    fill={`url(#${ids.rim})`}
+  />
+  <path
+    d="M100 12.5 L178 36 L178 92 C178 127 143 150 100 167 C57 150 22 127 22 92 L22 36 Z"
+    class="award-badge__white"
+  />
+  <path
+    d="M100 18.5 L172.5 40 L172.5 92 C172.5 124 140 146 100 161 C60 146 27.5 124 27.5 92 L27.5 40 Z"
+    fill={`url(#${ids.face})`}
+  />
+
+  <!-- Ribbon: folded tails behind, wide band in front -->
+  <polygon points="4,60 26,60 26,128 4,128 14,94" class="award-badge__tail" />
+  <polygon points="196,60 174,60 174,128 196,128 186,94" class="award-badge__tail" />
+  <polygon points="26,128 33,120 33,128" class="award-badge__fold" />
+  <polygon points="174,128 167,120 167,128" class="award-badge__fold" />
+  <rect x="20" y="56" width="160" height="64" fill={`url(#${ids.ribbon})`} />
+
+  <text
+    text-anchor="middle"
+    class="award-badge__white"
+    font-family="'Mona Sans', system-ui, sans-serif"
+    font-size={fontSize.toFixed(1)}
+    font-weight="800"
+  >
+    {lines.map((line, i) => (
+      <tspan x="100" y={baselines[i].toFixed(1)}>{line}</tspan>
+    ))}
+  </text>
+</svg>
+
+<style>
+  .award-badge {
+    display: block;
+    flex-shrink: 0;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Colors come from the tokens in src/styles/style.css */
+  .award-badge__stop--500 { stop-color: var(--primary-500); }
+  .award-badge__stop--600 { stop-color: var(--primary-600); }
+  .award-badge__stop--900 { stop-color: var(--primary-900); }
+  .award-badge__stop--950 { stop-color: var(--primary-950); }
+  .award-badge__tail { fill: var(--primary-700); }
+  .award-badge__fold { fill: var(--primary-900); }
+  .award-badge__white { fill: var(--white); }
+</style>
