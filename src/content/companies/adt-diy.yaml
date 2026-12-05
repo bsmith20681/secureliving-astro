@@ -12,6 +12,7 @@ rating:
   customerService: 4
 logo: "../../assets/logos/adt-logo.png"
 promo: "Nest Doorbell Camera + Full Security at No Cost"
+award: "Best DIY with Home Automation"
 
 # ── Overview ──────────────────────────────────────────────
 installType: "diy" # options: professional | diy | both

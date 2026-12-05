@@ -11,6 +11,7 @@ rating:
   customerService: 4
 logo: "../../assets/logos/simplisafe-logo.png"
 promo: "20% OFF Equipment + Free Indoor Camera"
+award: "Best Remote Monitoring"
 
 # ── Overview ──────────────────────────────────────────────
 installType: "diy" # options: professional | diy | both

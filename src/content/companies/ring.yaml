@@ -11,6 +11,7 @@ rating:
   customerService: 3.5
 logo: "../../assets/logos/ring-logo.png"
 promo: "Save $150 on Whole Home Enhanced Kit"
+award: "Best for Existing Ring Users"
 
 # ── Overview ──────────────────────────────────────────────
 installType: "diy" # options: professional | diy | both

@@ -12,6 +12,7 @@ rating:
   customerService: 4
 logo: "../../assets/logos/adt-logo.png"
 promo: "Nest Doorbell Camera + Full Security at No Cost"
+award: "Best Professionally Installed System"
 
 # ── Overview ──────────────────────────────────────────────
 installType: "professional" # options: professional | diy | both
