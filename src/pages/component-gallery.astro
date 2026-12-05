@@ -12,9 +12,11 @@ import Pagination from '../components/Pagination.astro';
 import Admonition from '../components/Admonition.astro';
 import FAQ from '../components/FAQ.astro';
 import AwardBadge from '../components/AwardBadge.astro';
+import AwardLine from '../components/AwardLine.astro';
 import PromoTag from '../components/PromoTag.astro';
 import StarRating from '../components/StarRating.astro';
 import CompanyCard from '../components/companies/CompanyCard.astro';
+import CompanySpotlight from '../components/companies/CompanySpotlight.astro';
 import CompanyRating from '../components/companies/CompanyRating.astro';
 import ArticlePromoBox from '../components/companies/ArticlePromoBox.astro';
 import PromoLine from '../components/companies/PromoLine.astro';
@@ -26,6 +28,7 @@ const groups = [
     note: 'Pull their data from src/content/companies/*.yaml by slug.',
     items: [
       { name: 'CompanyCard', file: 'src/components/companies/CompanyCard.astro', usage: '25 uses in articles · quiz thank-you page', desc: 'Horizontal card with logo, star rating, promo tag, pros list, and call and website buttons.', example: '<CompanyCard company="vivint" />', stage: 'wide' },
+      { name: 'CompanySpotlight', file: 'src/components/companies/CompanySpotlight.astro', usage: 'New · not used yet', desc: 'Featured card for one company on its own in an article. Optional tagline strip, then logo, rating, and button on the left; award, promo, and top pros on the right. Shown with a tagline (Vivint) and without one (ADT, no award).', example: '<CompanySpotlight company="vivint" tagline="Smart Home Security Done Right" />', stage: 'wide' },
       { name: 'ArticlePromoBox', file: 'src/components/companies/ArticlePromoBox.astro', usage: 'ArticleLayout sidebar', desc: 'Sidebar card with logo, star rating, CTA button, phone link, promo tag, and top pros.', example: '<ArticlePromoBox company="vivint" />', stage: 'sidebar' },
       { name: 'CompanyRating', file: 'src/components/companies/CompanyRating.astro', usage: '6 uses in articles', desc: 'SecureScore breakdown: donut chart for the overall score and a bar for each rating category.', example: '<CompanyRating company="vivint" />', stage: 'article' },
       { name: 'ProsCons', file: 'src/components/companies/ProsCons.astro', usage: '32 uses in articles', desc: 'Side-by-side pros and cons with check and minus icons. Reads the company yaml or takes custom lists.', example: '<ProsCons company="cove" />', stage: 'article' },
@@ -37,6 +40,7 @@ const groups = [
     note: 'Small parts used inside the company components and directly in articles.',
     items: [
       { name: 'AwardBadge', file: 'src/components/AwardBadge.astro', usage: 'CompanyCard', desc: 'SVG shield with a two-line Editors’ Choice ribbon. The year goes in the text beside it. Shown at 160, 96, 56, and 50 px (the size used in CompanyCard).', example: '<AwardBadge size={50} decorative />', stage: 'row' },
+      { name: 'AwardLine', file: 'src/components/AwardLine.astro', usage: 'Inside CompanyCard, CompanySpotlight', desc: 'AwardBadge with “2026 Editors’ Choice” and the company’s award beside it. The year comes from src/lib/awards.ts.', example: '<AwardLine award="Best DIY Security System" />', stage: 'article' },
       { name: 'PromoTag', file: 'src/components/PromoTag.astro', usage: 'Inside CompanyCard, ArticlePromoBox', desc: 'Inline tag with a tag icon and dashed top border for a promotion.', example: '<PromoTag text="Free installation + 1 month free" />', stage: 'article' },
       { name: 'StarRating', file: 'src/components/StarRating.astro', usage: 'Inside CompanyCard, ArticlePromoBox', desc: 'Five stars with full, half, and empty states, plus the numeric score. Shown at 5, 4.5, and 3.8.', example: '<StarRating rating={4.5} id="vivint-card" />', stage: 'row' },
       { name: 'Admonition', file: 'src/components/Admonition.astro', usage: '53 uses in articles', desc: 'Callout box with an info icon and a left accent border.', example: '<Admonition>…</Admonition>', stage: 'article' },
@@ -123,6 +127,12 @@ const faqItems = [
                           <CompanyCard company="adt" />
                         </>
                       )}
+                      {i.name === 'CompanySpotlight' && (
+                        <>
+                          <CompanySpotlight company="vivint" tagline="Smart Home Security Done Right" />
+                          <CompanySpotlight company="adt" />
+                        </>
+                      )}
                       {i.name === 'ArticlePromoBox' && <ArticlePromoBox company="vivint" />}
                       {i.name === 'CompanyRating' && <CompanyRating company="vivint" />}
                       {i.name === 'ProsCons' && <ProsCons company="cove" />}
@@ -138,14 +148,11 @@ const faqItems = [
                           <AwardBadge size={96} />
                           <AwardBadge size={56} />
                           <div class="gx-variant__context">
-                            <AwardBadge size={50} decorative />
-                            <div class="company-card__award-text">
-                              <span class="company-card__award-title">2026 Editors’ Choice</span>
-                              <span class="company-card__award-name">Best Smart Home Security System</span>
-                            </div>
+                            <AwardLine award="Best Smart Home Security System" />
                           </div>
                         </div>
                       )}
+                      {i.name === 'AwardLine' && <AwardLine award="Best DIY Security System" />}
                       {i.name === 'PromoTag' && <PromoTag text="Free installation + 1 month free" />}
                       {i.name === 'StarRating' && (
                         <>

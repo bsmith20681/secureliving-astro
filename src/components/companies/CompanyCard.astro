@@ -12,8 +12,7 @@ import { getEntry } from 'astro:content';
 import { Image } from 'astro:assets';
 import PromoTag from '../PromoTag.astro';
 import StarRating from '../StarRating.astro';
-import AwardBadge from '../AwardBadge.astro';
-import { AWARD_YEAR, AWARD_LABEL } from '../../lib/awards';
+import AwardLine from '../AwardLine.astro';
 
 interface Props {
   company: string;
@@ -46,15 +45,7 @@ const telHref = `tel:${phoneUnformatted || phone.replace(/[^0-9+]/g, '')}`;
       </div>
 
       <div class="company-card__info">
-        {award && (
-          <div class="company-card__award">
-            <AwardBadge size={50} decorative />
-            <div class="company-card__award-text">
-              <span class="company-card__award-title">{AWARD_YEAR} {AWARD_LABEL}</span>
-              <span class="company-card__award-name">{award}</span>
-            </div>
-          </div>
-        )}
+        {award && <AwardLine award={award} class="company-card__award" />}
 
         <ul class="company-card__features">
           {pros.slice(0, 3).map((pro) => (
