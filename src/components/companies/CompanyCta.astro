@@ -1,0 +1,87 @@
+---
+/**
+ * @component CompanyCta
+ * @description The call-to-action block: "See Packages" button, "On {name}'s website" under it,
+ *   and an outlined "Call (xxx) xxx-xxxx" button when the company has a phone number.
+ * @usage Used by CompanySpotlight and CompanyPickCard. Fills the width of its parent.
+ * @example <CompanyCta name="Vivint" website="https://…" phone="(833) 606-2573" />
+ * @props
+ *   name: string — company name for the caption (required)
+ *   website: string — affiliate link (required)
+ *   phone?: string — shown on the call button; leave empty to hide it
+ *   phoneUnformatted?: string — digits for the tel: link (built from `phone` if missing)
+ */
+interface Props {
+  name: string;
+  website: string;
+  phone?: string;
+  phoneUnformatted?: string;
+}
+
+const { name, website, phone, phoneUnformatted } = Astro.props;
+
+// Phone button only shows when the company yaml has a number (some have phone: "").
+const telHref = phone ? `tel:${phoneUnformatted || phone.replace(/[^0-9+]/g, '')}` : null;
+---
+
+<div class="company-cta">
+  <a href={website} target="_blank" rel="noopener noreferrer" class="btn company-cta__btn">
+    See Packages
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <line x1="5" y1="12" x2="19" y2="12" />
+      <polyline points="12 5 19 12 12 19" />
+    </svg>
+  </a>
+  <span class="company-cta__sub">On {name}'s website</span>
+  {telHref && (
+    <a href={telHref} class="company-cta__phone">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+      </svg>
+      Call {phone}
+    </a>
+  )}
+</div>
+
+<style>
+  .company-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-1-5);
+    width: 100%;
+  }
+
+  .company-cta__btn {
+    gap: var(--space-2);
+  }
+
+  .company-cta__sub {
+    text-align: center;
+    font-size: var(--text-xs);
+    color: var(--gray-500);
+  }
+
+  /* Outlined phone button, same height as See Packages */
+  .company-cta__phone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-1-5);
+    margin-top: var(--space-2);
+    padding: calc(var(--space-3) - 1px) var(--space-4);
+    border: 2px solid var(--primary-600);
+    border-radius: var(--radius-sm);
+    color: var(--primary-600);
+    font-size: var(--text-base);
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+
+  .company-cta__phone:hover {
+    background: var(--primary-50);
+    color: var(--primary-700);
+  }
+</style>

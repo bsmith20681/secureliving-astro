@@ -17,6 +17,11 @@ import PromoTag from '../components/PromoTag.astro';
 import StarRating from '../components/StarRating.astro';
 import CompanyCard from '../components/companies/CompanyCard.astro';
 import CompanySpotlight from '../components/companies/CompanySpotlight.astro';
+import CompanyPickCard from '../components/companies/CompanyPickCard.astro';
+import TopPicks from '../components/companies/TopPicks.astro';
+import CompanyVersus from '../components/companies/CompanyVersus.astro';
+import CompanyCta from '../components/companies/CompanyCta.astro';
+import CheckList from '../components/CheckList.astro';
 import CompanyRating from '../components/companies/CompanyRating.astro';
 import ArticlePromoBox from '../components/companies/ArticlePromoBox.astro';
 import PromoLine from '../components/companies/PromoLine.astro';
@@ -29,6 +34,10 @@ const groups = [
     items: [
       { name: 'CompanyCard', file: 'src/components/companies/CompanyCard.astro', usage: '25 uses in articles · quiz thank-you page', desc: 'Horizontal card with logo, star rating, promo tag, pros list, and call and website buttons.', example: '<CompanyCard company="vivint" />', stage: 'wide' },
       { name: 'CompanySpotlight', file: 'src/components/companies/CompanySpotlight.astro', usage: 'New · not used yet', desc: 'Featured card for one company on its own in an article. Optional tagline strip, then logo, rating, and button on the left; award, promo, and top pros on the right. Shown with a tagline (Vivint) and without one (ADT, no award).', example: '<CompanySpotlight company="vivint" tagline="Smart Home Security Done Right" />', stage: 'wide' },
+      { name: 'CompanyPickCard', file: 'src/components/companies/CompanyPickCard.astro', usage: 'Inside TopPicks, CompanyVersus', desc: 'Vertical card: label banner, award, logo, editorial rating, buttons, promo, and top pros. Banner tones: primary (blue), secondary (navy), muted (gray).', example: '<CompanyPickCard company="vivint" label="Best Overall" />', stage: 'row' },
+      { name: 'TopPicks', file: 'src/components/companies/TopPicks.astro', usage: 'New · not used yet', desc: 'A row of CompanyPickCards for best-of articles. The first card gets the blue banner, the rest gray. Stacks on small screens.', example: '<TopPicks picks={[{ company: "vivint", label: "Best Overall" }, …]} />', stage: 'wide' },
+      { name: 'CompanyVersus', file: 'src/components/companies/CompanyVersus.astro', usage: 'New · not used yet', desc: 'Two CompanyPickCards in one box with a VS circle on the divider, for X vs Y articles. Left banner blue, right navy.', example: '<CompanyVersus left={{ company: "vivint", label: "…" }} right={{ company: "adt", label: "…" }} />', stage: 'wide' },
+      { name: 'CompanyCta', file: 'src/components/companies/CompanyCta.astro', usage: 'Inside CompanySpotlight, CompanyPickCard', desc: 'See Packages button, the website caption, and a Call button when the company has a phone number.', example: '<CompanyCta name="Vivint" website="…" phone="(833) 606-2573" />', stage: 'sidebar' },
       { name: 'ArticlePromoBox', file: 'src/components/companies/ArticlePromoBox.astro', usage: 'ArticleLayout sidebar', desc: 'Sidebar card with logo, star rating, CTA button, phone link, promo tag, and top pros.', example: '<ArticlePromoBox company="vivint" />', stage: 'sidebar' },
       { name: 'CompanyRating', file: 'src/components/companies/CompanyRating.astro', usage: '6 uses in articles', desc: 'SecureScore breakdown: donut chart for the overall score and a bar for each rating category.', example: '<CompanyRating company="vivint" />', stage: 'article' },
       { name: 'ProsCons', file: 'src/components/companies/ProsCons.astro', usage: '32 uses in articles', desc: 'Side-by-side pros and cons with check and minus icons. Reads the company yaml or takes custom lists.', example: '<ProsCons company="cove" />', stage: 'article' },
@@ -41,6 +50,7 @@ const groups = [
     items: [
       { name: 'AwardBadge', file: 'src/components/AwardBadge.astro', usage: 'CompanyCard', desc: 'SVG shield with a two-line Editors’ Choice ribbon. The year goes in the text beside it. Shown at 160, 96, 56, and 50 px (the size used in CompanyCard).', example: '<AwardBadge size={50} decorative />', stage: 'row' },
       { name: 'AwardLine', file: 'src/components/AwardLine.astro', usage: 'Inside CompanyCard, CompanySpotlight', desc: 'AwardBadge with “2026 Editors’ Choice” and the company’s award beside it. The year comes from src/lib/awards.ts.', example: '<AwardLine award="Best DIY Security System" />', stage: 'article' },
+      { name: 'CheckList', file: 'src/components/CheckList.astro', usage: 'Inside CompanySpotlight, CompanyPickCard', desc: 'List with a green check in front of each item.', example: '<CheckList items={["…", "…"]} />', stage: 'article' },
       { name: 'PromoTag', file: 'src/components/PromoTag.astro', usage: 'Inside CompanyCard, ArticlePromoBox', desc: 'Inline tag with a tag icon and dashed top border for a promotion.', example: '<PromoTag text="Free installation + 1 month free" />', stage: 'article' },
       { name: 'StarRating', file: 'src/components/StarRating.astro', usage: 'Inside CompanyCard, ArticlePromoBox', desc: 'Five stars with full, half, and empty states, plus the numeric score. Shown at 5, 4.5, and 3.8.', example: '<StarRating rating={4.5} id="vivint-card" />', stage: 'row' },
       { name: 'Admonition', file: 'src/components/Admonition.astro', usage: '53 uses in articles', desc: 'Callout box with an info icon and a left accent border.', example: '<Admonition>…</Admonition>', stage: 'article' },
@@ -132,6 +142,34 @@ const faqItems = [
                           <CompanySpotlight company="vivint" tagline="Smart Home Security Done Right" />
                           <CompanySpotlight company="adt" />
                         </>
+                      )}
+                      {i.name === 'CompanyPickCard' && (
+                        <div class="gx-pick-row">
+                          <CompanyPickCard company="vivint" label="Best Overall" tone="primary" />
+                          <CompanyPickCard company="adt" label="Best Professional Install" tone="secondary" />
+                          <CompanyPickCard company="cove" label="Best DIY" tone="muted" />
+                        </div>
+                      )}
+                      {i.name === 'TopPicks' && (
+                        <TopPicks
+                          picks={[
+                            { company: 'vivint', label: 'Best Overall' },
+                            { company: 'cove', label: 'Best DIY' },
+                            { company: 'adt', label: 'Best Professional Install' },
+                          ]}
+                        />
+                      )}
+                      {i.name === 'CompanyVersus' && (
+                        <CompanyVersus
+                          left={{ company: 'vivint', label: 'Best Smart Home Security' }}
+                          right={{ company: 'adt', label: 'Best Professional Install' }}
+                        />
+                      )}
+                      {i.name === 'CompanyCta' && (
+                        <CompanyCta name="Vivint" website="https://www.vivint.com" phone="(833) 606-2573" phoneUnformatted="18336062573" />
+                      )}
+                      {i.name === 'CheckList' && (
+                        <CheckList items={['Month-to-month contract option', 'Professional Installation', 'Advanced Equipment & Feature Set']} />
                       )}
                       {i.name === 'ArticlePromoBox' && <ArticlePromoBox company="vivint" />}
                       {i.name === 'CompanyRating' && <CompanyRating company="vivint" />}
@@ -239,6 +277,7 @@ const faqItems = [
   .gx-stage--article .gx-stage__inner { max-width: 760px; }
   .gx-stage--wide .gx-stage__inner { max-width: 880px; display: flex; flex-direction: column; gap: 2.4rem; }
   .gx-stage--sidebar .gx-stage__inner { max-width: 340px; }
+  .gx-pick-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.6rem; width: 100%; max-width: 880px; }
   .gx-stage--row .gx-stage__inner { display: flex; flex-wrap: wrap; gap: 2.4rem 4rem; justify-content: center; }
   .gx-stage--bleed { padding: 0; background: var(--gx-surface); }
   .gx-variant__sizes { display: flex; flex-wrap: wrap; align-items: center; gap: 2.4rem 3.2rem; }

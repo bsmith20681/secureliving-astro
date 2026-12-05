@@ -1,0 +1,64 @@
+---
+/**
+ * @component TopPicks
+ * @description A row of CompanyPickCards for best-of articles. The first card gets the blue
+ *   banner and the rest get gray, unless a pick sets its own tone.
+ * @usage Near the top of a best-of article, usually with three picks. Stacks on small screens.
+ * @example
+ *   <TopPicks picks={[
+ *     { company: "vivint", label: "Best Overall" },
+ *     { company: "cove", label: "Best DIY" },
+ *     { company: "adt", label: "Best Professional Install" },
+ *   ]} />
+ * @props
+ *   picks: { company: string; label: string; tone?: "primary" | "secondary" | "muted" }[] (required)
+ */
+import CompanyPickCard, { type PickTone } from './CompanyPickCard.astro';
+
+interface Pick {
+  company: string;
+  label: string;
+  tone?: PickTone;
+}
+
+interface Props {
+  picks: Pick[];
+}
+
+const { picks } = Astro.props;
+---
+
+<div class="top-picks" style={`--pick-count: ${picks.length}`}>
+  {picks.map((pick, i) => (
+    <CompanyPickCard
+      company={pick.company}
+      label={pick.label}
+      tone={pick.tone ?? (i === 0 ? 'primary' : 'muted')}
+    />
+  ))}
+</div>
+
+<style>
+  /* Each card spans four rows of this grid (banner, award, main, bottom) so the sections
+     line up across cards. */
+  .top-picks {
+    display: grid;
+    grid-template-columns: repeat(var(--pick-count), minmax(0, 1fr));
+    column-gap: var(--space-4);
+    row-gap: 0;
+    margin: var(--space-6) 0;
+  }
+
+  /* Stacked: each card is its own block again, with space between them */
+  @media only screen and (max-width: 768px) {
+    .top-picks {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: var(--space-4);
+    }
+
+    .top-picks :global(.pick-card) {
+      grid-row: auto;
+      grid-template-rows: none;
+    }
+  }
+</style>
