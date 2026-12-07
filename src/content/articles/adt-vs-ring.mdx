@@ -7,14 +7,12 @@ pubDate: 2026-11-17
 updatedDate: 2026-12-02
 author: "ben-smith"
 image: "../../assets/featured-images/ring-vs-adt.jpg"
-company: "adt"
 pageType: topLevel
 ---
 
 import { Image } from "astro:assets";
 import Admonition from "../../components/Admonition.astro";
 import FAQ from "../../components/FAQ.astro";
-import CompanyCard from "../../components/companies/CompanyCard.astro";
 import ProsCons from "../../components/companies/ProsCons.astro";
 import PromoLine from "../../components/companies/PromoLine.astro";
 import bothSystems from "../../assets/featured-images/ring-vs-adt.jpg";
@@ -26,16 +24,15 @@ import ringDoorbell from "../../assets/ring/ring-video-doorbell-mounted-on-wall.
 import ringSmartLock from "../../assets/ring/scanning-smart-lock-qr-code-app.jpg";
 import adtSmartLock from "../../assets/adt/adt-smart-lock-with-app.jpg";
 import ringApp from "../../assets/ring/ring-app-live-doorbell-camera-view.jpg";
+import CompanyVersus from "../../components/companies/CompanyVersus.astro";
+
+<CompanyVersus left={{ company: "adt" }} right={{ company: "ring" }} />
 
 ADT and Ring both sell home security systems, but they go about it in very different ways. Weighing ADT vs Ring usually comes down to whether Ring is good enough to protect your home, or ADT is worth paying more for.
 
 I bought both and used them in my home. ADT costs almost $30 more per month than Ring. I think ADT is the better system in almost every situation. It's more secure, has more features, and comes with better equipment.
 
 Ring has one big advantage, though. If you already own Ring security cameras, [Ring Alarm](/home-security-systems/ring-review/) is a great way to get a basic security system for a low price.
-
-<CompanyCard company="adt" />
-
-<CompanyCard company="ring" />
 
 ## ADT vs Ring At A Glance
 

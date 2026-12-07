@@ -7,7 +7,6 @@ pubDate: 2026-12-02
 updatedDate: 2026-12-02
 author: "ben-smith"
 image: "../../assets/featured-images/adt-vs-cove.jpg"
-company: "adt"
 pageType: topLevel
 ---
 
@@ -22,6 +21,9 @@ import coveCameraSetup from "../../assets/cove/eufy-camera-qr-code-phone-setup.j
 import coveSolarCamera from "../../assets/cove/eufy-solocam-held-in-hand-closeup.jpg";
 import adtSmartLock from "../../assets/adt/adt-smart-lock-with-app.jpg";
 import adtAppSwitch from "../../assets/adt/adt-app-camera-feed.jpg";
+import CompanyVersus from "../../components/companies/CompanyVersus.astro";
+
+<CompanyVersus left={{ company: "adt" }} right={{ company: "cove" }} />
 
 Cove and ADT sit at opposite ends of home security. Cove is a budget system you install yourself with no contract. ADT is the biggest and oldest name in the business, and it comes with a technician and an agreement. I wanted to know what the extra money buys.
 
@@ -30,10 +32,6 @@ I bought both systems. I installed Cove myself, and an ADT technician installed 
 Cove earns its spot on price. It costs less upfront and every month, you can cancel any time, and it still covers security and cameras.
 
 Here's where that extra $16 goes.
-
-<CompanyCard company="adt" />
-
-<CompanyCard company="cove" />
 
 ## ADT vs Cove At A Glance
 

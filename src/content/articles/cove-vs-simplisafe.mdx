@@ -7,7 +7,6 @@ pubDate: 2026-12-02
 updatedDate: 2026-12-02
 author: "ben-smith"
 image: "../../assets/featured-images/cove-vs-simplisafe.jpg"
-company: "cove"
 pageType: topLevel
 ---
 
@@ -22,6 +21,9 @@ import coveCameraSetup from "../../assets/cove/eufy-camera-qr-code-phone-setup.j
 import simplisafePoolCamera from "../../assets/simplisafe/outdoor-camera-daytime-pool-view.jpg";
 import coveSolarCamera from "../../assets/cove/eufy-solocam-held-in-hand-closeup.jpg";
 import simplisafeApp from "../../assets/simplisafe/app-home-dashboard-screen.jpg";
+import CompanyVersus from "../../components/companies/CompanyVersus.astro";
+
+<CompanyVersus left={{ company: "cove" }} right={{ company: "simplisafe" }} />
 
 It's easy to get stuck choosing between Cove and SimpliSafe. Both are DIY home security systems with no contract, and on paper they look almost the same. The differences only showed up once I had both of them running in my house.
 
@@ -30,10 +32,6 @@ I bought both systems, each with the same sensors and three cameras, and install
 SimpliSafe has one thing Cove can't match. Its Active Guard service puts a live agent on your outdoor camera, and that agent can talk to a prowler before anyone breaks in.
 
 Here's how they stacked up, from unboxing to the monthly bill.
-
-<CompanyCard company="cove" />
-
-<CompanyCard company="simplisafe" />
 
 ## Cove vs SimpliSafe At A Glance
 

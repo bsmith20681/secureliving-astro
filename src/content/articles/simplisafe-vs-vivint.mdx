@@ -7,7 +7,6 @@ pubDate: 2026-12-02
 updatedDate: 2026-12-02
 author: "ben-smith"
 image: "../../assets/featured-images/simplisafe-vs-vivint.jpg"
-company: "vivint"
 pageType: topLevel
 ---
 
@@ -22,6 +21,9 @@ import vivintAutomation from "../../assets/vivint/setting-up-shortcut-app.png";
 import simplisafeCompanyData from "../../content/companies/simplisafe.yaml";
 import vivintCompanyData from "../../content/companies/vivint.yaml";
 import PromoLine from "../../components/companies/PromoLine.astro";
+import CompanyVersus from "../../components/companies/CompanyVersus.astro";
+
+<CompanyVersus left={{ company: "vivint" }} right={{ company: "simplisafe" }} />
 
 SimpliSafe made its name as the simple home security system you set up yourself. Vivint sits at the other end, with a technician doing the install and a touchscreen panel that runs the whole home. I wanted to know if Vivint's bigger bill buys better protection.
 
@@ -30,10 +32,6 @@ I bought both and put them in my own home. SimpliSafe cost me about $530 after a
 But SimpliSafe holds its own on price. A SimpliSafe plan with cameras costs $16 less a month than what I pay Vivint, and it covers the basics a home needs.
 
 Here's where each one won and lost in my home.
-
-<CompanyCard company="vivint" />
-
-<CompanyCard company="simplisafe" />
 
 ## SimpliSafe vs Vivint At A Glance
 

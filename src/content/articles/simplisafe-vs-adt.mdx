@@ -7,7 +7,6 @@ pubDate: 2026-11-17
 updatedDate: 2026-12-02
 author: "ben-smith"
 image: "../../assets/featured-images/simplisafe-vs-adt.jpg"
-company: "adt"
 pageType: topLevel
 ---
 
@@ -22,6 +21,9 @@ import simplisafeSensorInstall from "../../assets/simplisafe/installing-entry-se
 import simplisafePoolCamera from "../../assets/simplisafe/outdoor-camera-daytime-pool-view.jpg";
 import nestCamFootage from "../../assets/adt/nest-cam-outdoor-footage.jpg";
 import adtSmartLock from "../../assets/adt/adt-smart-lock-with-app.jpg";
+import CompanyVersus from "../../components/companies/CompanyVersus.astro";
+
+<CompanyVersus left={{ company: "adt" }} right={{ company: "simplisafe" }} />
 
 ADT has been the default name in home security for generations. SimpliSafe made its name by letting you skip the technician and set everything up yourself. I wanted to know if doing it yourself means giving anything up.
 
@@ -30,10 +32,6 @@ I installed SimpliSafe on my own, and an ADT technician installed a similar setu
 But SimpliSafe has two things ADT doesn't: no contract, and agents who can watch your cameras live.
 
 Here's how the two held up, from install day on.
-
-<CompanyCard company="adt" />
-
-<CompanyCard company="simplisafe" />
 
 ## SimpliSafe vs ADT At A Glance
 
