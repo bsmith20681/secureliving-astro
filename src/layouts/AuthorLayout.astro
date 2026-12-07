@@ -11,7 +11,7 @@ interface Props extends ArchivePage {
 }
 
 const { author, articles, currentPage, totalPages } = Astro.props;
-const { name, bio, image } = author.data;
+const { name, jobTitle, bio, image } = author.data;
 
 const baseUrl = authorUrl(author.id);
 const profileUrl = authorProfileUrl(author.id);
@@ -33,6 +33,7 @@ const graph = assembleGraph([
     '@type': 'Person',
     '@id': personId(author.id),
     name,
+    ...(jobTitle ? { jobTitle } : {}),
     description: bio,
     url: profileUrl,
     image: new URL(image.src, siteUrl).href,

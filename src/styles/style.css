@@ -1219,6 +1219,12 @@ figcaption {
   font-weight: 700;
 }
 
+/* Job title after the author's name: regular weight and a little softer than the bold name */
+.post-meta__job-title {
+  font-weight: 400;
+  opacity: 0.85;
+}
+
 /* Author name links to the author page */
 .post-meta__author-link,
 .author-bio__name a {

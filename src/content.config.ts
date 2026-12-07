@@ -152,6 +152,9 @@ const authors = defineCollection({
   schema: ({ image }) => z.object({
     id: z.string(),
     name: z.string(),
+    // Shown after the name in article bylines ("Ben Smith, Home Security Expert")
+    // and used as the Person's jobTitle in schema.
+    jobTitle: z.string().optional(),
     bio: z.string(),
     image: image(),
   }),

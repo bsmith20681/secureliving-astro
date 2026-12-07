@@ -44,6 +44,7 @@ const editable = (field: string) =>
 
 const authorEntry = authorSlug ? await getEntry('authors', authorSlug) : null;
 const authorName = authorEntry?.data.name;
+const authorJobTitle = authorEntry?.data.jobTitle;
 const authorImage = authorEntry?.data.image;
 const authorBio = authorEntry?.data.bio;
 const authorPageUrl = authorEntry ? authorUrl(authorEntry.id) : undefined;
@@ -154,7 +155,11 @@ const displayDate = (updatedDate || pubDate).toLocaleDateString('en-US', {
                     )}
                     <div class="post-meta__text">
                       <span class="post-meta__label">Written By</span>
-                      <a class="post-meta__value post-meta__author-link" href={authorPageUrl}>{authorName}</a>
+                      <span>
+                        <a class="post-meta__value post-meta__author-link" href={authorPageUrl}>{authorName}</a>{authorJobTitle && (
+                          <span class="post-meta__job-title">, {authorJobTitle}</span>
+                        )}
+                      </span>
                     </div>
                   </div>
                 )}
