@@ -269,6 +269,10 @@ figcaption {
   max-width: 225px;
 }
 
+.primary-nav {
+  position: relative;
+}
+
 .nav-menu {
   display: flex;
   align-items: center;
@@ -286,6 +290,155 @@ figcaption {
 .nav-menu a {
   text-decoration: none;
   font-size: var(--text-base);
+}
+
+/* Dropdown toggle: reset the global button styles */
+.nav-dropdown__toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-2) 0;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  box-shadow: none;
+  color: var(--black) !important;
+  font-size: var(--text-base);
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.nav-dropdown__toggle:hover {
+  background: none;
+  border-color: transparent;
+}
+
+.nav-dropdown__toggle:focus-visible {
+  outline: 2px solid var(--primary-500);
+  outline-offset: 2px;
+}
+
+.nav-dropdown__chevron {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.nav-dropdown__toggle[aria-expanded="true"] .nav-dropdown__chevron {
+  transform: rotate(180deg);
+}
+
+/* Dropdown panel contents */
+.nav-dropdown__panel {
+  display: none;
+}
+
+.nav-dropdown__toggle[aria-expanded="true"] + .nav-dropdown__panel {
+  display: block;
+}
+
+.nav-dropdown__heading {
+  margin: 0 0 var(--space-3);
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: var(--black);
+}
+
+.nav-dropdown__links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-dropdown__links li {
+  break-inside: avoid;
+}
+
+.nav-dropdown__links a {
+  display: block;
+  padding: var(--space-1-5) var(--space-2);
+  border-radius: var(--radius-xs);
+  font-size: var(--text-sm);
+  color: var(--gray-700);
+}
+
+.nav-dropdown__links a:hover {
+  background: var(--gray-50);
+  color: var(--primary-700);
+}
+
+.nav-dropdown__view-all {
+  display: inline-block;
+  margin-top: var(--space-3);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--primary-700);
+}
+
+.nav-dropdown__view-all:hover {
+  color: var(--primary-900);
+}
+
+/* Desktop dropdowns */
+@media only screen and (min-width: 992px) /* --breakpoint-desktop */ {
+  /* Lifts the header (and its open panels) above the page content, like the sticky sidebar.
+     Desktop only: on mobile a stacking context here would trap the slide-out nav under the overlay. */
+  .site-header {
+    position: relative;
+    z-index: 100;
+  }
+
+  /* Each panel hangs from its own menu item, so it centers under it and there's no
+     dead zone between the button and the panel that would end the hover. */
+  .nav-dropdown {
+    position: relative;
+  }
+
+  .nav-dropdown__panel {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    /* --nav-shift is set by the header script to nudge a panel back inside the viewport */
+    transform: translateX(calc(-50% + var(--nav-shift, 0px)));
+    width: 500px;
+    /* Transparent top padding bridges the space between the button and the visible panel */
+    padding-top: var(--space-3);
+    z-index: 200;
+  }
+
+  .nav-dropdown__inner {
+    padding: var(--space-5) var(--space-6);
+    background: #fff;
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-md);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  }
+
+  .nav-dropdown__links {
+    column-count: 2;
+    column-gap: var(--space-6);
+    column-rule: 1px solid var(--gray-200);
+  }
+
+  .nav-dropdown__toggle[aria-expanded="true"] {
+    border-bottom-color: var(--primary-500);
+  }
+
+  @media (hover: hover) {
+    .nav-dropdown:hover .nav-dropdown__panel {
+      display: block;
+    }
+
+    .nav-dropdown:hover .nav-dropdown__toggle {
+      border-bottom-color: var(--primary-500);
+    }
+
+    .nav-dropdown:hover .nav-dropdown__chevron {
+      transform: rotate(180deg);
+    }
+  }
 }
 
 /* Mobile Menu Toggle */
@@ -325,8 +478,9 @@ figcaption {
   top: 15px;
 }
 
-/* Mobile Styles for Header */
-@media only screen and (max-width: 768px) /* --breakpoint-tablet */ {
+/* Mobile Styles for Header. Switches at 992px because three dropdowns plus the
+   button don't fit next to the logo in the 720px tablet container. */
+@media only screen and (max-width: 991px) /* --breakpoint-desktop */ {
   .mobile-menu-toggle {
     display: flex;
     z-index: 1001;
@@ -337,8 +491,9 @@ figcaption {
     top: 0;
     right: 0;
     bottom: 0;
-    width: 280px;
-    max-width: 80vw;
+    width: 320px;
+    max-width: 85vw;
+    overflow-y: auto;
     background: #fff;
     padding: var(--space-20) var(--space-6) var(--space-6);
     transform: translateX(100%);
@@ -353,12 +508,31 @@ figcaption {
 
   .nav-menu {
     flex-direction: column;
-    align-items: flex-start;
-    gap: var(--space-4);
+    align-items: stretch;
+    gap: var(--space-2);
+  }
+
+  .nav-dropdown__toggle {
+    width: 100%;
+    justify-content: space-between;
+    font-size: var(--text-lg);
+  }
+
+  .nav-dropdown__panel {
+    padding: var(--space-2) 0 var(--space-3) var(--space-3);
+  }
+
+  .nav-dropdown__heading {
+    font-size: var(--text-sm);
+    margin-bottom: var(--space-1);
+  }
+
+  .nav-menu__cta {
+    margin-top: var(--space-4);
   }
 
   .nav-menu a {
-    font-size: var(--text-lg);
+    font-size: var(--text-base);
   }
 
   /* Overlay */

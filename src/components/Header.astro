@@ -1,7 +1,9 @@
 ---
 /**
  * @component Header
- * @description Primary site header with logo, responsive navigation menu, and mobile hamburger toggle.
+ * @description Primary site header: logo, three dropdown menus (reviews, comparisons, guides),
+ *   and the deals button. Dropdowns open on hover or click on desktop and become accordions
+ *   inside the slide-out panel on mobile.
  * @usage Include once per page layout at the top of the page.
  * @example <Header />
  * @props None
@@ -10,6 +12,67 @@ import '../styles/style.css';
 import '../styles/flexboxgrid.css';
 import '../styles/spacing-utilities.css';
 import logo from '../assets/secureliving-logo-md-300x54.png';
+
+interface NavLink {
+  label: string;
+  href: string;
+}
+
+interface NavGroup {
+  id: string;
+  label: string;
+  heading: string;
+  links: NavLink[];
+  viewAll?: NavLink;
+}
+
+const hss = (slug: string) => `/home-security-systems/${slug}/`;
+
+const navGroups: NavGroup[] = [
+  {
+    id: 'reviews',
+    label: 'Home Security Reviews',
+    heading: 'Company Reviews',
+    links: [
+      { label: 'ADT', href: hss('adt-review') },
+      { label: 'ADT DIY', href: hss('adt-diy-review') },
+      { label: 'Cove', href: hss('cove-review') },
+      { label: 'Ring', href: hss('ring-review') },
+      { label: 'SimpliSafe', href: hss('simplisafe-review') },
+      { label: 'Vivint', href: hss('vivint-review') },
+    ],
+    viewAll: { label: 'All Home Security Articles', href: '/home-security-systems/' },
+  },
+  {
+    id: 'comparisons',
+    label: 'Comparison',
+    heading: 'Comparisons',
+    links: [
+      { label: 'ADT vs Ring', href: hss('adt-vs-ring') },
+      { label: 'Cove vs ADT', href: hss('cove-vs-adt') },
+      { label: 'Cove vs Ring', href: hss('cove-vs-ring') },
+      { label: 'Cove vs SimpliSafe', href: hss('cove-vs-simplisafe') },
+      { label: 'Cove vs Vivint', href: hss('cove-vs-vivint') },
+      { label: 'SimpliSafe vs ADT', href: hss('simplisafe-vs-adt') },
+      { label: 'SimpliSafe vs Vivint', href: hss('simplisafe-vs-vivint') },
+      { label: 'Vivint vs ADT', href: hss('vivint-vs-adt') },
+      { label: 'Vivint vs Ring', href: hss('vivint-vs-ring') },
+    ],
+  },
+  {
+    id: 'guides',
+    label: 'Guides',
+    heading: 'Guides',
+    links: [
+      { label: 'ADT Alternatives', href: hss('adt-alternatives') },
+      { label: 'SimpliSafe Alternatives', href: hss('simplisafe-alternatives') },
+      { label: 'Vivint Alternatives', href: hss('vivint-alternatives') },
+      { label: 'Bought A House With ADT', href: hss('bought-a-house-with-adt') },
+      { label: 'Bought A House With Vivint', href: hss('bought-a-house-with-vivint') },
+    ],
+    viewAll: { label: 'All Guides', href: '/guides/' },
+  },
+];
 ---
 
 <header class="site-header">
@@ -28,9 +91,34 @@ import logo from '../assets/secureliving-logo-md-300x54.png';
       </button>
       <nav class="primary-nav" aria-label="Main navigation">
         <ul class="nav-menu">
-          <li><a class="link-muted" href="/home-security-systems/">Home Security Systems</a></li>
-          <li><a class="link-muted" href="/guides/">Guides</a></li>
-          <li><a class="btn" href="/home-security-deals/">Home Security Deals</a></li>
+          {navGroups.map((group) => (
+            <li class="nav-dropdown">
+              <button
+                class="nav-dropdown__toggle"
+                aria-expanded="false"
+                aria-controls={`nav-panel-${group.id}`}
+              >
+                {group.label}
+                <svg class="nav-dropdown__chevron" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </button>
+              <div class="nav-dropdown__panel" id={`nav-panel-${group.id}`}>
+                <div class="nav-dropdown__inner">
+                  <p class="nav-dropdown__heading">{group.heading}</p>
+                  <ul class="nav-dropdown__links">
+                    {group.links.map((link) => (
+                      <li><a href={link.href}>{link.label}</a></li>
+                    ))}
+                  </ul>
+                  {group.viewAll && (
+                    <a class="nav-dropdown__view-all" href={group.viewAll.href}>{group.viewAll.label} &rarr;</a>
+                  )}
+                </div>
+              </div>
+            </li>
+          ))}
+          <li class="nav-menu__cta"><a class="btn" href="/home-security-deals/">Home Security Deals</a></li>
         </ul>
       </nav>
     </div>
@@ -59,4 +147,64 @@ import logo from '../assets/secureliving-logo-md-300x54.png';
       document.body.style.overflow = '';
     });
   }
+
+  // Dropdowns: hover opens them on desktop (CSS); clicking the button toggles them everywhere,
+  // which covers touch screens, keyboard users, and the mobile accordion.
+  const dropdowns = Array.from(document.querySelectorAll<HTMLElement>('.nav-dropdown'));
+  const desktop = window.matchMedia('(min-width: 992px)');
+
+  // Panels center under their item; if that pushes one past the edge of the screen,
+  // shift it back in by the overflow (plus a small margin).
+  const EDGE = 16;
+  const keepInView = (item: HTMLElement) => {
+    const panel = item.querySelector<HTMLElement>('.nav-dropdown__panel');
+    if (!panel || !desktop.matches) return;
+    panel.style.setProperty('--nav-shift', '0px');
+    const rect = panel.getBoundingClientRect();
+    const viewport = document.documentElement.clientWidth;
+    let shift = 0;
+    if (rect.right > viewport - EDGE) shift = viewport - EDGE - rect.right;
+    if (rect.left + shift < EDGE) shift = EDGE - rect.left;
+    panel.style.setProperty('--nav-shift', `${shift}px`);
+  };
+
+  const setOpen = (item: HTMLElement, open: boolean) => {
+    item.querySelector('.nav-dropdown__toggle')?.setAttribute('aria-expanded', String(open));
+    if (open) keepInView(item);
+  };
+  const closeAll = (except?: HTMLElement) => {
+    dropdowns.forEach((item) => item !== except && setOpen(item, false));
+  };
+
+  dropdowns.forEach((item) => {
+    const button = item.querySelector('.nav-dropdown__toggle');
+    button?.addEventListener('click', () => {
+      const isOpen = button.getAttribute('aria-expanded') === 'true';
+      if (desktop.matches) closeAll(item);
+      setOpen(item, !isOpen);
+    });
+
+    item.addEventListener('mouseenter', () => keepInView(item));
+
+    // On desktop, a menu opened by click closes once the mouse or focus leaves it.
+    item.addEventListener('mouseleave', () => {
+      if (desktop.matches) setOpen(item, false);
+    });
+    item.addEventListener('focusout', (event) => {
+      if (desktop.matches && !item.contains(event.relatedTarget as Node | null)) setOpen(item, false);
+    });
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    const open = dropdowns.find((item) => item.querySelector('[aria-expanded="true"]'));
+    if (open) {
+      setOpen(open, false);
+      open.querySelector<HTMLElement>('.nav-dropdown__toggle')?.focus();
+    }
+  });
+
+  document.addEventListener('click', (event) => {
+    if (desktop.matches && !(event.target as Element).closest('.nav-dropdown')) closeAll();
+  });
 </script>
