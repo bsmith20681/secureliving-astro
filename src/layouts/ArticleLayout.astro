@@ -58,6 +58,12 @@ const authorSchema = {
 
 const companyEntry = companySlug ? await getEntry('companies', companySlug) : null;
 
+// Shared by the header and body so the title always lines up with the article text.
+// With a company, the column sits left to make room for the promo sidebar; without one, it's centered.
+const mainCol = companyEntry
+  ? 'col-xs-12 col-md-8'
+  : 'col-xs-12 col-md-9 col-md-offset-1';
+
 const canonicalURL = new URL(Astro.url.pathname, Astro.site).href;
 const imageURL = image ? new URL(image.src, Astro.site).href : null;
 
@@ -127,7 +133,7 @@ const displayDate = (updatedDate || pubDate).toLocaleDateString('en-US', {
     <div class="entry-header">
       <div class="container">
         <div class="row">
-          <div class={companyEntry ? 'col-xs-12 col-md-8' : 'col-xs-12 col-md-8 col-md-offset-2'}>
+          <div class={mainCol}>
             <nav class="breadcrumb" aria-label="Breadcrumb">
               <a href="/">Home</a>
               <span class="breadcrumb__separator">&gt;&gt;</span>
@@ -165,7 +171,7 @@ const displayDate = (updatedDate || pubDate).toLocaleDateString('en-US', {
 
     <div class="container">
       <div class="row article-row">
-        <div class={companyEntry ? 'col-xs-12 col-md-8 article-content' : 'col-xs-12 col-md-8 col-md-offset-2 article-content'}>
+        <div class:list={[mainCol, 'article-content']}>
             <div class="disclaimer">
               We might earn a commission based on product recommendations at no extra cost to you. <a class="link-muted" href="/affiliate-disclaimer/">Learn More</a>
             </div>
