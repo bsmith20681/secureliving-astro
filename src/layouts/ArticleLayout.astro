@@ -161,6 +161,23 @@ const displayDate = (updatedDate || pubDate).toLocaleDateString('en-US', {
                         )}
                       </span>
                     </div>
+
+                    {/* Hover card: shows on hover or keyboard focus, desktop pointers only (see .author-card in style.css) */}
+                    <div class="author-card">
+                      <div class="author-card__header">
+                        {authorImage && (
+                          <Image class="author-card__avatar" src={authorImage} alt="" width={56} height={56} />
+                        )}
+                        <div>
+                          <p class="author-card__name">{authorName}</p>
+                          {authorJobTitle && <p class="author-card__job-title">{authorJobTitle}</p>}
+                        </div>
+                      </div>
+                      {authorBio && <p class="author-card__bio">{authorBio}</p>}
+                      <a class="author-card__link" href={authorPageUrl}>
+                        Read full bio <span class="author-card__arrow" aria-hidden="true">→</span>
+                      </a>
+                    </div>
                   </div>
                 )}
                 <div class="post-meta__date">

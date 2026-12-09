@@ -1239,6 +1239,145 @@ figcaption {
   }
 }
 
+/* Author hover card in the article byline.
+   Hidden by default; only devices with a real hover pointer above tablet width get it,
+   since a tap on the name should just go to the author page. */
+.author-card {
+  display: none;
+}
+
+@media (hover: hover) and (min-width: 769px) /* above --breakpoint-tablet */ {
+  .post-meta__author {
+    position: relative;
+  }
+
+  .author-card {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 30;
+    width: 340px;
+    max-width: calc(100vw - 3.2rem);
+    margin-top: var(--space-3_5);
+    padding: var(--space-4);
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-sm);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15), 0 4px 10px -6px rgba(0, 0, 0, 0.1);
+    color: var(--black);
+    font-size: var(--text-sm);
+    text-align: left;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-4px);
+    transition:
+      opacity 0.15s ease,
+      transform 0.15s ease,
+      visibility 0.15s ease;
+  }
+
+  /* Arrow pointing up at the avatar */
+  .author-card::before {
+    content: "";
+    position: absolute;
+    top: -7px;
+    left: 18px;
+    width: 12px;
+    height: 12px;
+    background: var(--white);
+    border-top: 1px solid var(--gray-200);
+    border-left: 1px solid var(--gray-200);
+    transform: rotate(45deg);
+  }
+
+  /* Invisible bridge over the gap so moving the mouse from the name to the card keeps it open */
+  .author-card::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 100%;
+    height: var(--space-3_5);
+  }
+
+  .post-meta__author:hover .author-card,
+  .post-meta__author:focus-within .author-card {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+}
+
+.author-card__header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding-bottom: var(--space-3);
+  margin-bottom: var(--space-3);
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.author-card__avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.author-card__name {
+  margin: 0;
+  font-size: var(--text-lg);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--primary-900);
+}
+
+.author-card__job-title {
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-xs);
+  font-weight: 500;
+  color: var(--gray-500);
+}
+
+.author-card__bio {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  overflow: hidden;
+  margin: 0;
+  line-height: 1.5;
+  color: var(--gray-700);
+}
+
+/* .entry-header a sets links white; the card is a white panel, so override it */
+.entry-header .author-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-top: var(--space-3);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--primary-700);
+  text-decoration: none;
+}
+
+.entry-header .author-card__link:hover {
+  color: var(--primary-900);
+  text-decoration: underline;
+}
+
+.author-card__arrow {
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+
+.author-card__link:hover .author-card__arrow {
+  transform: translateX(2px);
+}
+
 /* Author Bio */
 .author-bio {
   gap: var(--space-5);
