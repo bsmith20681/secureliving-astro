@@ -1,0 +1,89 @@
+---
+/**
+ * @component Callout
+ * @description Bordered box that pulls a key point out of the article: a bold title, a short
+ *   paragraph or two, and the SecureLiving logo in the bottom-right corner.
+ * @usage Anywhere a point deserves to stand apart from the body text, such as a review
+ *   summary near the top, a key takeaway, or a verdict. Write the text between the tags;
+ *   leave a blank line after the opening tag so MDX treats it as a paragraph (links and
+ *   bold work as usual).
+ * @example
+ *   <Callout title="Our Cove Review, Summarized">
+ *
+ *   Cove is the best value in home security right now...
+ *
+ *   </Callout>
+ * @props
+ *   title: string — the heading, e.g. "Our Cove Review, Summarized" (required)
+ */
+import { Image } from 'astro:assets';
+import logo from '../assets/secureliving-logo-md-300x54.png';
+
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<div class="callout">
+  <p class="callout__title">{title}</p>
+  <div class="callout__body">
+    <slot />
+  </div>
+  <Image src={logo} alt="SecureLiving" width={130} class="callout__logo" />
+</div>
+
+<style>
+  .callout {
+    display: flex;
+    flex-direction: column;
+    margin: var(--space-6) 0;
+    padding: var(--space-8) var(--space-10);
+    background: var(--white);
+    border: 1px solid var(--gray-700);
+    border-radius: var(--radius-sm);
+  }
+
+  .callout__title {
+    margin: 0 0 var(--space-3);
+    font-size: var(--text-2xl);
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--primary-950);
+  }
+
+  .callout__body {
+    line-height: 1.75;
+  }
+
+  /* The summary text comes from MDX as plain <p> tags */
+  .callout__body :global(p) {
+    margin: 0 0 var(--space-3);
+  }
+
+  .callout__body :global(p:last-child) {
+    margin-bottom: 0;
+  }
+
+  .callout__logo {
+    align-self: flex-end;
+    width: 130px;
+    height: auto;
+    margin-top: var(--space-4);
+  }
+
+  @media only screen and (max-width: 768px) /* --breakpoint-tablet */ {
+    .callout {
+      padding: var(--space-6) var(--space-5);
+    }
+
+    .callout__title {
+      font-size: var(--text-xl);
+    }
+
+    .callout__logo {
+      width: 110px;
+    }
+  }
+</style>
