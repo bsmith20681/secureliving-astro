@@ -1,0 +1,913 @@
+---
+/**
+ * @component ProductDisplay
+ * @description Full product box for one security system: a dark header with the award label
+ *   and SecureLiving score, a photo carousel with thumbnails beside the product details
+ *   (highlights, promo, the shared CompanyCta (See Packages + call button), and a link to the
+ *   full review), then tabs:
+ *   Product Overview, Pros & Cons, Specs, and Bottom Line.
+ * @usage The main pick box in best-of and review articles. Most of it comes from the company's
+ *   yaml; pass `images` and `overview` from the article. A tab with nothing to show
+ *   is left out.
+ * @example
+ *   import adtLineup from "../../assets/adt/adt-nest-equipment-lineup.jpg";
+ *   import adtPanel from "../../assets/adt/adt-command-panel-table.jpg";
+ *
+ *   <ProductDisplay
+ *     company="adt"
+ *     images={[adtLineup, adtPanel]}
+ *     overview={[
+ *       { icon: "camera", title: "Google Nest Cameras", text: "ADT uses Nest cameras and doorbells..." },
+ *       { icon: "wrench", title: "Professional Install", text: "A technician sets everything up..." },
+ *     ]}
+ *   />
+ * @props
+ *   company: string — slug matching a companies collection entry (required)
+ *   label?: string — text in the dark header; defaults to the company's `award`
+ *   images?: ImageMetadata[] — photos for the carousel, imported at the top of the article
+ *     the same way as images for <Image>. Leave it out to show the logo instead.
+ *   highlights?: string[] — "Key Features" bullets at the top of the details; defaults to monitoring price,
+ *     equipment price, and contract terms from the yaml
+ *   overview?: { icon, title, text }[] — "Product Overview" tab (tab hidden when empty)
+ *   pros?: string[] / cons?: string[] — "Pros & Cons" tab; default to the yaml lists
+ *   specs?: { icon, title, text }[] — "Specs" tab; defaults to pricing, contract, install,
+ *     backup, and video storage from the yaml
+ *   bottomLine?: string — "Bottom Line" tab; defaults to the yaml `review` text
+ *   reviewUrl?: string — "Read Full Review" link; defaults to the article whose
+ *     `reviewedCompany` is this company (hidden on that review itself)
+ *
+ *   Icon names: camera, shield, home, wrench, dollar, calendar, wifi, signal, bell, lock,
+ *   smartphone, users, clock, video, battery, zap, key, star, headset, tag, contract, cloud
+ */
+import { getEntry, getCollection } from 'astro:content';
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import { categorySlug } from '../../lib/pagination';
+import CompanyCta from './CompanyCta.astro';
+import PromoTag from '../PromoTag.astro';
+
+type Icon = keyof typeof ICONS;
+interface IconItem { icon: Icon; title: string; text: string }
+
+interface Props {
+  company: string;
+  label?: string;
+  images?: ImageMetadata[];
+  highlights?: string[];
+  overview?: IconItem[];
+  pros?: string[];
+  cons?: string[];
+  specs?: IconItem[];
+  bottomLine?: string;
+  reviewUrl?: string;
+}
+
+// Lucide-style line icons, drawn on a 24x24 grid with a 2px stroke.
+const ICONS = {
+  camera: '<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/>',
+  shield: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>',
+  home: '<path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>',
+  wrench: '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
+  dollar: '<line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>',
+  calendar: '<rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>',
+  wifi: '<path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/>',
+  signal: '<path d="M2 20h.01"/><path d="M7 20v-4"/><path d="M12 20v-8"/><path d="M17 20V8"/><path d="M22 4v16"/>',
+  bell: '<path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/>',
+  lock: '<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
+  smartphone: '<rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/>',
+  users: '<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+  clock: '<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>',
+  video: '<polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/>',
+  battery: '<rect x="1" y="6" width="18" height="12" rx="2"/><line x1="23" y1="13" x2="23" y2="11"/>',
+  zap: '<polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>',
+  key: '<circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/>',
+  star: '<polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>',
+  headset: '<path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>',
+  tag: '<path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/>',
+  contract: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>',
+  cloud: '<path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>',
+};
+
+const {
+  company,
+  label,
+  images: slides = [],
+  highlights,
+  overview = [],
+  pros: propsPros,
+  cons: propsCons,
+  specs,
+  bottomLine,
+  reviewUrl: propsReviewUrl,
+} = Astro.props;
+
+const entry = await getEntry('companies', company);
+if (!entry) throw new Error(`Company "${company}" not found in companies collection`);
+const data = entry.data;
+const { name, website, rating, logo, promo, award, phone, phoneUnformatted } = data;
+
+// Unique per box, so two boxes on one page don't share tab ids
+const uid = `pd-${company}-${Math.random().toString(36).slice(2, 7)}`;
+
+// ── Defaults from the yaml ──
+const money = (n: number) => `$${Number.isInteger(n) ? n : n.toFixed(2)}`;
+// "12 months" reads as "12-month contract"
+const contractLength = data.pricing.contractLength.replace(/^(\d+)\s*months?$/i, '$1-month');
+const contractText = data.contractRequired ? `${contractLength} contract` : 'No long-term contract';
+
+const highlightList = highlights ?? [
+  `Monitoring from ${money(data.pricing.monthly.min)}/mo`,
+  ...(data.pricing.equipment.min !== null ? [`Equipment from ${money(data.pricing.equipment.min)}`] : []),
+  contractText,
+];
+
+const { monthly, equipment } = data.pricing;
+const storage = data.cameras.videoStorage;
+const backups = [
+  data.monitoring.connection.cellular && 'Cellular',
+  data.monitoring.backupBattery && 'battery',
+].filter(Boolean);
+const specList = specs ?? [
+  {
+    icon: 'headset' as Icon,
+    title: 'Monitoring',
+    text: monthly.max && monthly.max !== monthly.min
+      ? `${money(monthly.min)}–${money(monthly.max)}/mo`
+      : `${money(monthly.min)}/mo`,
+  },
+  {
+    icon: 'dollar' as Icon,
+    title: 'Equipment',
+    text: equipment.min === null ? 'Varies by package' : `From ${money(equipment.min)}`,
+  },
+  { icon: 'contract' as Icon, title: 'Contract', text: data.contractRequired ? data.pricing.contractLength : 'None, month-to-month' },
+  { icon: 'wrench' as Icon, title: 'Installation', text: { professional: 'Professional', diy: 'DIY', both: 'DIY or professional' }[data.installType] },
+  ...(backups.length ? [{ icon: 'signal' as Icon, title: 'Backup', text: backups.join(' + ') }] : []),
+  ...(storage.days
+    ? [{ icon: 'cloud' as Icon, title: 'Video Storage', text: `${storage.days} days${storage.cloud ? ' in the cloud' : ''}` }]
+    : []),
+];
+
+const pros = propsPros ?? data.pros;
+const cons = propsCons ?? data.cons;
+const bottomLineText = bottomLine ?? data.review;
+
+// "Read Full Review": the review article for this company, unless we're on it
+let reviewUrl = propsReviewUrl;
+if (reviewUrl === undefined) {
+  const [review] = await getCollection('articles', ({ data: a }) => a.reviewedCompany === company);
+  if (review) reviewUrl = `/${categorySlug(review.data.category)}/${review.id}/`;
+}
+if (reviewUrl && Astro.url.pathname.replace(/\/?$/, '/') === reviewUrl) reviewUrl = undefined;
+
+// Tabs with nothing in them are left out
+const tabs = [
+  { id: 'overview', title: 'Product Overview', show: overview.length > 0 },
+  { id: 'proscons', title: 'Pros & Cons', show: pros.length + cons.length > 0 },
+  { id: 'specs', title: 'Specs', show: specList.length > 0 },
+  { id: 'bottom', title: 'Bottom Line', show: Boolean(bottomLineText) },
+].filter((tab) => tab.show);
+
+// Stars: full, half, empty
+const fullStars = Math.floor(rating.overall);
+const halfStar = rating.overall % 1 >= 0.5;
+const emptyStars = 5 - fullStars - (halfStar ? 1 : 0);
+const starPath = 'M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z';
+const headerLabel = label ?? award;
+---
+
+<section class="product-display" data-product-display>
+  <div class="pd-header">
+    {headerLabel && <p class="pd-header__label">{headerLabel}</p>}
+    <div class="pd-score">
+      <span class="pd-score__label">SecureLiving Score</span>
+      <span class="pd-score__info" tabindex="0" aria-label="How we score">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" /><line x1="12" y1="16" x2="12" y2="12" /><line x1="12" y1="8" x2="12.01" y2="8" />
+        </svg>
+        <span class="pd-score__tooltip" role="tooltip">
+          We score every system from hands-on testing on equipment, features, pricing, ease of use, and customer service.
+        </span>
+      </span>
+      <span class="pd-score__number">{rating.overall}</span>
+      <span class="pd-score__stars" aria-label={`${rating.overall} out of 5 stars`}>
+        {Array(fullStars).fill(null).map(() => (
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="#f5b83d" aria-hidden="true"><path d={starPath} /></svg>
+        ))}
+        {halfStar && (
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+            <defs>
+              <linearGradient id={`${uid}-half`}>
+                <stop offset="50%" stop-color="#f5b83d" /><stop offset="50%" stop-color="rgba(255,255,255,0.35)" />
+              </linearGradient>
+            </defs>
+            <path d={starPath} fill={`url(#${uid}-half)`} />
+          </svg>
+        )}
+        {Array(emptyStars).fill(null).map(() => (
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="rgba(255,255,255,0.35)" aria-hidden="true"><path d={starPath} /></svg>
+        ))}
+      </span>
+    </div>
+  </div>
+
+  <div class="pd-body">
+    <div class="pd-product">
+      <!-- Photos -->
+      <div class="pd-gallery">
+        {slides.length > 0 ? (
+          <>
+            <div class="pd-gallery__main">
+              <div class="pd-gallery__track" data-track>
+                {slides.map((img, i) => (
+                  <div class="pd-gallery__slide">
+                    <Image src={img} alt={`${name} photo ${i + 1}`} width={720} loading="lazy" />
+                  </div>
+                ))}
+              </div>
+              {slides.length > 1 && (
+                <>
+                  <button type="button" class="pd-gallery__arrow pd-gallery__arrow--prev" data-prev aria-label="Previous photo">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6" /></svg>
+                  </button>
+                  <button type="button" class="pd-gallery__arrow pd-gallery__arrow--next" data-next aria-label="Next photo">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6" /></svg>
+                  </button>
+                </>
+              )}
+            </div>
+            {slides.length > 1 && (
+              <div class="pd-gallery__thumbs">
+                {slides.map((img, i) => (
+                  <button type="button" class:list={['pd-gallery__thumb', { 'is-active': i === 0 }]} data-thumb={i} aria-label={`Show photo ${i + 1}`}>
+                    <Image src={img} alt="" width={140} loading="lazy" />
+                  </button>
+                ))}
+              </div>
+            )}
+          </>
+        ) : (
+          <a href={website} target="_blank" rel="noopener noreferrer" class="pd-gallery__logo">
+            <Image src={logo} alt={`${name} logo`} width={320} />
+          </a>
+        )}
+      </div>
+
+      <!-- Details -->
+      <div class="pd-details">
+        {promo && (
+          <a href={website} target="_blank" rel="noopener noreferrer" class="pd-details__promo">
+            <PromoTag text={promo} />
+          </a>
+        )}
+
+        {highlightList.length > 0 && (
+          <div class="pd-details__highlights">
+            <p class="pd-details__highlights-heading">Key Features</p>
+            <ul class="pd-details__highlights-list">
+              {highlightList.map((item) => <li>{item}</li>)}
+            </ul>
+          </div>
+        )}
+
+        <CompanyCta name={name} website={website} phone={phone} phoneUnformatted={phoneUnformatted} />
+
+        {reviewUrl && (
+          <div class="pd-details__links">
+            <a href={reviewUrl} class="pd-details__link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" /><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+              </svg>
+              Read Full Review
+            </a>
+          </div>
+        )}
+      </div>
+    </div>
+
+    {tabs.length > 0 && (
+      <div class="pd-tabs">
+        <div class="pd-tabs__nav" role="tablist" aria-label={`${name} details`}>
+          {tabs.map((tab, i) => (
+            <button
+              type="button"
+              class="pd-tabs__tab"
+              role="tab"
+              id={`${uid}-tab-${tab.id}`}
+              aria-controls={`${uid}-panel-${tab.id}`}
+              aria-selected={i === 0 ? 'true' : 'false'}
+              tabindex={i === 0 ? 0 : -1}
+            >{tab.title}</button>
+          ))}
+        </div>
+
+        {tabs.map((tab, i) => (
+          <div
+            class="pd-tabs__panel"
+            role="tabpanel"
+            id={`${uid}-panel-${tab.id}`}
+            aria-labelledby={`${uid}-tab-${tab.id}`}
+            hidden={i !== 0}
+          >
+            {(tab.id === 'overview' || tab.id === 'specs') && (
+              <ul class="pd-grid">
+                {(tab.id === 'overview' ? overview : specList).map((item) => (
+                  <li class="pd-grid__item">
+                    <span class="pd-grid__icon">
+                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={ICONS[item.icon]} />
+                    </span>
+                    <div>
+                      <p class="pd-grid__title">{item.title}</p>
+                      <p class="pd-grid__text">{item.text}</p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            )}
+
+            {tab.id === 'proscons' && (
+              <div class="pd-proscons">
+                {pros.length > 0 && (
+                  <div>
+                    <p class="pd-proscons__heading">Pros</p>
+                    <ul class="pd-proscons__list">
+                      {pros.map((pro) => (
+                        <li class="pd-proscons__item pd-proscons__item--pro">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                          <span>{pro}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+                {cons.length > 0 && (
+                  <div>
+                    <p class="pd-proscons__heading">Cons</p>
+                    <ul class="pd-proscons__list">
+                      {cons.map((con) => (
+                        <li class="pd-proscons__item pd-proscons__item--con">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12" /></svg>
+                          <span>{con}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </div>
+            )}
+
+            {tab.id === 'bottom' && <p class="pd-bottom-line">{bottomLineText}</p>}
+          </div>
+        ))}
+      </div>
+    )}
+  </div>
+</section>
+
+<script>
+  // One script for every box on the page: carousel arrows/thumbnails and tabs.
+  document.querySelectorAll<HTMLElement>('[data-product-display]').forEach((box) => {
+    // ── Carousel ──
+    const track = box.querySelector<HTMLElement>('[data-track]');
+    const thumbs = [...box.querySelectorAll<HTMLButtonElement>('[data-thumb]')];
+    if (track) {
+      const count = track.children.length;
+      const current = () => Math.round(track.scrollLeft / track.clientWidth);
+      const goTo = (i: number) => {
+        const index = (i + count) % count; // wraps around at either end
+        track.scrollTo({ left: index * track.clientWidth, behavior: 'smooth' });
+      };
+      box.querySelector('[data-prev]')?.addEventListener('click', () => goTo(current() - 1));
+      box.querySelector('[data-next]')?.addEventListener('click', () => goTo(current() + 1));
+      thumbs.forEach((thumb) => thumb.addEventListener('click', () => goTo(Number(thumb.dataset.thumb))));
+
+      // Keep the active thumbnail in sync with swipes as well as clicks. The strip is scrolled
+      // directly: scrollIntoView would also scroll the photo track and cut its animation short.
+      const strip = thumbs[0]?.parentElement;
+      let frame = 0;
+      track.addEventListener('scroll', () => {
+        cancelAnimationFrame(frame);
+        frame = requestAnimationFrame(() => {
+          const i = current();
+          thumbs.forEach((thumb, t) => thumb.classList.toggle('is-active', t === i));
+          const thumb = thumbs[i];
+          if (!strip || !thumb) return;
+          const left = thumb.offsetLeft - strip.offsetLeft;
+          if (left < strip.scrollLeft) strip.scrollLeft = left;
+          else if (left + thumb.offsetWidth > strip.scrollLeft + strip.clientWidth) {
+            strip.scrollLeft = left + thumb.offsetWidth - strip.clientWidth;
+          }
+        });
+      });
+    }
+
+    // ── Tabs ──
+    const tabs = [...box.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
+    const select = (tab: HTMLButtonElement) => {
+      tabs.forEach((t) => {
+        const selected = t === tab;
+        t.setAttribute('aria-selected', String(selected));
+        t.tabIndex = selected ? 0 : -1;
+        const panel = document.getElementById(t.getAttribute('aria-controls')!);
+        if (panel) panel.hidden = !selected;
+      });
+    };
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => select(tab));
+      // Arrow keys move between tabs, per the WAI-ARIA tabs pattern
+      tab.addEventListener('keydown', (e) => {
+        const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (!step) return;
+        e.preventDefault();
+        const next = tabs[(i + step + tabs.length) % tabs.length];
+        select(next);
+        next.focus();
+      });
+    });
+  });
+</script>
+
+<style>
+  .product-display {
+    margin: var(--space-6) 0;
+    font-size: var(--text-base);
+    color: var(--black);
+  }
+
+  .product-display p {
+    margin: 0;
+  }
+
+  .product-display ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .product-display li {
+    margin: 0;
+  }
+
+  /* Secondary colors for the shared CompanyCta buttons, in this box only */
+  .product-display :global(.company-cta__btn) {
+    background: var(--secondary-700);
+    border-color: var(--secondary-700);
+  }
+
+  .product-display :global(.company-cta__btn:hover) {
+    background: var(--secondary-800);
+    border-color: var(--secondary-800);
+  }
+
+  .product-display :global(.company-cta__phone) {
+    border-color: var(--secondary-700);
+    color: var(--secondary-700);
+  }
+
+  .product-display :global(.company-cta__phone:hover) {
+    background: var(--secondary-50);
+    color: var(--secondary-800);
+  }
+
+  /* ── Header ── */
+  .pd-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-1) var(--space-4);
+    padding: var(--space-4) var(--space-5);
+    background: var(--primary-950);
+    border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+    color: var(--white);
+  }
+
+  .pd-header__label {
+    font-size: var(--text-lg);
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  .pd-score {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1-5);
+    margin-left: auto;
+  }
+
+  .pd-score__label {
+    font-size: var(--text-sm);
+  }
+
+  .pd-score__info {
+    position: relative;
+    display: flex;
+    margin-right: var(--space-1);
+    cursor: help;
+  }
+
+  /* Dim only the icon; opacity on the wrapper would also fade the tooltip inside it */
+  .pd-score__info > svg {
+    opacity: 0.8;
+  }
+
+  .pd-score__tooltip {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: -12px;
+    z-index: 20;
+    width: 250px;
+    padding: var(--space-2) var(--space-3);
+    background: var(--white);
+    border-radius: var(--radius-xs);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    font-size: var(--text-xs);
+    line-height: 1.4;
+    color: var(--gray-700);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.15s ease, visibility 0.15s ease;
+  }
+
+  .pd-score__info:hover .pd-score__tooltip,
+  .pd-score__info:focus .pd-score__tooltip {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .pd-score__number {
+    font-size: var(--text-xl);
+    font-weight: 700;
+  }
+
+  .pd-score__stars {
+    display: flex;
+    gap: 2px;
+  }
+
+  /* ── Body ── */
+  .pd-body {
+    border: 1px solid var(--gray-300);
+    border-top: 0;
+    border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+    background: var(--white);
+  }
+
+  .pd-product {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-5);
+    padding: var(--space-5);
+  }
+
+  /* ── Gallery ── */
+  .pd-gallery {
+    min-width: 0;
+  }
+
+  .pd-gallery__main {
+    position: relative;
+  }
+
+  .pd-gallery__track {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    border-radius: var(--radius-xs);
+  }
+
+  .pd-gallery__track::-webkit-scrollbar {
+    display: none;
+  }
+
+  .pd-gallery__slide {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+    aspect-ratio: 4 / 3;
+  }
+
+  .pd-gallery__slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* Reset the global button styles */
+  .pd-gallery__arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 48px;
+    padding: 0;
+    background: var(--white);
+    border: 1px solid var(--primary-900);
+    border-radius: var(--radius-xs);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+    color: var(--primary-900) !important;
+  }
+
+  .pd-gallery__arrow:hover {
+    background: var(--gray-50);
+    border-color: var(--primary-900);
+  }
+
+  .pd-gallery__arrow--prev {
+    left: var(--space-2);
+  }
+
+  .pd-gallery__arrow--next {
+    right: var(--space-2);
+  }
+
+  .pd-gallery__thumbs {
+    display: flex;
+    gap: var(--space-2);
+    margin-top: var(--space-2);
+    padding-bottom: var(--space-1-5);
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--gray-400) transparent;
+  }
+
+  .pd-gallery__thumb {
+    flex: 0 0 calc((100% - 4 * var(--space-2)) / 5);
+    aspect-ratio: 4 / 3;
+    padding: 0;
+    overflow: hidden;
+    background: none;
+    border: 2px solid transparent;
+    border-radius: var(--radius-xs);
+    box-shadow: none;
+    opacity: 0.7;
+  }
+
+  .pd-gallery__thumb:hover {
+    background: none;
+    border-color: var(--gray-300);
+    opacity: 1;
+  }
+
+  .pd-gallery__thumb.is-active {
+    border-color: var(--primary-900);
+    opacity: 1;
+  }
+
+  .pd-gallery__thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .pd-gallery__logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    min-height: 200px;
+    padding: var(--space-5);
+    background: var(--gray-50);
+    border-radius: var(--radius-xs);
+  }
+
+  .pd-gallery__logo img {
+    max-width: 240px;
+    max-height: 80px;
+    width: auto;
+    object-fit: contain;
+  }
+
+  /* ── Details ── */
+  .pd-details {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .pd-details__highlights {
+    margin-bottom: var(--space-5);
+  }
+
+  .pd-details__highlights-heading {
+    margin-bottom: var(--space-2) !important;
+    font-size: var(--text-lg);
+    font-weight: 700;
+    color: var(--black);
+  }
+
+  /* Plain bullets: beats the box-wide list reset above */
+  .product-display .pd-details__highlights-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    padding-left: var(--space-5);
+    list-style: disc;
+    font-size: var(--text-sm);
+    line-height: 1.5;
+  }
+
+  .pd-details__promo {
+    display: block;
+    margin-bottom: var(--space-5);
+    text-decoration: none;
+  }
+
+  .pd-details__promo :global(.promo-tag) {
+    width: 100%;
+  }
+
+  .pd-details__links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-2) var(--space-5);
+    margin-top: var(--space-4);
+  }
+
+  .pd-details__link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1-5);
+    font-size: var(--text-sm);
+    color: var(--gray-700);
+    text-decoration: underline;
+  }
+
+  .pd-details__link:hover {
+    color: var(--primary-700);
+  }
+
+  /* ── Tabs ── */
+  .pd-tabs__nav {
+    display: flex;
+    justify-content: center;
+    padding: var(--space-1) var(--space-2) 0;
+    background: var(--primary-950);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .pd-tabs__nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Reset the global button styles */
+  .pd-tabs__tab {
+    flex-shrink: 0;
+    padding: var(--space-4);
+    background: none;
+    border: 0;
+    border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+    box-shadow: none;
+    font-size: var(--text-base);
+    font-weight: 700;
+    white-space: nowrap;
+    color: var(--white) !important;
+  }
+
+  .pd-tabs__tab:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border: 0;
+  }
+
+  .pd-tabs__tab[aria-selected="true"] {
+    background: var(--white);
+    color: var(--primary-900) !important;
+  }
+
+  .pd-tabs__tab:focus-visible {
+    outline: 2px solid var(--primary-300);
+    outline-offset: -2px;
+  }
+
+  .pd-tabs__panel {
+    padding: var(--space-8) var(--space-5);
+  }
+
+  /* Icon grid: Product Overview, Specs */
+  .pd-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-6) var(--space-5);
+  }
+
+  .pd-grid__item {
+    display: flex;
+    gap: var(--space-3);
+  }
+
+  .pd-grid__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    background: var(--tertiary-100);
+    border-radius: 50%;
+    color: var(--tertiary-800);
+  }
+
+  .pd-grid__title {
+    font-weight: 700;
+    line-height: 1.5;
+  }
+
+  .pd-grid__text {
+    line-height: 1.6;
+    color: var(--gray-700);
+  }
+
+  /* Pros & Cons */
+  .pd-proscons {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+  }
+
+  .pd-proscons__heading {
+    margin-bottom: var(--space-3) !important;
+    font-weight: 700;
+  }
+
+  .pd-proscons__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .pd-proscons__item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-2);
+    line-height: 1.5;
+  }
+
+  .pd-proscons__item svg {
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .pd-proscons__item--pro svg {
+    color: #16a34a;
+  }
+
+  .pd-proscons__item--con svg {
+    color: var(--gray-400);
+  }
+
+  .pd-bottom-line {
+    line-height: 1.7;
+  }
+
+  /* ── Tablet and phone ── */
+  @media only screen and (max-width: 768px) /* --breakpoint-tablet */ {
+    .pd-header {
+      padding: var(--space-3) var(--space-4);
+    }
+
+    /* The score wraps onto its own line at the left, so hang the tooltip from the
+       start of the row instead of the icon, or it runs off the left edge */
+    .pd-score {
+      position: relative;
+      margin-left: 0;
+    }
+
+    .pd-score__info {
+      position: static;
+    }
+
+    .pd-score__tooltip {
+      left: 0;
+      right: auto;
+      top: calc(100% + 4px);
+    }
+
+    .pd-product {
+      grid-template-columns: 1fr;
+      padding: var(--space-4);
+    }
+
+    /* Tabs scroll sideways instead of squeezing */
+    .pd-tabs__nav {
+      justify-content: flex-start;
+    }
+
+    .pd-tabs__tab {
+      padding: var(--space-3);
+      font-size: var(--text-sm);
+    }
+
+    .pd-tabs__panel {
+      padding: var(--space-5) var(--space-4);
+    }
+
+    .pd-grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-4);
+    }
+  }
+</style>
