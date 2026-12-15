@@ -279,7 +279,7 @@ Write the article to `src/content/articles/<file-name>.mdx`, working in this ord
    - `title`, plus `seoTitle` if the schema has it
    - `subtitle` and `metaDescription`
    - `category`, `pubDate`, `updatedDate`, `author: "ben-smith"`
-   - `image`, `company`, `pageType`
+   - `image`, `pageType`, and on review articles `reviewedCompany` (the reviewed company's slug, for the Review schema)
 
    `title` and `subtitle` are Hemmingway's, as checked in item 2. Write `metaDescription` (and `seoTitle` when the schema has it) last, from the finished article, following style guide 5.1 and 5.2. Remove the H1 and the `Subtitle:` line from the body, since the layout renders both from the frontmatter.
 7. **Run the POP check.**
@@ -316,7 +316,6 @@ Look in `src/components` before you start, in case a component has been added si
 - **Tables** stay as Markdown tables.
 - **Images.** Insert images from `src/assets/` with `<figure>`, `<Image>`, and a `<figcaption>`, the way existing articles do. Choosing photos and writing captions follows style guide 5.9.
 - **Featured image.** For the `image` field, pick an image that no other article uses as its featured image. Check the `image` field of every article first. If every fitting image is taken, tell me so I can add one.
-- **Never use ArticlePromoBox.** Don't import it and don't put it in the MDX body. The layout adds a promo box on its own.
 
 ## Affiliate Links
 

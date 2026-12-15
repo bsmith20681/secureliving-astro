@@ -15,8 +15,9 @@ const articles = defineCollection({
     excerpt: z.string().optional(),
     authorImage: z.string().optional(),
     authorBio: z.string().optional(),
-    company: z.string().optional(),
-    review: z.boolean().optional(),
+    // Review articles only: slug of the company being reviewed. Used for the Review schema
+    // (star rating from the company's yaml). Leave it out on every other article.
+    reviewedCompany: z.string().optional(),
     pageType: z.enum(['topLevel', 'supporting']),
   }),
 });

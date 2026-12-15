@@ -63,7 +63,7 @@ const bySlug = Object.fromEntries(articles.map(a => [a.slug, a]));
 
 // Internal links anywhere in the body, including component props: ](/sec/slug/) and href="/sec/slug/".
 const LINK_RE = /(?:\]\(|href=\{?["'`])(?:https?:\/\/(?:www\.)?secureliving\.com)?\/(home-security-systems|guides)\/([a-z0-9-]+)\/?(?:#[^)"'`\s]*)?/g;
-const AFFILIATE_RE = /CompanyData\.website|<PromoLine|<CompanyCard|<ArticlePromoBox/;
+const AFFILIATE_RE = /CompanyData\.website|<PromoLine|<CompanyCard/;
 
 for (const a of articles) {
   a.outLinks = new Set();

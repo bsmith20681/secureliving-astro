@@ -1,0 +1,31 @@
+---
+/**
+ * @component TableOfContents
+ * @description "On This Page" links, one per H2 in the article body. Renders nothing
+ *   when the article has no H2s. Styles live in style.css (.article-toc).
+ * @usage Used by ArticleLayout in the desktop sidebar. Not for use inside MDX.
+ * @example <TableOfContents headings={headings} />
+ * @props
+ *   headings: MarkdownHeading[] — the headings returned by render(article)
+ */
+import type { MarkdownHeading } from 'astro';
+
+interface Props {
+  headings: MarkdownHeading[];
+}
+
+const { headings } = Astro.props;
+
+const links = headings.filter((heading) => heading.depth === 2);
+---
+
+{links.length > 0 && (
+  <nav class="article-toc" aria-labelledby="article-toc-heading">
+    <p class="article-toc__heading" id="article-toc-heading">On This Page</p>
+    <ul class="article-toc__links">
+      {links.map((heading) => (
+        <li><a class="article-toc__link" href={`#${heading.slug}`}>{heading.text}</a></li>
+      ))}
+    </ul>
+  </nav>
+)}

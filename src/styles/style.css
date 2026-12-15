@@ -1118,26 +1118,94 @@ figcaption {
   max-width: 840px !important;
 }
 
-/* Article sidebar (sticky promo box) */
+/* Article sidebar: sticky "On This Page" links */
 .article-row {
   align-items: flex-start;
 }
 
 .article-sidebar {
   position: sticky;
-  top: 20px;
-  margin-top: -150px;
+  top: var(--space-5);
+  padding-top: var(--space-5);
+  padding-left: var(--space-6);
 }
 
-@media (max-width: 992px) {
-  .article-content {
-    order: 2;
-  }
+/* Desktop only; below this the article takes the full width */
+@media only screen and (max-width: 991px) /* --breakpoint-desktop */ {
   .article-sidebar {
-    position: static;
-    top: 0;
-    margin-top: var(--space-4);
-    order: 1;
+    display: none;
+  }
+}
+
+.article-toc {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.article-toc__heading {
+  margin: 0;
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--primary-900);
+}
+
+/* Fixed max height: long lists scroll inside the box, short ones don't show a scrollbar.
+   Never taller than the screen, so the bottom links stay reachable on short laptops. */
+.article-toc__links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-height: min(60rem, calc(100vh - 12rem));
+  overflow-y: auto;
+  margin: 0;
+  padding: 0 var(--space-2) 0 0;
+  list-style: none;
+}
+
+.article-toc__links::-webkit-scrollbar {
+  width: 8px;
+}
+
+.article-toc__links::-webkit-scrollbar-thumb {
+  background-color: var(--primary-900);
+  border-radius: var(--radius-full);
+}
+
+/* Firefox has no ::-webkit-scrollbar; Chrome would drop the styles above if it saw these */
+@supports not selector(::-webkit-scrollbar) {
+  .article-toc__links {
+    scrollbar-width: thin;
+    scrollbar-color: var(--primary-900) transparent;
+  }
+}
+
+/* The flex gap does the spacing; drop the global li margins */
+.article-toc__links li {
+  margin: 0;
+}
+
+.article-toc__link {
+  font-size: var(--text-base);
+  line-height: 1.6;
+  color: var(--gray-600);
+  text-decoration: underline;
+  transition: color 0.2s ease;
+}
+
+.article-toc__link:hover {
+  color: var(--primary-700);
+}
+
+/* Leave a little room above a heading when a link jumps to it */
+.article-content h2 {
+  scroll-margin-top: var(--space-5);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.article-toc) {
+    scroll-behavior: smooth;
   }
 }
 
@@ -2309,7 +2377,7 @@ input.sl-radio-btn:checked + label {
   white-space: nowrap;
 }
 
-/* Main button with "On Vivint's website" under it (same style as ArticlePromoBox) */
+/* Main button with "On Vivint's website" under it */
 .company-card__cta {
   display: flex;
   flex-direction: column;

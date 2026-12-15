@@ -267,7 +267,7 @@ if (selfLink) add("FAIL", "self link", selfLink);
 
 const hasAffiliate = /CompanyData\.website|<PromoLine/.test(body);
 if (type !== "guide") add(hasAffiliate ? "PASS" : "FAIL", "affiliate links", hasAffiliate ? "present" : "none found");
-if (/ArticlePromoBox/.test(body)) add("FAIL", "ArticlePromoBox", "never use it, the layout adds one");
+if (/ArticlePromoBox/.test(body)) add("FAIL", "ArticlePromoBox", "the component was deleted; remove it");
 if (/on this page|table of contents/i.test(proseText)) add("FAIL", "table of contents", "found");
 
 // Word count against brief
