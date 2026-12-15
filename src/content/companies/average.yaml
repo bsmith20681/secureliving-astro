@@ -1,0 +1,206 @@
+# ─────────────────────────────────────────────────────────────
+# AVERAGE COMPANY — a baseline, not a real company.
+# Represents the typical home security company when writing reviews
+# ("ADT's monitoring costs more than average"). Never compare, rank, or review it,
+# and never link to it or show it as a pick.
+#
+# Built from the six companies we've reviewed (ADT, ADT DIY, Cove, Ring, SimpliSafe,
+# Vivint), as of December 2026:
+#   - Ratings and prices: the mean, rounded (ratings to 1 decimal, prices to the cent).
+#   - True/false fields: what most of the six do. "3 of 6" marks a tie, set to false.
+#   - Lists: items at least 4 of the 6 have.
+# Update it whenever a company's yaml changes or a company is added.
+# ─────────────────────────────────────────────────────────────
+name: "Average"
+slug: "average"
+phone: ""
+# website and logo are required by the schema; these placeholders are never shown.
+website: "https://www.secureliving.com/"
+rating:
+  overall: 4.1 # 4.5, 4, 4.5, 3.5, 3.5, 4.5
+  equipment: 4.3 # 5, 4, 4.5, 4, 3, 5
+  features: 4.3 # 5, 4.5, 4, 4, 3.5, 5
+  pricing: 3.7 # 3.5, 3.5, 4.5, 3.5, 3, 4
+  easeOfUse: 4.5 # 4.5, 4.5, 4.5, 4.5, 4, 5
+  customerService: 3.9 # 4, 4, 4, 3.5, 4, 4
+logo: "../../assets/secureliving-logo-md-300x54.png"
+
+# ── Overview ──────────────────────────────────────────────
+installType: "diy" # 4 of 6 are DIY (ADT and Vivint are professional)
+contractRequired: false # 5 of 6 (only ADT requires one)
+monthToMonth: true # 5 of 6
+bestFor: "Baseline only. Not a real company."
+notesAboutContract: >
+  Most companies are month to month with no penalty to cancel. Financing the equipment
+  (ADT, Vivint) ties you to the service until the balance is paid off.
+
+# ── Display Box ───────────────────────────────────────────
+displayBox:
+  productDetails: []
+  keyFeatures: []
+  bottomLine: ""
+
+# ── Unique Features ───────────────────────────────────────
+uniqueFeatures: [] # an average company has none by definition
+
+# ── Pros & Cons ───────────────────────────────────────────
+# What most of the six offer or lack, not opinions about a real system.
+pros:
+  - "24/7 professional monitoring for police, fire, and medical" # 6 of 6
+  - "Cellular backup and a backup battery" # 6 of 6
+  - "No long-term contract" # 5 of 6
+  - "Doorbell, indoor, and outdoor cameras" # 6 of 6
+  - "One app for security and cameras" # 6 of 6
+
+cons:
+  - "No touchscreen keypad" # 3 of 6
+  - "Cameras don't record without Wi-Fi" # 3 of 6
+  - "Limited home automation" # 3 of 6 rated limited
+
+# ── Pricing ───────────────────────────────────────────────
+pricing:
+  monthly:
+    min: 28.99 # 42.99, 24.99, 23, 20, 32.99, 29.99
+    max: 58.49 # 48.99, 39.99, 33, 99, 79.99, 49.99 (Ring's $99 and SimpliSafe's $79.99 live-guard plans pull this up)
+    notes: "Average starting price for monitoring is about $29/mo. Plans with cameras or extras average about $58/mo."
+  equipment:
+    min: 320.50 # 369, 169, 130, 376, 280, 599
+    max: null # only Ring lists one
+    notes: "Average starting equipment price is about $320."
+  contractLength: "None" # 4 of 6
+  activationFee: null
+  cancelFee: null
+
+# ── Monitoring ────────────────────────────────────────────
+monitoring:
+  247: true # 6 of 6
+  dispatchTypes:
+    - police
+    - fire
+    - medical
+  connection:
+    wifi: true # 6 of 6
+    cellular: true # 6 of 6
+    landline: false # 0 of 6
+  backupBattery: true # 6 of 6
+  monitoringStations: null # only ADT DIY lists a number
+  twoWayTalk: true # 4 of 6 (not Ring or SimpliSafe)
+
+# ── Equipment ─────────────────────────────────────────────
+equipment:
+  panel:
+    touchscreen: false # 3 of 6 (ADT, Cove, Vivint)
+    type: "Keypad"
+  sensors:
+    doorWindow: true # 6 of 6
+    motion: true # 6 of 6
+    glassBreak: true # 6 of 6
+  keyfob: false # 3 of 6 (ADT, ADT DIY, SimpliSafe)
+  siren: true # 6 of 6
+
+# ── Security Sensors ──────────────────────────────────────
+securitySensors:
+  - "Door / window sensor" # 6 of 6
+  - "Motion sensor" # 6 of 6
+  - "Glass break sensor" # 6 of 6
+  - "Water / leak sensor" # 6 of 6
+  - "Temperature / freeze sensor" # 4 of 6
+  - "Smoke detector" # 6 of 6
+  - "Carbon monoxide (CO) detector" # 6 of 6
+  - "Panic button / emergency pendant" # 4 of 6
+
+# ── Cameras ───────────────────────────────────────────────
+cameras:
+  doorbell: true # 6 of 6
+  outdoor: true # 6 of 6
+  indoor: true # 6 of 6
+  powerOptions:
+    - wired # 6 of 6
+    - battery # 6 of 6
+  features:
+    hd: true # 6 of 6
+    nightVision: true # 6 of 6
+    twoWayTalk: true # 6 of 6
+    liveView: true # 6 of 6
+    continuousRecording: true # 4 of 6, usually as a paid upgrade (not Cove or SimpliSafe)
+    aiSearch: false # 1 of 6 (Ring)
+  videoStorage:
+    days: 30 # most common: 4 of the 5 that list it (Ring keeps 180)
+    local: false # 2 of 6 (Cove, Ring)
+    cloud: true # 6 of 6
+  recordsWithoutWifi: false # 3 of 6 (ADT, Cove, Vivint)
+  proprietaryToService: false # 4 of 6 keep working after you cancel
+
+# ── Camera Specs ──────────────────────────────────────────
+# Left blank: none of the six companies have camera specs filled in yet.
+cameraSpecs:
+  doorbell:
+    model: ""
+    price: null
+    resolution: ""
+    fieldOfView: ""
+    power: ""
+    nightVision: ""
+    twoWayTalk: null
+    recordsWithoutWifi: null
+    localStorage: null
+    continuousRecording: null
+    personDetection: null
+    packageDetection: null
+  indoor:
+    model: ""
+    price: null
+    resolution: ""
+    fieldOfView: ""
+    power: ""
+    nightVision: ""
+    twoWayTalk: null
+    recordsWithoutWifi: null
+    localStorage: null
+    continuousRecording: null
+    personDetection: null
+    privacyShutter: null
+  outdoor:
+    model: ""
+    price: null
+    resolution: ""
+    fieldOfView: ""
+    power: ""
+    nightVision: ""
+    twoWayTalk: null
+    recordsWithoutWifi: null
+    localStorage: null
+    continuousRecording: null
+    personDetection: null
+    weatherRating: ""
+    spotlight: null
+    siren: null
+
+# ── Home Automation ───────────────────────────────────────
+homeAutomation:
+  zWaveSupport: true # 4 of 6 (not Cove or SimpliSafe)
+  compatibleDevices:
+    - doorLock # 5 of 6
+    - thermostat # 4 of 6
+  nestCompatible: false # 3 of 6 (ADT, ADT DIY, Vivint)
+  automations: true # 5 of 6 (not Ring)
+  scenes: false # 3 of 6 (ADT, ADT DIY, Vivint)
+  thirdPartyApp: false # 1 of 6 (Ring)
+  rating: "good" # middle of best x2, good x1, limited x3
+
+# ── Mobile App ────────────────────────────────────────────
+mobileApp:
+  rating: "good" # middle of excellent x3, good x2, fair x1
+  singleApp: true # 6 of 6
+  remoteArmDisarm: true # 6 of 6
+  multiProperty: false # 0 of 6
+  remoteUserManagement: true # 6 of 6
+  cameraIntegrated: true # 6 of 6
+
+# ── Thoughts ────────────────────────────────────────────────
+review: >
+  The average home security company offers 24/7 professional monitoring with cellular
+  backup, door, window, motion, and glass break sensors, and doorbell, indoor, and
+  outdoor cameras with 30 days of cloud storage, all in one app. Monitoring starts
+  around $29 a month and equipment around $320, usually with no long-term contract.
+  About half the companies have a touchscreen keypad or cameras that record without Wi-Fi.
