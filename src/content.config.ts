@@ -22,6 +22,21 @@ const articles = defineCollection({
   }),
 });
 
+// One camera in a company's cameraSpecs. Blank strings and nulls mean "not filled in yet".
+const cameraSpec = z.object({
+  model: z.string(),
+  price: z.number().nullable(),
+  resolution: z.string(),
+  fieldOfView: z.string(),
+  power: z.string(),
+  nightVision: z.string(),
+  twoWayTalk: z.boolean().nullable(),
+  recordsWithoutWifi: z.boolean().nullable(),
+  localStorage: z.boolean().nullable(),
+  continuousRecording: z.boolean().nullable(),
+  personDetection: z.boolean().nullable(),
+});
+
 const companies = defineCollection({
   loader: glob({ pattern: '**/*.yaml', base: './src/content/companies' }),
   schema: ({ image }) => z.object({
@@ -49,6 +64,16 @@ const companies = defineCollection({
     contractRequired: z.boolean(),
     monthToMonth: z.boolean(),
     bestFor: z.string(),
+
+    // Display Box
+    displayBox: z.object({
+      productDetails: z.array(z.string()),
+      keyFeatures: z.array(z.string()),
+      bottomLine: z.string(),
+    }).optional(),
+
+    // Unique Features
+    uniqueFeatures: z.array(z.string()).optional(),
 
     // Pros & Cons
     pros: z.array(z.string()),
@@ -99,6 +124,9 @@ const companies = defineCollection({
       siren: z.boolean(),
     }),
 
+    // Security Sensors
+    securitySensors: z.array(z.string()).optional(),
+
     // Cameras
     cameras: z.object({
       doorbell: z.boolean(),
@@ -121,6 +149,17 @@ const companies = defineCollection({
       recordsWithoutWifi: z.boolean(),
       proprietaryToService: z.boolean(),
     }),
+
+    // Camera Specs
+    cameraSpecs: z.object({
+      doorbell: cameraSpec.extend({ packageDetection: z.boolean().nullable() }),
+      indoor: cameraSpec.extend({ privacyShutter: z.boolean().nullable() }),
+      outdoor: cameraSpec.extend({
+        weatherRating: z.string(),
+        spotlight: z.boolean().nullable(),
+        siren: z.boolean().nullable(),
+      }),
+    }).optional(),
 
     // Home Automation
     homeAutomation: z.object({

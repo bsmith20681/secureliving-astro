@@ -22,6 +22,15 @@ notesAboutContract: >
   Since the system is DIY and you pay for everything upfront, there is no contract.
   Service is month to month. You can cancel whenever you want with no penalty.
 
+# ── Display Box ───────────────────────────────────────────
+displayBox:
+  productDetails: [] # one short string per line, e.g. - "Professional installation"
+  keyFeatures: [] # one short string per line, e.g. - "24/7 professional monitoring"
+  bottomLine: "" # paragraph; for multiple lines use  bottomLine: >
+
+# ── Unique Features ───────────────────────────────────────
+uniqueFeatures: [] # one short string per line, e.g. - "Live video monitoring with Active Guard"
+
 # ── Pros & Cons ───────────────────────────────────────────
 pros:
   - "Best Value. High Quality Equipment for the Price"
@@ -81,6 +90,17 @@ equipment:
   keyfob: false
   siren: true
 
+# ── Security Sensors ──────────────────────────────────────
+securitySensors:
+  - "Door / window sensor"
+  - "Garage door sensor"
+  - "Motion sensor"
+  - "Glass break sensor"
+  - "Water / leak sensor"
+  - "Smoke detector"
+  - "Carbon monoxide (CO) detector"
+  - "Panic button / emergency pendant"
+
 # ── Cameras ───────────────────────────────────────────────
 cameras:
   doorbell: true
@@ -103,6 +123,50 @@ cameras:
     cloud: true
   recordsWithoutWifi: true # SD card local recording continues without Wi-Fi
   proprietaryToService: false # eufy cameras — can resync to eufy app if you cancel Cove
+
+# ── Camera Specs ──────────────────────────────────────────
+cameraSpecs:
+  doorbell:
+    model: ""
+    price: null
+    resolution: "" # e.g. "2K (2560 x 1440)"
+    fieldOfView: "" # e.g. "160° diagonal"
+    power: "" # wired | battery | both
+    nightVision: "" # e.g. "color" or "infrared"
+    twoWayTalk: null # true | false
+    recordsWithoutWifi: null # true | false
+    localStorage: null # true | false (SD card or hub)
+    continuousRecording: null # true | false (24/7, not just clips)
+    personDetection: null # true | false
+    packageDetection: null # true | false
+  indoor:
+    model: ""
+    price: null
+    resolution: "" # e.g. "2K (2560 x 1440)"
+    fieldOfView: "" # e.g. "160° diagonal"
+    power: "" # wired | battery | both
+    nightVision: "" # e.g. "color" or "infrared"
+    twoWayTalk: null # true | false
+    recordsWithoutWifi: null # true | false
+    localStorage: null # true | false (SD card or hub)
+    continuousRecording: null # true | false (24/7, not just clips)
+    personDetection: null # true | false
+    privacyShutter: null # true | false
+  outdoor:
+    model: ""
+    price: null
+    resolution: "" # e.g. "2K (2560 x 1440)"
+    fieldOfView: "" # e.g. "160° diagonal"
+    power: "" # wired | battery | both
+    nightVision: "" # e.g. "color" or "infrared"
+    twoWayTalk: null # true | false
+    recordsWithoutWifi: null # true | false
+    localStorage: null # true | false (SD card or hub)
+    continuousRecording: null # true | false (24/7, not just clips)
+    personDetection: null # true | false
+    weatherRating: "" # e.g. "IP65"
+    spotlight: null # true | false
+    siren: null # true | false
 
 # ── Home Automation ───────────────────────────────────────
 homeAutomation:

@@ -23,6 +23,15 @@ notesAboutContract: >
   "ADT has a minimum of a 12 month agreement if you purchase the equipment upfront. You can choose to finance the equipment up to 
   36 months. If you finance the equipment then you are required to keep the service as long as you have balance on the equipment."
 
+# ── Display Box ───────────────────────────────────────────
+displayBox:
+  productDetails: [] # one short string per line, e.g. - "Professional installation"
+  keyFeatures: [] # one short string per line, e.g. - "24/7 professional monitoring"
+  bottomLine: "" # paragraph; for multiple lines use  bottomLine: >
+
+# ── Unique Features ───────────────────────────────────────
+uniqueFeatures: [] # one short string per line, e.g. - "Live video monitoring with Active Guard"
+
 # ── Pros & Cons ───────────────────────────────────────────
 pros:
   - "Top-of-line equipment"
@@ -77,6 +86,17 @@ equipment:
   keyfob: true
   siren: true
 
+# ── Security Sensors ──────────────────────────────────────
+securitySensors:
+  - "Door / window sensor"
+  - "Motion sensor"
+  - "Glass break sensor"
+  - "Water / leak sensor"
+  - "Temperature / freeze sensor"
+  - "Smoke detector"
+  - "Carbon monoxide (CO) detector"
+  - "Heat detector"
+
 # ── Cameras ───────────────────────────────────────────────
 cameras:
   doorbell: true
@@ -98,6 +118,50 @@ cameras:
     cloud: true
   recordsWithoutWifi: true # records up to 1 hour without Wi-Fi, then stops
   proprietaryToService: false # Nest cameras keep working through the Google Home app if you cancel
+
+# ── Camera Specs ──────────────────────────────────────────
+cameraSpecs:
+  doorbell:
+    model: ""
+    price: null
+    resolution: "" # e.g. "2K (2560 x 1440)"
+    fieldOfView: "" # e.g. "160° diagonal"
+    power: "" # wired | battery | both
+    nightVision: "" # e.g. "color" or "infrared"
+    twoWayTalk: null # true | false
+    recordsWithoutWifi: null # true | false
+    localStorage: null # true | false (SD card or hub)
+    continuousRecording: null # true | false (24/7, not just clips)
+    personDetection: null # true | false
+    packageDetection: null # true | false
+  indoor:
+    model: ""
+    price: null
+    resolution: "" # e.g. "2K (2560 x 1440)"
+    fieldOfView: "" # e.g. "160° diagonal"
+    power: "" # wired | battery | both
+    nightVision: "" # e.g. "color" or "infrared"
+    twoWayTalk: null # true | false
+    recordsWithoutWifi: null # true | false
+    localStorage: null # true | false (SD card or hub)
+    continuousRecording: null # true | false (24/7, not just clips)
+    personDetection: null # true | false
+    privacyShutter: null # true | false
+  outdoor:
+    model: ""
+    price: null
+    resolution: "" # e.g. "2K (2560 x 1440)"
+    fieldOfView: "" # e.g. "160° diagonal"
+    power: "" # wired | battery | both
+    nightVision: "" # e.g. "color" or "infrared"
+    twoWayTalk: null # true | false
+    recordsWithoutWifi: null # true | false
+    localStorage: null # true | false (SD card or hub)
+    continuousRecording: null # true | false (24/7, not just clips)
+    personDetection: null # true | false
+    weatherRating: "" # e.g. "IP65"
+    spotlight: null # true | false
+    siren: null # true | false
 
 # ── Home Automation ───────────────────────────────────────
 homeAutomation:
