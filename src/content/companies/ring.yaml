@@ -23,12 +23,33 @@ notesAboutContract: >
 
 # ── Display Box ───────────────────────────────────────────
 displayBox:
-  productDetails: [] # one short string per line, e.g. - "Professional installation"
-  keyFeatures: [] # one short string per line, e.g. - "24/7 professional monitoring"
-  bottomLine: "" # paragraph; for multiple lines use  bottomLine: >
+  productDetails:
+    - "DIY installation, about an hour and a half" # review transcript
+    - "Whole Home Enhanced kit" # review transcript
+    - "Base station and push-button keypad" # review transcript: no touchscreen
+    - "4 door/window sensors and 1 motion sensor" # review transcript
+    - "Video doorbell and outdoor camera" # review transcript
+    - "Month-to-month, no contract" # review transcript
+  keyFeatures:
+    - "24/7 professional monitoring for police, fire, and medical" # review transcript
+    - "Wi-Fi with cellular backup" # review transcript
+    - "Up to 180 days of video history" # review transcript
+    - "AI notifications that describe what the camera sees" # review transcript
+    - "24/7 recording for $3/mo per camera" # review transcript
+    - "Virtual Guard live camera monitoring ($99/mo)" # review transcript
+  bottomLine: > # review transcript: "I would give it a thumbs up", "if you're already in this kind of Ring ecosystem"
+    Ring is a solid, easy-to-install system with excellent cameras, a smooth app, and one of the
+    lowest monthly prices at $20 a month. The alarm side is basic: no touchscreen keypad, no two-way
+    voice through the panel, cameras that stop recording without Wi-Fi, and limited home automation.
+    The equipment costs more than Cove, which gets you a similar setup for about $100 less. If you
+    already have Ring cameras and want to add alarm monitoring, it's a good pick.
 
 # ── Unique Features ───────────────────────────────────────
-uniqueFeatures: [] # one short string per line, e.g. - "Live video monitoring with Active Guard"
+# Things this company does that none of the other five reviewed companies do.
+uniqueFeatures:
+  - "AI notifications that describe what the camera sees" # review transcript; the others have aiSearch: false
+  - "Up to 180 days of video history" # review transcript; the others keep 30 days or less
+  - "Neighbors crime and alert feed in the app" # ring-review.mdx
 
 # ── Pros & Cons ───────────────────────────────────────────
 pros:
@@ -60,7 +81,7 @@ pricing:
     notes: "Whole Home Enhanced Package normally costs $500. Got it on sale for $376 — includes hub, panel, 4 door/window sensors, motion sensor, doorbell camera, and outdoor camera."
   contractLength: "None"
   activationFee: null
-  cancelFee: null
+  cancelFee: 0 # review transcript: "cancel whenever you want and there's no penalty"
 
 # ── Monitoring ────────────────────────────────────────────
 monitoring:
@@ -127,48 +148,51 @@ cameras:
   proprietaryToService: false
 
 # ── Camera Specs ──────────────────────────────────────────
+# Models from the boxes in Ben's kit photo. Prices are ring.com list prices, seen 2026-12-16.
+# localStorage: Ben says video can be stored on the panel, but Ring's docs tie local storage
+# to the Ring Alarm Pro base station with a microSD card. Confirm which base station he has.
 cameraSpecs:
   doorbell:
-    model: ""
-    price: null
-    resolution: "" # e.g. "2K (2560 x 1440)"
-    fieldOfView: "" # e.g. "160° diagonal"
-    power: "" # wired | battery | both
-    nightVision: "" # e.g. "color" or "infrared"
-    twoWayTalk: null # true | false
-    recordsWithoutWifi: null # true | false
-    localStorage: null # true | false (SD card or hub)
-    continuousRecording: null # true | false (24/7, not just clips)
-    personDetection: null # true | false
-    packageDetection: null # true | false
+    model: "Battery Doorbell Plus" # Ben's kit photo; ring.com now sells the 2K version
+    price: null # not found
+    resolution: "1536p HD+ (head-to-toe)" # ring.com support
+    fieldOfView: "150° horizontal x 150° vertical" # ring.com support
+    power: "both" # battery or doorbell wiring
+    nightVision: "color" # ring.com support
+    twoWayTalk: true # review transcript
+    recordsWithoutWifi: false # review transcript
+    localStorage: true # review transcript: record on the panel; see note above
+    continuousRecording: false # Ring: 24/7 recording needs continuous power; not on battery doorbells
+    personDetection: true
+    packageDetection: true # ring.com support
   indoor:
-    model: ""
-    price: null
-    resolution: "" # e.g. "2K (2560 x 1440)"
-    fieldOfView: "" # e.g. "160° diagonal"
-    power: "" # wired | battery | both
-    nightVision: "" # e.g. "color" or "infrared"
-    twoWayTalk: null # true | false
-    recordsWithoutWifi: null # true | false
-    localStorage: null # true | false (SD card or hub)
-    continuousRecording: null # true | false (24/7, not just clips)
-    personDetection: null # true | false
-    privacyShutter: null # true | false
+    model: "Indoor Cam (2nd Gen)" # Ben has no Ring indoor camera; Ring's base indoor model
+    price: 49.99 # ring.com list price; on sale for $19.99
+    resolution: "1080p HD"
+    fieldOfView: "143° diagonal"
+    power: "wired" # plug-in
+    nightVision: "color"
+    twoWayTalk: true
+    recordsWithoutWifi: false # Ben: Ring cameras need Wi-Fi to record
+    localStorage: true # see note above
+    continuousRecording: true # $3/mo per camera
+    personDetection: true
+    privacyShutter: true # manual privacy cover
   outdoor:
-    model: ""
-    price: null
-    resolution: "" # e.g. "2K (2560 x 1440)"
-    fieldOfView: "" # e.g. "160° diagonal"
-    power: "" # wired | battery | both
-    nightVision: "" # e.g. "color" or "infrared"
-    twoWayTalk: null # true | false
-    recordsWithoutWifi: null # true | false
-    localStorage: null # true | false (SD card or hub)
-    continuousRecording: null # true | false (24/7, not just clips)
-    personDetection: null # true | false
-    weatherRating: "" # e.g. "IP65"
-    spotlight: null # true | false
-    siren: null # true | false
+    model: "Spotlight Cam Plus (Battery)" # Ben's kit photo
+    price: 149.99 # ring.com list price; on sale for $69.99
+    resolution: "1080p HD with HDR"
+    fieldOfView: "140° horizontal x 80° vertical"
+    power: "both" # battery, solar, or plug-in
+    nightVision: "infrared" # Ben's night footage is black and white; Ring doesn't say
+    twoWayTalk: true # review transcript
+    recordsWithoutWifi: false # review transcript
+    localStorage: true # see note above
+    continuousRecording: true # only when plugged in, $3/mo
+    personDetection: true
+    weatherRating: "" # not found
+    spotlight: true # two 3000K spotlights
+    siren: true
 
 # ── Home Automation ───────────────────────────────────────
 homeAutomation:

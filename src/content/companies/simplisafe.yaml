@@ -23,12 +23,32 @@ notesAboutContract: >
 
 # ── Display Box ───────────────────────────────────────────
 displayBox:
-  productDetails: [] # one short string per line, e.g. - "Professional installation"
-  keyFeatures: [] # one short string per line, e.g. - "24/7 professional monitoring"
-  bottomLine: "" # paragraph; for multiple lines use  bottomLine: >
+  productDetails:
+    - "DIY installation, about 1.5 to 2 hours" # review transcript
+    - "Push-button keypad, no touchscreen" # review transcript
+    - "Door/window, motion, and glass break sensors" # review transcript
+    - "Indoor, outdoor, and doorbell cameras" # review transcript
+    - "Smart lock that fits your existing deadbolt" # review transcript
+    - "Works only with SimpliSafe sensors" # review transcript
+  keyFeatures:
+    - "24/7 monitoring for police, fire, and medical" # review transcript
+    - "Wi-Fi with cellular backup" # review transcript
+    - "Active Guard: live agents watch your outdoor cameras" # review transcript; $49/mo overnight, $79/mo 24/7
+    - "Two-way talk on every camera" # review transcript
+    - "Month-to-month, no contract" # review transcript
+  bottomLine: > # review transcript: "more proactive versus reactive", "if you're not wanting the active guard feature, I'd probably look into Cove"
+    SimpliSafe was one of the easiest DIY systems I've set up, and Active Guard is something few
+    security companies offer: live agents watch your outdoor cameras and can talk to someone casing
+    your house before a break-in. But it's no longer the budget option, at $33 a month with cameras
+    and $49 to $79 for Active Guard. The keypad is basic, there's no two-way voice, and the cameras only
+    record clips, need Wi-Fi, and stop working if you cancel. Get it if you want Active Guard; if you
+    don't, Cove costs the same monthly and less upfront.
 
 # ── Unique Features ───────────────────────────────────────
-uniqueFeatures: [] # one short string per line, e.g. - "Live video monitoring with Active Guard"
+# Things this company does that none of the other five reviewed companies do.
+uniqueFeatures:
+  - "Agents can talk through the indoor camera during an alarm" # simplisafe-review.mdx
+  - "Indoor camera privacy shutter stays closed until the alarm goes off" # simplisafe-review.mdx
 
 # ── Pros & Cons ───────────────────────────────────────────
 pros:
@@ -54,11 +74,11 @@ pricing:
     notes: "$32.99 covers basic monitoring to police, fire, medical, and access to the app on the phone. $49 per month covers monitoring and live video security monioring between 8PM-6AM. $79 per month covers monitoring and 24/7 live video security monitoring."
   equipment:
     min: 280
-    max: null
+    max: 733.90 # The Beacon package, simplisafe-review.mdx
     notes: "My system cost $965.89, but I was able to get 50% off so I only paid $519.10."
   contractLength: "None"
   activationFee: null
-  cancelFee: null
+  cancelFee: 0 # review transcript: "cancel whenever you want with no penalty"
 
 # ── Monitoring ────────────────────────────────────────────
 monitoring:
@@ -122,48 +142,49 @@ cameras:
   proprietaryToService: true # cameras stop working if you cancel
 
 # ── Camera Specs ──────────────────────────────────────────
+# Prices are simplisafe.com list prices, seen 2026-12-16.
 cameraSpecs:
   doorbell:
-    model: ""
-    price: null
-    resolution: "" # e.g. "2K (2560 x 1440)"
-    fieldOfView: "" # e.g. "160° diagonal"
-    power: "" # wired | battery | both
-    nightVision: "" # e.g. "color" or "infrared"
-    twoWayTalk: null # true | false
-    recordsWithoutWifi: null # true | false
-    localStorage: null # true | false (SD card or hub)
-    continuousRecording: null # true | false (24/7, not just clips)
-    personDetection: null # true | false
-    packageDetection: null # true | false
+    model: "Video Doorbell Pro" # simplisafe-review.mdx; discontinued, replaced by the Series 2
+    price: null # not found
+    resolution: "1080p"
+    fieldOfView: "162°" # simplisafe-review.mdx
+    power: "wired" # needs existing doorbell wiring
+    nightVision: "infrared"
+    twoWayTalk: true # review transcript
+    recordsWithoutWifi: false # review transcript
+    localStorage: false # cloud only
+    continuousRecording: false # review transcript: clips only
+    personDetection: true
+    packageDetection: false # Series 2 only
   indoor:
-    model: ""
-    price: null
-    resolution: "" # e.g. "2K (2560 x 1440)"
-    fieldOfView: "" # e.g. "160° diagonal"
-    power: "" # wired | battery | both
-    nightVision: "" # e.g. "color" or "infrared"
-    twoWayTalk: null # true | false
-    recordsWithoutWifi: null # true | false
-    localStorage: null # true | false (SD card or hub)
-    continuousRecording: null # true | false (24/7, not just clips)
-    personDetection: null # true | false
-    privacyShutter: null # true | false
+    model: "Smart Alarm Wireless Indoor Camera" # simplisafe-review.mdx
+    price: 149.99
+    resolution: "1536p"
+    fieldOfView: "125° diagonal"
+    power: "both" # rechargeable battery or USB power
+    nightVision: "infrared"
+    twoWayTalk: true # review transcript
+    recordsWithoutWifi: false # review transcript
+    localStorage: false # cloud only
+    continuousRecording: false # review transcript
+    personDetection: true
+    privacyShutter: true # automatic
   outdoor:
-    model: ""
-    price: null
-    resolution: "" # e.g. "2K (2560 x 1440)"
-    fieldOfView: "" # e.g. "160° diagonal"
-    power: "" # wired | battery | both
-    nightVision: "" # e.g. "color" or "infrared"
-    twoWayTalk: null # true | false
-    recordsWithoutWifi: null # true | false
-    localStorage: null # true | false (SD card or hub)
-    continuousRecording: null # true | false (24/7, not just clips)
-    personDetection: null # true | false
-    weatherRating: "" # e.g. "IP65"
-    spotlight: null # true | false
-    siren: null # true | false
+    model: "Outdoor Security Camera Series 2" # Ben: plugged in for Active Guard, $200
+    price: 199.99
+    resolution: "1080p"
+    fieldOfView: "140°"
+    power: "both" # battery or power cable (needed for Active Guard)
+    nightVision: "infrared (color with spotlight)"
+    twoWayTalk: true # review transcript
+    recordsWithoutWifi: false # review transcript
+    localStorage: false # cloud only
+    continuousRecording: false # review transcript
+    personDetection: true
+    weatherRating: "IP65"
+    spotlight: true
+    siren: true # 90 dB
 
 # ── Home Automation ───────────────────────────────────────
 homeAutomation:

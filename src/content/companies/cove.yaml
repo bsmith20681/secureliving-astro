@@ -24,12 +24,31 @@ notesAboutContract: >
 
 # ── Display Box ───────────────────────────────────────────
 displayBox:
-  productDetails: [] # one short string per line, e.g. - "Professional installation"
-  keyFeatures: [] # one short string per line, e.g. - "24/7 professional monitoring"
-  bottomLine: "" # paragraph; for multiple lines use  bottomLine: >
+  productDetails:
+    - "DIY installation" # review transcript
+    - "Touchscreen keypad panel" # review transcript
+    - "Hub that plugs into your router" # review transcript
+    - "Door/window, motion, and glass break sensors" # review transcript
+    - "Eufy indoor, doorbell, and solar outdoor cameras" # Cove vs ADT transcript
+    - "Equipment paid upfront, no contract" # review transcript
+  keyFeatures:
+    - "24/7 professional monitoring for police, fire, and medical" # review transcript
+    - "Wi-Fi with cellular backup" # review transcript
+    - "Two-way voice through the panel" # review transcript
+    - "Cameras record locally without Wi-Fi" # review transcript
+    - "Unlimited cameras for the same monthly price" # review transcript
+    - "$5/month equipment credit on the camera plan" # review transcript
+  bottomLine: > # review transcript closing: "best values ... rock solid equipment ... I would definitely recommend Cove"
+    Cove is the best value in home security right now. You get rock solid equipment,
+    a touchscreen panel, and 24/7 monitoring for a low monthly price with no contract.
+    There's no home automation, so if you want your locks, lights, and thermostat in one
+    app, look at ADT or Vivint. If you just want home security without breaking the bank,
+    I'd recommend Cove.
 
 # ── Unique Features ───────────────────────────────────────
-uniqueFeatures: [] # one short string per line, e.g. - "Live video monitoring with Active Guard"
+# Things this company does that none of the other five reviewed companies do.
+uniqueFeatures:
+  - "$5/month equipment credit on the camera plan" # in every comparison transcript; none of the others offer it
 
 # ── Pros & Cons ───────────────────────────────────────────
 pros:
@@ -60,8 +79,8 @@ pricing:
     max: null
     notes: "I Paid $250.48 with 70% off + free indoor camera for full system including 3 cameras, panel, sensors, motion sensor, and glass break sensor."
   contractLength: "None"
-  activationFee: null
-  cancelFee: null
+  activationFee: 0 # covesmart.com/cove-vs-adt: "no activation fees"
+  cancelFee: 0 # covesmart.com/cove-vs-adt: "Cancel anytime—no penalties"
 
 # ── Monitoring ────────────────────────────────────────────
 monitoring:
@@ -75,7 +94,7 @@ monitoring:
     cellular: true # cellular backup
     landline: false
   backupBattery: true
-  monitoringStations: null
+  monitoringStations: 3 # covesmart.com/services: "3 award-winning monitoring stations"
   twoWayTalk: true # built into the panel
 
 # ── Equipment ─────────────────────────────────────────────
@@ -125,48 +144,50 @@ cameras:
   proprietaryToService: false # eufy cameras — can resync to eufy app if you cancel Cove
 
 # ── Camera Specs ──────────────────────────────────────────
+# Ben's cameras are eufy models (from his box photos); specs are eufy's.
+# Prices left null: Cove now sells newer cameras with different specs.
 cameraSpecs:
   doorbell:
-    model: ""
-    price: null
-    resolution: "" # e.g. "2K (2560 x 1440)"
-    fieldOfView: "" # e.g. "160° diagonal"
-    power: "" # wired | battery | both
-    nightVision: "" # e.g. "color" or "infrared"
-    twoWayTalk: null # true | false
-    recordsWithoutWifi: null # true | false
-    localStorage: null # true | false (SD card or hub)
-    continuousRecording: null # true | false (24/7, not just clips)
-    personDetection: null # true | false
-    packageDetection: null # true | false
+    model: "eufy Video Doorbell S220 with Chime" # Ben's box photo
+    price: null # not found
+    resolution: "2K (2560 x 1920)" # eufy
+    fieldOfView: "" # not found
+    power: "both" # review transcript: battery or wired
+    nightVision: "" # not found
+    twoWayTalk: true # review transcript
+    recordsWithoutWifi: true # to the SD card in the chime
+    localStorage: true # SD card in the chime
+    continuousRecording: false # review transcript
+    personDetection: true # eufy
+    packageDetection: null # not found
   indoor:
-    model: ""
-    price: null
-    resolution: "" # e.g. "2K (2560 x 1440)"
-    fieldOfView: "" # e.g. "160° diagonal"
-    power: "" # wired | battery | both
-    nightVision: "" # e.g. "color" or "infrared"
-    twoWayTalk: null # true | false
-    recordsWithoutWifi: null # true | false
-    localStorage: null # true | false (SD card or hub)
-    continuousRecording: null # true | false (24/7, not just clips)
-    personDetection: null # true | false
-    privacyShutter: null # true | false
+    model: "eufy Indoor Cam Mini 2K (T8414)" # Ben's box photo
+    price: null # not found
+    resolution: "2K (2304 x 1296)" # eufy
+    fieldOfView: "99°" # eufy; pans 360° and tilts 100°
+    power: "wired"
+    nightVision: "infrared" # eufy
+    twoWayTalk: true # review transcript
+    recordsWithoutWifi: true # review transcript
+    localStorage: true # microSD slot
+    continuousRecording: false # not through Cove (eufy's own app allows it)
+    personDetection: true # eufy
+    privacyShutter: null # not found
   outdoor:
-    model: ""
-    price: null
-    resolution: "" # e.g. "2K (2560 x 1440)"
-    fieldOfView: "" # e.g. "160° diagonal"
-    power: "" # wired | battery | both
-    nightVision: "" # e.g. "color" or "infrared"
-    twoWayTalk: null # true | false
-    recordsWithoutWifi: null # true | false
-    localStorage: null # true | false (SD card or hub)
-    continuousRecording: null # true | false (24/7, not just clips)
-    personDetection: null # true | false
-    weatherRating: "" # e.g. "IP65"
-    spotlight: null # true | false
-    siren: null # true | false
+    model: "eufy SoloCam S220 (T8134)" # Ben's box photo
+    price: null # not found
+    resolution: "2K (2560 x 1440)" # eufy
+    fieldOfView: "135°" # eufy
+    power: "battery" # solar-charged; review transcript: "no way to plug it in"
+    nightVision: "infrared" # eufy
+    twoWayTalk: true # review transcript
+    recordsWithoutWifi: true # review transcript
+    localStorage: true # 8GB built-in storage, no SD slot
+    continuousRecording: false # eufy: no continuous recording
+    personDetection: true # eufy
+    weatherRating: "IP67" # eufy
+    spotlight: false # eufy
+    siren: true # eufy: 75 dB
 
 # ── Home Automation ───────────────────────────────────────
 homeAutomation:

@@ -25,12 +25,32 @@ notesAboutContract: >
 
 # ── Display Box ───────────────────────────────────────────
 displayBox:
-  productDetails: [] # one short string per line, e.g. - "Professional installation"
-  keyFeatures: [] # one short string per line, e.g. - "24/7 professional monitoring"
-  bottomLine: "" # paragraph; for multiple lines use  bottomLine: >
+  productDetails:
+    - "Professional installation" # review transcript: "have them do it"
+    - "7-inch touchscreen Command Panel" # SimpliSafe vs ADT transcript
+    - "Google Nest doorbell and outdoor camera" # review transcript
+    - "Door/window, motion, and glass break sensors" # review transcript
+    - "Can reuse existing hardwired sensors" # review transcript: "they can take over and use those sensors"
+  keyFeatures:
+    - "24/7 professional monitoring for police, fire, and medical" # review transcript
+    - "Cellular connection, works without Wi-Fi" # ADT vs Ring transcript
+    - "Two-way voice through the panel" # ADT vs Ring transcript
+    - "Six monitoring centers" # review transcript
+    - "Nest Aware included with the camera plan" # review transcript: "baked into your price"
+    - "Same monthly price for any number of cameras" # review transcript
+    - "Z-Wave scenes and automations" # review transcript
+    - "Optional 24/7 recording for $10/month" # review transcript
+  bottomLine: > # review transcript: "just have them do it", "the only con is just the upfront price"
+    ADT is the system I'd pick if you want someone else to install everything, including the outdoor
+    cameras, and to come back out if something breaks. The touchscreen panel, Nest cameras, and Z-Wave
+    smart home control all work well, and the monthly price stays the same no matter how many cameras you add.
+    The downsides are the upfront equipment cost, the 12-month minimum agreement, and needing the Google
+    Home app for camera video. If price matters most, a DIY system will cost you less.
 
 # ── Unique Features ───────────────────────────────────────
-uniqueFeatures: [] # one short string per line, e.g. - "Live video monitoring with Active Guard"
+# Things this company does that none of the other five reviewed companies do.
+uniqueFeatures:
+  - "Professionally installed cameras with no per-camera monthly fee" # Vivint charges $5/mo per camera; ADT DIY and Cove are self-install
 
 # ── Pros & Cons ───────────────────────────────────────────
 pros:
@@ -71,7 +91,7 @@ monitoring:
     cellular: true # cellular backup
     landline: false
   backupBattery: true
-  monitoringStations: null
+  monitoringStations: 6 # review transcript: "six different monitoring stations"
   twoWayTalk: true
 
 # ── Equipment ─────────────────────────────────────────────
@@ -120,48 +140,49 @@ cameras:
   proprietaryToService: false # Nest cameras keep working through the Google Home app if you cancel
 
 # ── Camera Specs ──────────────────────────────────────────
+# Prices are Google Store list prices, seen 2026-12-16. adt.com blocks automated access.
 cameraSpecs:
   doorbell:
-    model: ""
-    price: null
-    resolution: "" # e.g. "2K (2560 x 1440)"
-    fieldOfView: "" # e.g. "160° diagonal"
-    power: "" # wired | battery | both
-    nightVision: "" # e.g. "color" or "infrared"
-    twoWayTalk: null # true | false
-    recordsWithoutWifi: null # true | false
-    localStorage: null # true | false (SD card or hub)
-    continuousRecording: null # true | false (24/7, not just clips)
-    personDetection: null # true | false
-    packageDetection: null # true | false
+    model: "Google Nest Doorbell (battery)" # from Ben's product photos
+    price: 199.99 # store.google.com
+    resolution: "HD (960 x 1280)"
+    fieldOfView: "145° diagonal"
+    power: "both" # battery or existing doorbell wiring
+    nightVision: "infrared"
+    twoWayTalk: true # review transcript
+    recordsWithoutWifi: true # up to 1 hour (review transcript)
+    localStorage: false # 1-hour internal buffer only, no SD card
+    continuousRecording: false # Google: the battery doorbell cannot record 24/7
+    personDetection: true
+    packageDetection: true
   indoor:
-    model: ""
-    price: null
-    resolution: "" # e.g. "2K (2560 x 1440)"
-    fieldOfView: "" # e.g. "160° diagonal"
-    power: "" # wired | battery | both
-    nightVision: "" # e.g. "color" or "infrared"
-    twoWayTalk: null # true | false
-    recordsWithoutWifi: null # true | false
-    localStorage: null # true | false (SD card or hub)
-    continuousRecording: null # true | false (24/7, not just clips)
-    personDetection: null # true | false
-    privacyShutter: null # true | false
+    model: "Google Nest Cam Indoor (wired, 3rd gen)" # not tested by Ben; per Google's ADT support page and security.org
+    price: 129.99 # store.google.com
+    resolution: "2K (2560 x 1440)"
+    fieldOfView: "152° diagonal"
+    power: "wired"
+    nightVision: "infrared"
+    twoWayTalk: true
+    recordsWithoutWifi: true # up to 1 hour
+    localStorage: false # internal buffer only
+    continuousRecording: true # with the $10/mo add-on
+    personDetection: true
+    privacyShutter: false # none listed on the spec page
   outdoor:
-    model: ""
-    price: null
-    resolution: "" # e.g. "2K (2560 x 1440)"
-    fieldOfView: "" # e.g. "160° diagonal"
-    power: "" # wired | battery | both
-    nightVision: "" # e.g. "color" or "infrared"
-    twoWayTalk: null # true | false
-    recordsWithoutWifi: null # true | false
-    localStorage: null # true | false (SD card or hub)
-    continuousRecording: null # true | false (24/7, not just clips)
-    personDetection: null # true | false
-    weatherRating: "" # e.g. "IP65"
-    spotlight: null # true | false
-    siren: null # true | false
+    model: "Google Nest Cam (battery)" # from Ben's product photos
+    price: 199.99 # store.google.com, 1-pack
+    resolution: "1080p HDR"
+    fieldOfView: "130° diagonal"
+    power: "both" # battery or plugged in
+    nightVision: "infrared"
+    twoWayTalk: true # review transcript
+    recordsWithoutWifi: true # up to 1 hour (review transcript)
+    localStorage: false # internal buffer only
+    continuousRecording: true # only when plugged in, with the $10/mo add-on
+    personDetection: true
+    weatherRating: "IP54"
+    spotlight: false
+    siren: false # none listed on the spec page
 
 # ── Home Automation ───────────────────────────────────────
 homeAutomation:

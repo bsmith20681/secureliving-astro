@@ -27,12 +27,35 @@ notesAboutContract: >
 
 # ── Display Box ───────────────────────────────────────────
 displayBox:
-  productDetails: [] # one short string per line, e.g. - "Professional installation"
-  keyFeatures: [] # one short string per line, e.g. - "24/7 professional monitoring"
-  bottomLine: "" # paragraph; for multiple lines use  bottomLine: >
+  productDetails:
+    - "Professional installation" # review transcript
+    - "Smart Hub 7-inch touchscreen panel" # Vivint vs ADT transcript
+    - "Doorbell camera" # review transcript
+    - "Outdoor camera with floodlight add-on" # review transcript
+    - "Door/window, motion, and glass break sensors" # Vivint vs SimpliSafe transcript
+    - "Smart door lock and Nest thermostat" # Cove vs Vivint transcript
+    - "Can take over existing hardwired sensors" # review transcript
+  keyFeatures:
+    - "24/7 monitoring for police, fire, and medical" # Vivint vs ADT transcript
+    - "Cellular connection, no landline needed" # review transcript
+    - "Two-way voice through the panel" # review transcript
+    - "Deter mode with whistle and red light ring" # review transcript
+    - "Cameras keep recording without Wi-Fi" # review transcript
+    - "Z-Wave smart home control and automations" # review transcript
+    - "One app for security, cameras, and smart home" # review transcript
+    - "Optional 24/7 recording for $7/month" # review transcript
+  bottomLine: > # review transcript: "cameras are my favorite and most used part", "if you only want cameras, I probably wouldn't go with Vivint"
+    After more than three years with Vivint, I'm still happy with it, and the cameras and app
+    are the parts I use most. It's the most complete security and smart home setup I've lived
+    with, and everything runs from one app. It costs more, especially at $5 a month per camera,
+    and the cameras only work with Vivint. It's best for people who want security and smart home
+    control together, not for anyone who only wants cameras or a basic alarm.
 
 # ── Unique Features ───────────────────────────────────────
-uniqueFeatures: [] # one short string per line, e.g. - "Live video monitoring with Active Guard"
+# Things this company does that none of the other five reviewed companies do.
+uniqueFeatures:
+  - "Deter mode: cameras whistle and light a red ring at people they detect" # Cove vs Vivint transcript
+  - "Floodlight add-on that turns on in deter mode" # Vivint vs ADT transcript
 
 # ── Pros & Cons ───────────────────────────────────────────
 pros:
@@ -60,7 +83,7 @@ pricing:
     notes: "Financing available; cost rolled into monthly bill"
   contractLength: "60 months"
   activationFee: null
-  cancelFee: null
+  cancelFee: 0 # no penalty if equipment is paid upfront; a financed balance is still due
 
 # ── Monitoring ────────────────────────────────────────────
 monitoring:
@@ -122,48 +145,50 @@ cameras:
   proprietaryToService: true # cameras stop working if you cancel
 
 # ── Camera Specs ──────────────────────────────────────────
+# Specs from vivint.com and support.vivint.com. Vivint doesn't list camera prices.
+# Video output is 1080p on both of Ben's cameras; only the outdoor camera's sensor is 4K.
 cameraSpecs:
   doorbell:
-    model: ""
-    price: null
-    resolution: "" # e.g. "2K (2560 x 1440)"
-    fieldOfView: "" # e.g. "160° diagonal"
-    power: "" # wired | battery | both
-    nightVision: "" # e.g. "color" or "infrared"
-    twoWayTalk: null # true | false
-    recordsWithoutWifi: null # true | false
-    localStorage: null # true | false (SD card or hub)
-    continuousRecording: null # true | false (24/7, not just clips)
-    personDetection: null # true | false
-    packageDetection: null # true | false
+    model: "Doorbell Camera Pro" # vivint.com
+    price: null # not found
+    resolution: "1080p (1664 x 1664 sensor)" # vivint.com spec table
+    fieldOfView: "180° horizontal x 180° vertical"
+    power: "wired" # doorbell wiring or outlet, no battery
+    nightVision: "infrared"
+    twoWayTalk: true # review transcript
+    recordsWithoutWifi: true # review transcript
+    localStorage: true # 64GB microSD; the panel acts as a DVR
+    continuousRecording: true # $7/mo upgrade
+    personDetection: true
+    packageDetection: true
   indoor:
-    model: ""
-    price: null
-    resolution: "" # e.g. "2K (2560 x 1440)"
-    fieldOfView: "" # e.g. "160° diagonal"
-    power: "" # wired | battery | both
-    nightVision: "" # e.g. "color" or "infrared"
-    twoWayTalk: null # true | false
-    recordsWithoutWifi: null # true | false
-    localStorage: null # true | false (SD card or hub)
-    continuousRecording: null # true | false (24/7, not just clips)
-    personDetection: null # true | false
-    privacyShutter: null # true | false
+    model: "Indoor Camera Pro" # vivint.com; Ben doesn't own one
+    price: null # not found
+    resolution: "1080p HD"
+    fieldOfView: "150° horizontal x 80° vertical"
+    power: "wired" # no battery
+    nightVision: "infrared"
+    twoWayTalk: true
+    recordsWithoutWifi: true # built-in recording
+    localStorage: true # up to 10 days of 24/7 DVR
+    continuousRecording: true # paid upgrade
+    personDetection: true
+    privacyShutter: false # software privacy mode only
   outdoor:
-    model: ""
-    price: null
-    resolution: "" # e.g. "2K (2560 x 1440)"
-    fieldOfView: "" # e.g. "160° diagonal"
-    power: "" # wired | battery | both
-    nightVision: "" # e.g. "color" or "infrared"
-    twoWayTalk: null # true | false
-    recordsWithoutWifi: null # true | false
-    localStorage: null # true | false (SD card or hub)
-    continuousRecording: null # true | false (24/7, not just clips)
-    personDetection: null # true | false
-    weatherRating: "" # e.g. "IP65"
-    spotlight: null # true | false
-    siren: null # true | false
+    model: "Outdoor Camera Pro" # likely Gen 2; current model is Outdoor Camera Pro 3 with the same core specs
+    price: null # not found
+    resolution: "1080p (4K sensor)" # support.vivint.com
+    fieldOfView: "140°"
+    power: "wired" # Power over Ethernet, no battery
+    nightVision: "" # not found
+    twoWayTalk: true # review transcript
+    recordsWithoutWifi: true # review transcript
+    localStorage: true # 64GB internal SD
+    continuousRecording: true # $7/mo upgrade
+    personDetection: true
+    weatherRating: "IP65"
+    spotlight: true # with the Spotlight Pro add-on, which Ben has
+    siren: true # 85 dB speaker
 
 # ── Home Automation ───────────────────────────────────────
 homeAutomation:

@@ -24,12 +24,32 @@ notesAboutContract: >
 
 # ── Display Box ───────────────────────────────────────────
 displayBox:
-  productDetails: [] # one short string per line, e.g. - "Professional installation"
-  keyFeatures: [] # one short string per line, e.g. - "24/7 professional monitoring"
-  bottomLine: "" # paragraph; for multiple lines use  bottomLine: >
+  productDetails:
+    - "Self-install in about 2 hours" # review: "took me about two hours"
+    - "Base station with built-in keypad" # review
+    - "Peel-and-stick sensors, no tools" # review
+    - "Google Nest cameras" # review
+    - "Equipment paid upfront, no contract" # review
+  keyFeatures:
+    - "24/7 monitoring from ADT's 6 stations" # review
+    - "Cellular backup and 24-hour backup battery" # review
+    - "Z-Wave smart home control with custom automations" # review
+    - "Nest Aware included on the camera plan" # review
+    - "Video verification on the camera plan" # review
+    - "Optional 24/7 recording for $10/month" # review
+  bottomLine: > # adt-diy-review.mdx (article-templates version)
+    ADT DIY is the best DIY system I've tested for home automation, and the Nest cameras are
+    excellent, with the bonus that they keep working if you cancel. The tradeoffs are a basic
+    push-button keypad, cameras that stop recording after an hour without Wi-Fi, and a monthly
+    bill a few dollars higher than Cove or Ring. It's best for DIYers who want smart home control
+    without paying for a professionally installed system.
 
 # ── Unique Features ───────────────────────────────────────
-uniqueFeatures: [] # one short string per line, e.g. - "Live video monitoring with Active Guard"
+# Things this company does that none of the other five reviewed companies do.
+uniqueFeatures:
+  - "Z-Wave automations with day and time schedules in a DIY system" # review: "That kind of scheduling is rare for a DIY system"
+  - "ADT's 6-station monitoring with no contract" # pro-install ADT requires a 12-month agreement
+  - "Google Nest cameras in a self-install system" # review
 
 # ── Pros & Cons ───────────────────────────────────────────
 pros:
@@ -60,7 +80,7 @@ pricing:
     notes: "I Paid $350 for base station, sensors, motion sensor, glass break sensor, plus 2 free Nest cameras. Cost varies based on equipment needs."
   contractLength: "None"
   activationFee: null
-  cancelFee: null
+  cancelFee: 0 # review FAQ: "cancel the service anytime with no penalty"
 
 # ── Monitoring ────────────────────────────────────────────
 monitoring:
@@ -123,48 +143,49 @@ cameras:
   proprietaryToService: false # cameras still work via Nest app if you cancel ADT
 
 # ── Camera Specs ──────────────────────────────────────────
+# Prices are Google Store list prices, seen 2026-12-16. adt.com blocks automated access.
 cameraSpecs:
   doorbell:
-    model: ""
-    price: null
-    resolution: "" # e.g. "2K (2560 x 1440)"
-    fieldOfView: "" # e.g. "160° diagonal"
-    power: "" # wired | battery | both
-    nightVision: "" # e.g. "color" or "infrared"
-    twoWayTalk: null # true | false
-    recordsWithoutWifi: null # true | false
-    localStorage: null # true | false (SD card or hub)
-    continuousRecording: null # true | false (24/7, not just clips)
-    personDetection: null # true | false
-    packageDetection: null # true | false
+    model: "Google Nest Doorbell (battery)" # Ben only says "Nest doorbell"; inferred from his portrait footage, confirm
+    price: 199.99 # store.google.com
+    resolution: "HD (960 x 1280)"
+    fieldOfView: "145° diagonal"
+    power: "both" # Ben's is wired in
+    nightVision: "infrared"
+    twoWayTalk: true # review
+    recordsWithoutWifi: false # records about 1 hour without Wi-Fi, then stops
+    localStorage: false # 1-hour internal buffer only
+    continuousRecording: false # Google: the battery doorbell cannot record 24/7
+    personDetection: true
+    packageDetection: true # with Nest Aware, included in the camera plan
   indoor:
-    model: ""
-    price: null
-    resolution: "" # e.g. "2K (2560 x 1440)"
-    fieldOfView: "" # e.g. "160° diagonal"
-    power: "" # wired | battery | both
-    nightVision: "" # e.g. "color" or "infrared"
-    twoWayTalk: null # true | false
-    recordsWithoutWifi: null # true | false
-    localStorage: null # true | false (SD card or hub)
-    continuousRecording: null # true | false (24/7, not just clips)
-    personDetection: null # true | false
-    privacyShutter: null # true | false
+    model: "" # not found
+    price: null # not found
+    resolution: "" # not found
+    fieldOfView: "" # not found
+    power: "" # not found
+    nightVision: "" # not found
+    twoWayTalk: null # not found
+    recordsWithoutWifi: null # not found
+    localStorage: null # not found
+    continuousRecording: null # not found
+    personDetection: null # not found
+    privacyShutter: null # not found
   outdoor:
-    model: ""
-    price: null
-    resolution: "" # e.g. "2K (2560 x 1440)"
-    fieldOfView: "" # e.g. "160° diagonal"
-    power: "" # wired | battery | both
-    nightVision: "" # e.g. "color" or "infrared"
-    twoWayTalk: null # true | false
-    recordsWithoutWifi: null # true | false
-    localStorage: null # true | false (SD card or hub)
-    continuousRecording: null # true | false (24/7, not just clips)
-    personDetection: null # true | false
-    weatherRating: "" # e.g. "IP65"
-    spotlight: null # true | false
-    siren: null # true | false
+    model: "Google Nest Cam (battery)" # article photos
+    price: 199.99 # store.google.com, 1-pack
+    resolution: "1080p HDR"
+    fieldOfView: "130° diagonal"
+    power: "both" # Ben's is wired in
+    nightVision: "infrared"
+    twoWayTalk: true # review
+    recordsWithoutWifi: false # records about 1 hour without Wi-Fi, then stops
+    localStorage: false # internal buffer only
+    continuousRecording: true # only when plugged in, $10/mo extra
+    personDetection: true
+    weatherRating: "IP54"
+    spotlight: false
+    siren: null # not found
 
 # ── Home Automation ───────────────────────────────────────
 homeAutomation:
