@@ -107,6 +107,8 @@ const companies = defineCollection({
       }),
       backupBattery: z.boolean(),
       monitoringStations: z.number().nullable(),
+      // Two-way voice through the panel.
+      twoWayTalk: z.boolean().optional(),
     }),
 
     // Equipment

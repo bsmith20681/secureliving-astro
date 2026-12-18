@@ -1,0 +1,6 @@
+
+
+My testing process is meant to mimic the exact experience that you’d have if you ordered a home security system, including the buying process, installation, and long-term usage. I buy, install, and test every security system in my home. I use each security system every day for a minimum of a week. So far, I’ve tested ADT, ADT DIY, Cove, Ring, SimpliSafe, and Vivint.
+After spending time with each security system, I put each system through a series of hands-on tests to get a better understanding of each system’s strengths and weaknesses. The table below provides some examples of the tests I run on home security systems.
+At the end of my testing process, I score each security system based on 19 different criteria. Each criterion is scored on a scale of 1 (well below average) to 5 (well above average). These scores are then combined (weighted) to come up with an overall score for each security system.
+I also compare each security system to the average system that I’ve tested. The table below shows the average values of all the security systems that I’ve tested so far.

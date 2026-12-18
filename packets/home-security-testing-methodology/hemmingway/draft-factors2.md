@@ -1,0 +1,21 @@
+
+
+### Security Features
+Security features are what protect you if something goes wrong. I look at who is contacted, how they are contacted, and if the system will keep working if you lose power or the internet. This includes 24/7 professional monitoring (police, fire, and medical), two-way voice through the panel, cellular backup, and a backup battery. I also consider whether the company can take over an existing hardwired security system or another company’s wireless sensors.
+To earn at least 3 out of 5 stars for security features, the system must include 24/7 professional monitoring (police, fire, and medical), two-way voice through the panel, cellular backup, and a backup battery. Higher scores are awarded to systems that can take over your existing hardwired system or another company’s wireless sensors. That means you don’t have to buy new sensors.
+
+### Security Equipment
+Security equipment is the hardware you’ll be living with every day. I consider whether the panel is a touchscreen, whether it is DIY or professional installation, and how many different types of sensors are available.
+To earn at least 3 out of 5 stars for security equipment, the security system must include a push button keypad (not touchscreen), a DIY installation that takes about two hours, and at least one of each of these sensors: door and window, motion, glass break, water leak, temperature, smoke, carbon monoxide, and panic button. Higher scores are given for systems that include a touchscreen panel, which makes it easier to change settings, update codes, and view cameras. It’s also better to have professional installation included and additional sensor types (e.g. garage door or mailbox sensor).
+
+### Security Cameras
+I rate security cameras based on how well they are able to capture what’s happening in and around your home and whether they have the features to deter someone from breaking in (not just capture footage). I consider video resolution, 24/7 recording, ability to record without Wi-Fi, deterrence features, and package detection.
+To earn at least 3 out of 5 stars for security cameras, the system needs to have 1080p video, 24/7 recording (paid upgrade), a siren on the outdoor camera, and package detection on the doorbell. Note that the average camera will stop recording if the Wi-Fi goes down. Higher scores are given for cameras with a higher resolution than 1080p, offer 24/7 recording for free, can continue to record to an SD card or panel without Wi-Fi, and deterrence features beyond a siren (lights, whistle, or live agents watching your cameras).
+
+### Home Automation
+Home automation features describe how well the security system is able to control other things in your home like your door lock or thermostat. I consider smart home capability, how easy it is to set up “automations” (rules you create like “lock the door when I arm my security system”), and device compatibility (how many types and brands of devices it can control).
+To earn at least 3 out of 5 stars for home automation, the system needs to support Z-Wave (a very common smart home standard), work with a smart lock and a thermostat, and allow you to set up automations with the system’s app (not with a separate app). Higher scores are given to systems that can also control lights and garage doors, create “scenes” (run multiple automations with one button), set automations to run based on the day and time, and can support more devices and brands.
+
+### Pricing & Contract
+Finally, you need to know what you’re paying and what you’re locked into. I take into account what the contract is and what value you are getting. Value doesn’t just refer to the total price, but whether I think the price makes sense for what you’re getting.
+To earn at least 3 out of 5 stars for pricing and contract, the system cannot require a contract and the price needs to be reasonable. To earn a 3 out of 5 stars, you’re getting a system that’s fairly priced (the average security system costs $29-$58 per month for monitoring and $320 for equipment), but you’re not getting any above-average features for that price point. Lower scores are given to systems that require a contract. Higher scores are given to systems that offer features well beyond what you’d expect to see at that price.

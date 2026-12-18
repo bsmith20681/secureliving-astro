@@ -26,7 +26,7 @@ rating:
 logo: "../../assets/secureliving-logo-md-300x54.png"
 
 # ── Overview ──────────────────────────────────────────────
-installType: "diy" # 4 of 6 are DIY (ADT and Vivint are professional)
+installType: "professional" # 4 of 6 are DIY (ADT and Vivint are professional)
 contractRequired: false # 5 of 6 (only ADT requires one)
 monthToMonth: true # 5 of 6
 bestFor: "Baseline only. Not a real company."
@@ -60,13 +60,13 @@ cons:
 # ── Pricing ───────────────────────────────────────────────
 pricing:
   monthly:
-    min: 28.99 # 42.99, 24.99, 23, 20, 32.99, 29.99
-    max: 58.49 # 48.99, 39.99, 33, 99, 79.99, 49.99 (Ring's $99 and SimpliSafe's $79.99 live-guard plans pull this up)
-    notes: "Average starting price for monitoring is about $29/mo. Plans with cameras or extras average about $58/mo."
+    min: 39.99 # set by Ben, not the mean (mean was 28.99 from 42.99, 24.99, 23, 20, 32.99, 29.99)
+    max: 59.99 # set by Ben, not the mean (mean was 58.49 from 48.99, 39.99, 33, 99, 79.99, 49.99)
+    notes: "Average starting price for monitoring is about $40/mo. Plans with cameras or extras average about $60/mo."
   equipment:
-    min: 320.50 # 369, 169, 130, 376, 280, 599
+    min: 600 # set by Ben, not the mean (mean was 320.50 from 369, 169, 130, 376, 280, 599)
     max: null # only Ring lists one
-    notes: "Average starting equipment price is about $320."
+    notes: "Average starting equipment price is about $600."
   contractLength: "None" # 4 of 6
   activationFee: null
   cancelFee: null
@@ -90,7 +90,7 @@ monitoring:
 equipment:
   panel:
     touchscreen: false # 3 of 6 (ADT, Cove, Vivint)
-    type: "Keypad"
+    type: "Push Button Keypad"
   sensors:
     doorWindow: true # 6 of 6
     motion: true # 6 of 6

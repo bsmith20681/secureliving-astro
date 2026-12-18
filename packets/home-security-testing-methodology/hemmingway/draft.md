@@ -1,0 +1,4 @@
+
+
+I've purchased and installed six home security systems in my home over the last few years. I spend plenty of time using each system to understand what sort of security it provides my family and what it's capable of when it comes to home automation.
+However, I'm not just taking these home security systems for a test drive. I score each system on the features and equipment it offers. Each criterion is rated from 1 to 5 against an “average” home security system that I built from the systems I’ve tested. The criteria scores are weighted and then added together to create the overall score. With this process I can recommend the best home security system for your home with confidence.

@@ -1,0 +1,209 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { Image } from 'astro:assets';
+import { getEntry } from 'astro:content';
+import heroImg from '../assets/featured-images/ben-with-all-tested-security-systems.jpg';
+import processImg from '../assets/featured-images/ben-with-ring-and-adt-equipment.jpg';
+import nightImg from '../assets/adt/nest-doorbell-night-vision.jpg';
+import installImg from '../assets/adt-diy/adt-diy-installing-door-sensor-above-frame.jpg';
+import panelImg from '../assets/adt/adt-command-panel-home-screen.jpg';
+import deterImg from '../assets/vivint/vivint-outdoor-deter-night-time-v2.png';
+import lockImg from '../assets/adt/adt-smart-lock-with-app.jpg';
+
+const reviews = [
+  { name: 'ADT', href: '/home-security-systems/adt-review/' },
+  { name: 'ADT DIY', href: '/home-security-systems/adt-diy-review/' },
+  { name: 'Cove', href: '/home-security-systems/cove-review/' },
+  { name: 'Ring', href: '/home-security-systems/ring-review/' },
+  { name: 'SimpliSafe', href: '/home-security-systems/simplisafe-review/' },
+  { name: 'Vivint', href: '/home-security-systems/vivint-review/' },
+];
+
+// The average system, built from src/content/companies/average.yaml.
+const averageEntry = await getEntry('companies', 'average');
+if (!averageEntry) throw new Error('Company "average" not found in companies collection');
+const avg = averageEntry.data;
+
+const average = [
+  ['Monitoring', `24/7 for ${avg.monitoring.dispatchTypes.join(', ')}`],
+  ['Connection Type', avg.monitoring.connection.cellular ? 'Wi-Fi and cellular' : 'Wi-Fi'],
+  ['Backup battery', avg.monitoring.backupBattery ? 'Yes' : 'No'],
+  ['Two-way voice through the panel', avg.monitoring.twoWayTalk ? 'Yes' : 'No'],
+  ['Panel', avg.equipment.panel.type],
+  ['Install type', avg.installType === 'diy' ? 'DIY' : 'Professional'],
+  ['Cameras', [avg.cameras.doorbell && 'Doorbell', avg.cameras.indoor && 'indoor', avg.cameras.outdoor && 'outdoor'].filter(Boolean).join(', ')],
+  ['Video storage', `${avg.cameras.videoStorage.days} days`],
+  ['24/7 recording', avg.cameras.features.continuousRecording ? 'Yes' : 'No'],
+  ['Records without Wi-Fi', avg.cameras.recordsWithoutWifi ? 'Yes' : 'No'],
+  ['Automations', avg.homeAutomation.automations ? 'Yes' : 'No'],
+  ['Contract', avg.pricing.contractLength],
+  ['Monitoring price', `$${avg.pricing.monthly.min} to $${avg.pricing.monthly.max} a month`],
+  ['Equipment price', `From $${avg.pricing.equipment.min?.toFixed(2)}`],
+];
+
+// Example hands-on tests, from Ben's test list.
+const tests = [
+  {
+    group: 'System Tests',
+    items: [
+      ['Power Outage', 'How the system performs during a power outage, and how long it lasts'],
+      ['Wi-Fi Outage', 'How well the system works when your Wi-Fi goes out'],
+      ['Signal Jamming', 'Whether the alarm still goes off when I use a radio to jam the signal'],
+      ['Response Time', 'How long it takes someone to call after I trigger the alarm'],
+    ],
+  },
+  {
+    group: 'Camera Tests',
+    items: [
+      ['License Plate', 'Whether I can read a license plate held chest high at 1, 5, 10, and 15 feet, day and night'],
+      ['Face Recognition', 'How close someone has to be for their face to be recognizable'],
+      ['Package Detection', 'Whether the camera notices when I drop off a box like a delivery driver'],
+      ['Video Storage', 'How long recorded video is kept'],
+    ],
+  },
+  {
+    group: 'Automation Tests',
+    items: [
+      ['Connection Reliability', 'Whether devices connect and respond correctly from inside and outside the house'],
+      ['Device Availability', 'How many devices it connects to, and whether it’s limited to certain brands'],
+      ['Shortcuts and Scenes', 'Whether one button in the app can run several automations at once'],
+      ['Timed Automations', 'How well I can set automations to run on a schedule'],
+    ],
+  },
+];
+
+---
+
+<PageLayout
+  title="How I Test Home Security Systems"
+  description="How I test every home security system I review: what I check for security features, equipment, cameras, home automation, and pricing, and how I score each one."
+>
+  <article class="entry">
+    <div class="entry-header">
+      <div class="container">
+        <div class="row">
+          <div class="col-xs-12 col-md-9">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+              <a href="/">Home</a>
+              <span class="breadcrumb__separator">&gt;&gt;</span>
+              <span class="breadcrumb__current">How I Test Home Security Systems</span>
+            </nav>
+            <h1 class="entry__title">How I Test Home Security Systems</h1>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-xs-12 col-md-9 article-content">
+
+    <figure>
+      <Image src={heroImg} alt="Ben Smith at a table with the panels, cameras, and sensors from every home security system he's tested" />
+    </figure>
+
+    <p>For SecureLiving.com, I've purchased and installed all the major home security brands in my home over the last few years. I've spent plenty of time using each system to understand what features it provides and how it stacks up against the competition</p>
+
+    <p>However, I'm not just taking these home security systems for a test drive. I track and score each system on the features and equipment it offers. Each criterion is rated from 1 to 5 against an “average” home security system that I built from the systems I’ve tested and what's common in the marketplace. The criteria scores are weighted and then added together to create the overall score. With this process I can recommend the best home security system for your home with confidence.</p>
+
+    <h2>My Values</h2>
+
+    <p>To provide an accurate review, I rely on my hands-on experience. I own SecureLiving.com and have over five years of experience in the home security space. I buy every system with my own money the same way you would. I install and use every system in my 2,100-square-foot home. No security company pays me to review their system. However, I may earn commissions when you buy through one of my referral links at no additional charge to you. <a href="/affiliate-disclaimer/">Read my affiliate disclosure</a>.</p>
+
+    <p>I also rely on sources outside SecureLiving.com, including my YouTube viewers, the subreddit where I and others answer questions people have about home security systems and products, each company's customer service reps, and current deals, always ensuring I provide up-to-date recommendations.</p>
+
+    <figure>
+      <Image src={processImg} alt="Ben Smith with the Ring Alarm kit, Ring cameras, and ADT touchscreen panel and Nest cameras" />
+    </figure>
+
+    <h2>My Process</h2>
+
+    <p>My testing process is meant to mimic the exact experience that you’d have if you ordered a home security system, including the buying process, installation, and long-term usage. I buy, install, and test every security system in my home. I use each security system every day for a minimum of a week.</p>
+
+    <figure>
+      <Image src={installImg} alt="Ben Smith installing an ADT DIY door sensor above the front door frame" />
+    </figure>
+
+    <p>After spending time with each security system, I put each system through a series of hands-on tests to get a better understanding of each system’s strengths and weaknesses. The table below provides some examples of the tests I run on home security systems.</p>
+
+    <table>
+      <thead>
+        <tr><th>Test</th><th>What I Check</th></tr>
+      </thead>
+      <tbody>
+        {tests.map(({ group, items }) => (
+          <>
+            <tr><td colspan="2"><strong>{group}</strong></td></tr>
+            {items.map(([name, check]) => <tr><td>{name}</td><td>{check}</td></tr>)}
+          </>
+        ))}
+      </tbody>
+    </table>
+
+    <figure>
+      <Image src={nightImg} alt="ADT Nest doorbell camera night vision footage of a person at the front door" />
+    </figure>
+
+    <p>At the end of my testing process, I score each security system based on different criteria. Each criterion is scored on a scale of 1 (well below average) to 5 (well above average). These scores are then combined (weighted) to come up with an overall score for each security system.</p>
+
+    <p>I also compare each security system to the average system that I’ve tested. The table below shows the average values of all the security systems that I’ve tested so far.</p>
+
+    <table>
+      <thead>
+        <tr><th>Category</th><th>The Average System</th></tr>
+      </thead>
+      <tbody>
+        {average.map(([label, value]) => <tr><td><strong>{label}</strong></td><td>{value}</td></tr>)}
+      </tbody>
+    </table>
+
+    <h2>Factors I Consider When Reviewing</h2>
+
+    <p>I grade every system I test on 19 criteria divided into 5 categories: Security Features, Security Equipment, Security Cameras, Home Automation, and Pricing &amp; Contract. For each of these I assign a grade from 1 (well below average) to 5 (well above average). The subsections below explain what I look for in each category and why it matters to you.</p>
+
+    <h3>Security Features</h3>
+
+    <p>Security features are what protect you if something goes wrong. I look at who is contacted, how they are contacted, and if the system will keep working if you lose power or the internet. This includes 24/7 professional monitoring (police, fire, and medical), two-way voice through the panel, cellular backup, and a backup battery. I also consider whether the company can take over an existing hardwired security system or another company’s wireless sensors.</p>
+
+    <p>To earn at least 3 out of 5 stars for security features, the system must include 24/7 professional monitoring (police, fire, and medical), two-way voice through the panel, cellular backup, and a backup battery. Higher scores are awarded to systems that can take over your existing hardwired system or another company’s wireless sensors. That means you don’t have to buy new sensors.</p>
+
+    <h3>Security Equipment</h3>
+
+    <figure>
+      <Image src={panelImg} alt="ADT Command Panel touchscreen home screen" />
+    </figure>
+
+    <p>Security equipment is the hardware you’ll be living with every day. I consider whether the panel is a touchscreen, whether it is DIY or professional installation, and how many different types of sensors are available.</p>
+
+    <p>To earn at least 3 out of 5 stars for security equipment, the security system must include a push button keypad (not touchscreen), a DIY installation that takes about two hours, and at least one of each of these sensors: door and window, motion, glass break, water leak, temperature, smoke, carbon monoxide, and panic button. Higher scores are given for systems that include a touchscreen panel, which makes it easier to change settings, update codes, and view cameras. It’s also better to have professional installation included and additional sensor types (such as a garage door or mailbox sensor).</p>
+
+    <h3>Security Cameras</h3>
+
+    <figure>
+      <Image src={deterImg} alt="Vivint outdoor camera in deter mode at night, with its red light ring on" />
+    </figure>
+
+    <p>I rate security cameras based on how well they are able to capture what’s happening in and around your home and whether they have the features to deter someone from breaking in (not just capture footage). I consider video resolution, 24/7 recording, ability to record without Wi-Fi, deterrence features, and package detection.</p>
+
+    <p>To earn at least 3 out of 5 stars for security cameras, the system needs to have 1080p video, 24/7 recording (paid upgrade), a siren on the outdoor camera, and package detection on the doorbell. Note that the average camera will stop recording if the Wi-Fi goes down. Higher scores are given for cameras with a higher resolution than 1080p, offer 24/7 recording for free, can continue to record to an SD card or panel without Wi-Fi, and deterrence features beyond a siren (lights, whistle, or live agents watching your cameras).</p>
+
+    <h3>Home Automation</h3>
+
+    <figure>
+      <Image src={lockImg} alt="ADT smart lock controlled from the ADT app" />
+    </figure>
+
+    <p>Home automation features describe how well the security system is able to control other things in your home like your door lock or thermostat. I consider smart home capability, how easy it is to set up “automations” (rules you create like “lock the door when I arm my security system”), and device compatibility (how many types and brands of devices it can control).</p>
+
+    <p>To earn at least 3 out of 5 stars for home automation, the system needs to support Z-Wave (a very common smart home standard), work with a smart lock and a thermostat, and allow you to set up automations with the system’s app (not with a separate app). Higher scores are given to systems that can also control lights and garage doors, create “scenes” (run multiple automations with one button), set automations to run based on the day and time, and can support more devices and brands.</p>
+
+    <h3>Pricing &amp; Contract</h3>
+
+    <p>Finally, you need to know what you’re paying and what you’re locked into. I take into account what the contract is and what value you are getting. Value doesn’t just refer to the total price, but whether I think the price makes sense for what you’re getting.</p>
+
+    <p>To earn at least 3 out of 5 stars for pricing and contract, the system cannot require a contract and the price needs to be reasonable. To earn a 3 out of 5 stars, you’re getting a system that’s fairly priced (the average security system costs $29 to $58 per month for monitoring and about $320 for equipment), but you’re not getting any above-average features for that price point. Lower scores are given to systems that require a contract. Higher scores are given to systems that offer features well beyond what you’d expect to see at that price.</p>
+        </div>
+      </div>
+    </div>
+  </article>
+</PageLayout>
